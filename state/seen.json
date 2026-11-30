@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796032872.1609857,
+"ai_last_review": 1796034043.7745478,
 "ai_log": [
-{
-"err": "",
-"kept": 2,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 13,
-"ok": true,
-"t": "11-27 18:50"
-},
 {
 "err": "",
 "kept": 4,
@@ -540,101 +531,18 @@
 "n": 12,
 "ok": true,
 "t": "11-30 10:01"
+},
+{
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 10,
+"ok": true,
+"t": "11-30 10:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear - Bloomberg.com",
-"ts": 1796031985,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3dfQjRlb19uUlVKUG90YWNYeXJKVVBqb19SMGJab2hsNmRBWUtYWE51d0ZTQlZGMG53Z3N2b0Z4Snp1WUFSbllsUy1hbUFaRmRtN24waHBDaGh6eEFkZk1KRlJsdUEzZERvZ0VySUFza2NXM1BGaS1zRTNnMWMwTk42cllNUVlEOWduZWJSS1B3RWdKeVh4SWFYYTJKMTlCSnd1TkNhN29qY1h6VmU5eHBqY2djdw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Erdogan Rival Gets New Degree as Turkish Diploma Battle Drags On &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Erdogan Rival Gets New Degree as Turkish Diploma Battle Drags On - Bloomberg.com",
-"ts": 1796032242,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
-"tags": [],
-"title": "French Senate advances 2027 budget with higher proposed crypto fines",
-"ts": 1796032599,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4677200-ponyai-wins-approval-for-changsha-robotaxi-testing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Pony.ai wins approval for Changsha robotaxi testing",
-"ts": 1796032851,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million\u2014just two months after listing the palatial estate.",
-"tags": [],
-"title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million\u2014that\u2019s $8 million below asking price",
-"ts": 1796032860,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4677205-biggest-stock-movers-monday-tsla-nvs-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Biggest stock movers Monday: MCHP, NVS, and more",
-"ts": 1796032902,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
-"tags": [],
-"title": "Miley Cyrus got married in Frank Sinatra\u2019s former Palm Springs home, and it\u2019s a vacation rental",
-"ts": 1796032920,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -721,7 +629,7 @@
 },
 "_last_check": 1796031053.9994335
 },
-"last_run": 1796033440.634872,
+"last_run": 1796034043.774555,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -6484,6 +6392,7 @@
 "4692d50def25228d": 1795695632.1469223,
 "469463ac3daeb8aa": 1795447846.4216607,
 "469533991a868ff2": 1795158052.8119109,
+"46983f8a29123395": 1796034031.4204388,
 "4699818bededb3a3": 1795425029.6716764,
 "46a305935e89fc2d": 1795680630.041649,
 "46a8aa46bf929992": 1795503652.5968435,
@@ -13949,6 +13858,7 @@
 "a3469cd4f891b991": 1795278032.714273,
 "a34c687efdf2820b": 1795555842.034609,
 "a34c990a5bb1984b": 1795717846.0496612,
+"a3513fad139b8b2f": 1796034031.4204388,
 "a3559e9bacb2accc": 1795417253.931719,
 "a355d1e109540670": 1795650626.2893481,
 "a35cab7cd8c31021": 1795091448.8885486,
@@ -19322,6 +19232,7 @@
 "e5e19970eaf72eff": 1795636240.312388,
 "e5ec6b2725b3df12": 1794841825.0479877,
 "e5eda1ecedfa9094": 1794932430.6081858,
+"e5ef35b1fdc8147d": 1796034031.4204388,
 "e5f0d727449be36a": 1795089032.912926,
 "e5f39f27284b5242": 1795190463.808645,
 "e5f5fd0874852bf6": 1795678246.132981,
@@ -22256,6 +22167,7 @@
 "0a9644de11d71f3f": 1795547537.8540668,
 "0a9771baccb6f6a9": 1794846042.8849766,
 "0a99b34133037051": 1795418428.136051,
+"0a9aab7fdf0eea68": 1796034031.4204388,
 "0a9ba5487d59a688": 1795720829.5789285,
 "0a9f5aaa506ae715": 1795633830.2170038,
 "0aa0581fbd915bff": 1794996629.057507,
@@ -32118,6 +32030,7 @@
 "95045aaa77046f49": 1795423828.832353,
 "9504c2ec9e8e4a02": 1795129825.1984618,
 "95056ac4be05343b": 1795591229.272574,
+"95070f804155d5bd": 1796034031.4204388,
 "950e5df467bf2513": 1794943846.3159235,
 "9511be9461ee5e2b": 1795702230.7007987,
 "9521209f1caba11b": 1794867623.9112976,
@@ -35725,6 +35638,7 @@
 "c629714fc2eaa783": 1795164625.55377,
 "c62f59986be5f182": 1795274430.200943,
 "c63237c50a4e8ea4": 1795676460.7256558,
+"c6380a4a395f6031": 1796034031.4204388,
 "c63be6987248fd1e": 1795089654.9288223,
 "c63dc5693de950fa": 1794985252.4753754,
 "c6400f8ff257f52a": 1794985252.4753754,
