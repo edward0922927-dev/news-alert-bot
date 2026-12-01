@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796151046.003506,
+"ai_last_review": 1796152304.594409,
 "ai_log": [
-{
-"err": "",
-"kept": 1,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 26,
-"ok": true,
-"t": "11-30 16:10"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,91 +531,18 @@
 "n": 24,
 "ok": true,
 "t": "12-01 18:50"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 9,
+"ok": true,
+"t": "12-01 19:11"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/baird-names-this-stock-as-its-top-best-idea-pick-5059395",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Baird Names This Stock as Its Top Best Idea Pick",
-"ts": 1796150797,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678284-meta-introduces-muse-charm-a-pocket-sized-device-for-its-ai-assistant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Meta introduces Muse Charm, a pocket-sized device for its AI assistant",
-"ts": 1796151067,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/tokens/variational-opens-var-airdrop-registration-in-omni",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Eligible users must register and sign by 7 p.m. ET on Feb. 26, 2027, to keep any allocation. An earlier cutoff will determine who gets VAR at launch.",
-"tags": [],
-"title": "Variational Opens VAR Airdrop Registration in Omni",
-"ts": 1796151275,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678286-faa-chief-faults-l3harris-installation-for-nationwide-flight-halt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "FAA chief faults L3Harris installation for nationwide flight halt",
-"ts": 1796151360,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/meta-opens-us-orders-for-its-299-muse-charm-ai-device",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "US buyers can ask Muse to order the pocket-sized device in the app. The purchase includes a year of Verizon 5G data at no extra charge.",
-"tags": [],
-"title": "Meta Opens US Orders for Its $299 Muse Charm AI Device",
-"ts": 1796151437,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678266-azio-ai-secures-901m-cloud-deal-featuring-nvidia-b300-blackwell-ultra-gpus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"NVDA",
-"GPUs"
-],
-"title": "AZIO AI secures $90.1M cloud deal featuring NVIDIA B300 Blackwell Ultra GPUs",
-"ts": 1796151615,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -711,7 +629,7 @@
 },
 "_last_check": 1796150447.5040116
 },
-"last_run": 1796151672.8553338,
+"last_run": 1796152306.6259034,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -7820,6 +7738,7 @@
 "573dda43edea930e": 1795975829.7551348,
 "573e6b1feb1312ed": 1796108466.1928072,
 "57459c9428c46d94": 1795463429.5606601,
+"57489b115646b7d3": 1796152241.0559435,
 "5749be12e5ed6cbf": 1795098026.560795,
 "574a194df55d41f6": 1796134232.6339636,
 "574cbe713eb90dc8": 1796070042.0028381,
@@ -11640,6 +11559,7 @@
 "85fe052d1412729e": 1794985252.4753754,
 "85fe1a390bd74447": 1795789242.0497243,
 "85ff1be81d687b06": 1795031428.3236907,
+"86024867b9b08a74": 1796152241.0559435,
 "860909c4bfd4f294": 1795512646.8371634,
 "860a98e9ff1039be": 1795619432.125747,
 "860ccaa6f049e109": 1795625432.3475084,
@@ -15663,6 +15583,7 @@
 "b7db257b9f5c59ba": 1795452640.6060836,
 "b7de3e1346f5f62c": 1795768243.2237923,
 "b7e1cc54b1588ef8": 1795199445.267774,
+"b7e9de9a75058bf2": 1796152241.0559435,
 "b7ed75147349fe4f": 1795207843.4185839,
 "b7ef23071576af81": 1796128256.1098678,
 "b7f2df86958c6382": 1795504830.6007786,
@@ -19479,6 +19400,7 @@
 "e6ae1236e16ae816": 1796110832.0087135,
 "e6c287f5752ebef7": 1795516242.4925706,
 "e6c702d85d4cd2ae": 1795762854.7980394,
+"e6c739dd816a56b0": 1796152241.0559435,
 "e6c99825c3f78ab8": 1795775445.7050078,
 "e6d4aac55377a13c": 1795032054.2465568,
 "e6d64f19c24be034": 1795507253.370501,
@@ -25671,6 +25593,7 @@
 "377b1bb42125630e": 1795504830.6007786,
 "3782c57cd1ffbf1a": 1795205430.6687367,
 "3783696564002fc6": 1795458034.7524655,
+"378457ea76491bbc": 1796152241.0559435,
 "378bca70d9601f5c": 1796146833.689096,
 "378c6f686dd934e8": 1795542029.9381104,
 "378c89e3d5ef6571": 1795762854.7980394,
@@ -26650,6 +26573,7 @@
 "4576fcbf856545cf": 1795849256.7349327,
 "4579daaa80b67199": 1795071657.072108,
 "457a7cb5fc34cf52": 1795466427.9450796,
+"457f91b34b08979e": 1796152241.0559435,
 "4581c9190dfdcbfb": 1795773028.937247,
 "45831201927121f6": 1795119024.903376,
 "458325cbfaa950e5": 1795167639.892964,
@@ -37328,6 +37252,7 @@
 "d9ab262aaf6ff9f4": 1795509630.4033434,
 "d9addb0878f2ce82": 1794957635.5242722,
 "d9b2ab5395c25fbe": 1795437044.2825282,
+"d9b5e8eaae8ed9c1": 1796152241.0559435,
 "d9b7f8b676d0c316": 1795303229.7491117,
 "d9ba83adcc042131": 1795599040.3462703,
 "d9bb1ede8c8d8c34": 1796075430.3256483,
