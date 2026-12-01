@@ -542,14 +542,188 @@
 "t": "12-01 18:31"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUZReWhOSEdnazV4dlNlMFJfUmtIRlBoTjBod3JvcEh4Z0dSRC13TTJUaW9VYlN5YmxaRDRoWWV2UEQ2WVIwTXNNSW5WSXEwTFN3bTdtdV94cDdNRy0zcGF6M0w0MUNFak9MVC1hMGk1cEMydGtDNHJyV2t5REdnWXFycGlHVEtxbUp0RzByNElzMmduc0lOYjVqNnhHTzFrVHFCUFFNMHFRN3ZkUnc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Trump's FTC nominee says agency will continue pricing enforcement &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Trump's FTC nominee says agency will continue pricing enforcement - Reuters",
+"ts": 1796143918,
+"unmatched": true
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeVhPa0ljcUs3MGNxbkxKWWd3ejRMNmxsZW41ZHNOcTZScjZTVG41MDdqb3V3R0JhR2dGTmwyRnlHSmlHdmJXN29MUG9tSl9EYnFQYWZub2VPejExTTQ5U05PRVR0VnRLdmZGd0FsTm16UmNjWG5TN2hnX21mQWNSNDBJZUc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u878d\u8cc7",
+"summary": "OpenAI\u2019s frontier models take \u2018major step\u2019 in cyber capability, UK watchdog says &nbsp;&nbsp; Financial Times",
+"tags": [
+"OpenAI"
+],
+"title": "OpenAI\u2019s frontier models take \u2018major step\u2019 in cyber capability, UK watchdog says - Financial Times",
+"ts": 1796146529,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNUJRbTBSeW5rRWxrZkZLZzJFMWc5aDViWmp2dlZuOUt3SnN2RjNWSHB4OUczNmZvMkdDT0JraF9tWUxWWkg5QU9GeFNyOUhzNlEzNVBsNERTOVUydUNoWFJjU2pHLUNUVzdLOWY0dDc4dmtBUUp2OWJR0gF_QVVfeXFMTURFUEFtZ1hfQ2NoallFZHdHbGxYTFJjR0wyX0pXODJjUkcydTd0b3RpRkpBRi0weGlDbVJUUTRRZjAxcndmTXdTMm55OEE5bDhFcDZPS01wRHo2WHplZE5kbVJtenNWQ2VWY3hHSW4yM3NfWnMzdTV5SUstdzYtTQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Meta is testing whether AI agents can sell hardware &nbsp;&nbsp; CNBC",
+"tags": [],
+"title": "Meta is testing whether AI agents can sell hardware - CNBC",
+"ts": 1796146942,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/google-expects-more-partnerships-to-sell-its-tpu-chips-infrastructure-chief-says-5059370",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [
+"GOOGL"
+],
+"title": "Google expects more partnerships to sell its TPU chips, infrastructure chief says",
+"ts": 1796148861,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/us-army-agrees-to-delay-resumption-of-washingtonarea-helicopter-flights-5059378",
+"sent": "\ud83d\udcc9",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "US Army agrees to delay resumption of Washington-area helicopter flights",
+"ts": 1796149496,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678271-ishares-ibonds-dec-2032-term-treasury-etf-declares-monthly-distribution-of-00780?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares iBonds Dec 2032 Term Treasury ETF declares monthly distribution of $0.0780",
+"ts": 1796149869,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678273-ishares-ibonds-dec-2033-term-treasury-etf-declares-monthly-distribution-of-0085001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares iBonds Dec 2033 Term Treasury ETF declares monthly distribution of $0.085001",
+"ts": 1796149958,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678274-ishares-ibonds-dec-2034-term-treasury-etf-declares-monthly-distribution-of-00875?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares iBonds Dec 2034 Term Treasury ETF declares monthly distribution of $0.0875",
+"ts": 1796150032,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678275-ishares-ibonds-dec-2035-term-treasury-etf-declares-monthly-distribution-of-00849?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares iBonds Dec 2035 Term Treasury ETF declares monthly distribution of $0.0849",
+"ts": 1796150146,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-built-a-privacy-layer-with-prividium-s-help",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "The chief technology officer of DTCC Digital Assets described the work on its private Besu network. Separately, Matter Labs says it is contributing Prividium to a Brazilian project to simulate fund trading.",
+"tags": [],
+"title": "DTCC Built a Privacy Layer With Prividium\u2019s Help",
+"ts": 1796150195,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678276-ishares-0-1-year-tips-bond-etf-declares-monthly-distribution-of-03687?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares 0-1 Year TIPS Bond ETF declares monthly distribution of $0.3687",
+"ts": 1796150222,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678272-trump-says-turkey-agrees-to-drop-russian-systems-opening-path-to-fminus-35-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Trump says Turkey agrees to drop Russian systems, opening path to F-35 sales",
+"ts": 1796150279,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678277-blackrock-ultra-short-term-bond-etf-declares-monthly-distribution-of-0175810?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "BlackRock Ultra Short-Term Bond ETF declares monthly distribution of $0.175810",
+"ts": 1796150294,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
 "low": "2026-11-18T20:00",
 "pct1-": "2026-11-27T14:00"
 },
-"last_date": "2026-12-01T16:00"
+"last_date": "2026-12-01T17:00"
 },
 "CURVE_10Y3M": {
 "last_date": "2026-11-06"
@@ -560,7 +734,7 @@
 "pct1-": "2026-11-27T14:00",
 "pct24-": "2026-11-20T20:00"
 },
-"last_date": "2026-12-01T16:00"
+"last_date": "2026-12-01T17:00"
 },
 "FNG": {
 "cool": {
@@ -590,11 +764,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-01T16:00"
+"last_date": "2026-12-01T17:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-01T16:00"
+"last_date": "2026-12-01T17:00"
 },
 "UST10Y": {
 "cool": {
@@ -627,9 +801,9 @@
 },
 "last_date": "2026-11-30"
 },
-"_last_check": 1796146843.1421547
+"_last_check": 1796150447.5040116
 },
-"last_run": 1796149883.7285357,
+"last_run": 1796150451.2106001,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2358,6 +2532,7 @@
 "150434565b7a13f8": 1795960851.5165374,
 "150bef1a07016fe0": 1795456230.0593777,
 "150df4b6e50449b0": 1796057430.940561,
+"151296535316f0c3": 1796150438.491679,
 "1515d478429f740c": 1796061030.5453317,
 "1518897d988e20c2": 1795456230.0593777,
 "1521e8fa5d1384e6": 1795712457.6358123,
@@ -3084,6 +3259,7 @@
 "1df004b80bb41837": 1795623036.0267165,
 "1df067c17db45817": 1795218028.1279197,
 "1df448418ce11a7e": 1795027824.3007407,
+"1df66e090a6c2656": 1796150438.491679,
 "1dfe0a3e5a15197a": 1795979430.818775,
 "1e0570c519fedd64": 1795426841.4026499,
 "1e09006ce06f2a20": 1796044830.0653613,
@@ -4935,6 +5111,7 @@
 "34e38756dcb980a9": 1795524031.8062477,
 "34e9ee661e546c72": 1795557034.571922,
 "34eb22ce92212c0e": 1796076633.8870816,
+"34ebcb1525bb10d3": 1796150438.491679,
 "34ec264ebaabec3f": 1795791028.945007,
 "34ed44d25900391f": 1795191632.7663097,
 "34ed9c3fd97c39ea": 1795590061.8943424,
@@ -7602,6 +7779,7 @@
 "55a772825ca33f4e": 1795812037.2467215,
 "55aa4c2ef3815280": 1795892452.4024525,
 "55ac95af5d8a5033": 1795536630.3897965,
+"55ae84980774dc01": 1796150438.491679,
 "55b28d98d3a405a2": 1795590061.8943424,
 "55ba4f2edd4bd47c": 1795590061.8943424,
 "55bf621f325eb875": 1795435253.4146247,
@@ -9834,6 +10012,7 @@
 "70fb8970ce7f0265": 1795856453.7353785,
 "70ff2022cb7cbf06": 1795623036.0267165,
 "70ff78baaa88d335": 1795089032.912926,
+"710284cf5516744d": 1796150438.491679,
 "7104461b8f5f7075": 1795591229.272574,
 "7109d78e04268ce3": 1795448430.763344,
 "710e4f4ab4be0392": 1795463429.5606601,
@@ -10809,6 +10988,7 @@
 "7cd3715636af24cd": 1795039825.6283536,
 "7cd8ea64809b1914": 1795120832.3216481,
 "7cd92b1076dae0c3": 1795762854.7980394,
+"7cd94e9d1a04f0ab": 1796150438.491679,
 "7cdb36f74a90441e": 1795764027.8378568,
 "7cdcd57342f8fe6e": 1795447846.4216607,
 "7cdf03602e1365c8": 1795446634.8296096,
@@ -15843,6 +16023,7 @@
 "bae934bf6eb2b45c": 1795540831.5959532,
 "baed98b9b069f5af": 1795042865.478248,
 "baef01afee9e1203": 1795443037.176791,
+"baf2c5225fcc8395": 1796150438.491679,
 "baf2ed58b5d8f1e7": 1795158052.8119109,
 "baf404a49cb52477": 1795422030.8058822,
 "baf4870edfac584d": 1796080231.2326047,
@@ -16984,6 +17165,7 @@
 "c919bffec68ab828": 1795440032.2972095,
 "c9223980958122da": 1795003826.8305173,
 "c92c269042fae553": 1796146259.3109272,
+"c92edd222cc71232": 1796150438.491679,
 "c93a38f92561114b": 1794957635.5242722,
 "c943f14c25bce09f": 1795459843.705956,
 "c946399cca4fcf14": 1795039825.6283536,
@@ -17060,7 +17242,9 @@
 "ca23025ea7047dcb": 1796059230.9574497,
 "ca2a6e294f352171": 1795548641.5636756,
 "ca2b87d667ed8a4b": 1796120444.36426,
+"ca2bd651d4e27f31": 1796150438.491679,
 "ca2e39c163ad9cff": 1795158052.8119109,
+"ca3082259d8681e7": 1796150438.491679,
 "ca31f43593561d49": 1796054457.8626149,
 "ca3367d64b8f7eec": 1795470631.0947015,
 "ca39f0093a81011a": 1795417253.931719,
@@ -20085,6 +20269,7 @@
 "ef99eaa0fdbcf199": 1795092626.6994026,
 "ef9a025cc1ee59f0": 1795504830.6007786,
 "ef9d29b1b4934ff0": 1795821030.968126,
+"efa7d241b781188a": 1796150438.491679,
 "efa81f296c08ff37": 1794985252.4753754,
 "efa8ab3cf6ab4288": 1796139047.4538157,
 "efa9a238450f61bf": 1795542029.9381104,
@@ -20540,6 +20725,7 @@
 "f501cde84cfb411b": 1795022427.2771587,
 "f50947bce0d91e78": 1796108466.1928072,
 "f50e810edfeeda50": 1795504830.6007786,
+"f50f6b2c92cb4b26": 1796150438.491679,
 "f5111949abace236": 1795558232.1874566,
 "f51c8ccf7c140905": 1796069431.639433,
 "f51e9c5b10a9c120": 1795686632.3333137,
@@ -20754,6 +20940,7 @@
 "f78e2c7f6b07aba6": 1795159223.9439034,
 "f78fbd746b066c73": 1795093256.5200539,
 "f795d4ff47f5a545": 1795804247.695198,
+"f79cdcd8b68770c8": 1796150438.491679,
 "f79d9625d93755e1": 1795617059.3518445,
 "f7a0e89c9c48896c": 1794955223.4901257,
 "f7a1812be552a77b": 1795594828.8730917,
@@ -20786,6 +20973,7 @@
 "f7e3dd45f33fe5e1": 1795590061.8943424,
 "f7e59754709e5663": 1795032632.267427,
 "f7e5c13f661571ec": 1795200634.7005014,
+"f7e6e6d98651fff4": 1796150438.491679,
 "f7e9160445ca8434": 1795942852.1130178,
 "f7eba2d98a7c7e2a": 1795426841.4026499,
 "f7ef0c54714c3cdd": 1795170644.8855183,
@@ -22981,6 +23169,7 @@
 "1357d2fc9fefb0e6": 1795158052.8119109,
 "1359de944e3cc99b": 1795860053.2022576,
 "135f2c2b56c23fae": 1795174831.7378502,
+"1361cb3da5b651f6": 1796150438.491679,
 "13667033312b1ed9": 1795090170.4035563,
 "1367cd2b125c7827": 1795591229.272574,
 "136b0a7aec8a931c": 1795849256.7349327,
@@ -23776,6 +23965,7 @@
 "1e70a3329d7fef27": 1795330854.3874993,
 "1e711cc9d4e4d240": 1796082629.4660003,
 "1e72a3eef61a5dba": 1795017037.8184426,
+"1e8473bfe14e84cf": 1796150438.491679,
 "1e87c2065de5be20": 1795158052.8119109,
 "1e8a79b78a35fb08": 1795506030.3055909,
 "1e8b8d8ff49f6119": 1795860053.2022576,
@@ -24553,6 +24743,7 @@
 "29766a9aa2bf3d0d": 1795543251.2337904,
 "297865c3aedd5415": 1795635044.1585648,
 "297a34128b2ee684": 1795421431.714106,
+"297df40940bc58e2": 1796150438.491679,
 "2980b0ccdf337e70": 1796125233.270197,
 "2984656253e75f88": 1795619432.125747,
 "29849587e283598d": 1795244453.4863303,
@@ -25079,6 +25270,7 @@
 "30c034be171a05cb": 1796074247.927058,
 "30c0dc7d1b5a59ac": 1795849256.7349327,
 "30c457db6e5fd15d": 1795561251.4879928,
+"30c5332075c322f1": 1796150438.491679,
 "30c979c1397c8c9e": 1795173632.6200428,
 "30d0cb00c23bb58f": 1796149230.76234,
 "30d331a194288182": 1795503652.5968435,
@@ -27081,6 +27273,7 @@
 "4ccc0c7eee8f2e05": 1795702230.7007987,
 "4ccd726105b5b6c4": 1796108466.1928072,
 "4cce4c3c3a9e1a2a": 1795017658.4363215,
+"4cd0b56a8887a517": 1796150438.491679,
 "4cd3dd910a175968": 1796109634.2875712,
 "4cd57f70890566ba": 1795551028.9998627,
 "4cead68b6346c820": 1795281628.2852693,
@@ -28450,6 +28643,7 @@
 "6024f8676426a840": 1795211431.999956,
 "602505a7c4688e51": 1795078226.0945482,
 "60254edd60bdd0ba": 1795881653.8991785,
+"6026ff7e8fc2f181": 1796150438.491679,
 "6036e0bfb37998e7": 1795330854.3874993,
 "603a79e056dc72c8": 1795390827.3373022,
 "603abcc715f26b2e": 1796077229.2638526,
@@ -29130,6 +29324,7 @@
 "698c728e81a01b6a": 1795591229.272574,
 "698dd66841fa4acf": 1796039433.2184772,
 "698f95a1d068eaeb": 1796108466.1928072,
+"6995514143894e88": 1796150438.491679,
 "6997185aad57933c": 1795503652.5968435,
 "69996903617443bf": 1795248630.3193326,
 "699d8e412ac9948b": 1795516830.3083105,
@@ -35268,6 +35463,7 @@
 "bef3236d144bb8d1": 1795296030.3754878,
 "bef3c1e08f99da89": 1796121629.3176823,
 "bef733a58d9bfad6": 1795158052.8119109,
+"bef97d12d972afc9": 1796150438.491679,
 "befb7b42a6f66ee6": 1795771228.256996,
 "bf08102d7814b316": 1795425029.6716764,
 "bf091ec017b737b8": 1795029627.0842295,
@@ -36512,6 +36708,7 @@
 "cff4ff094c815896": 1795703449.5461612,
 "d00005fa59ff9744": 1795601429.5881743,
 "d0024667c8f4c67e": 1794997234.1731262,
+"d00262a926369e59": 1796150438.491679,
 "d008ac8fd736215d": 1796112639.3519819,
 "d00a57201fe62de4": 1795849256.7349327,
 "d011a5a8078b8fd7": 1795507833.673571,
@@ -36747,6 +36944,7 @@
 "d326ca4ea7696f45": 1795390827.3373022,
 "d32795e5caab4026": 1795560629.0694766,
 "d332495d5b87ca43": 1795684240.3970304,
+"d33360831a96b6ec": 1796150438.491679,
 "d336a150726bde61": 1795167045.950594,
 "d3372ac4a5edfb3f": 1796044830.0653613,
 "d339cedfe10ff09e": 1794985252.4753754,
@@ -36957,6 +37155,7 @@
 "d5ea547faec0072a": 1795519843.1448965,
 "d5ece39353c550e4": 1795764027.8378568,
 "d5eeb8eb4322a6c2": 1795071657.072108,
+"d5f998bc3205e1ca": 1796150438.491679,
 "d60219a000d7f2e3": 1795718432.8952017,
 "d6085c8eec6808a6": 1795188034.9607267,
 "d60de52ceb06e4fc": 1795027824.3007407,
@@ -37549,6 +37748,7 @@
 "de6f0a69e19b88ed": 1795723253.0166938,
 "de715e1941caad60": 1795506030.3055909,
 "de73009ccb2730f0": 1795440032.2972095,
+"de790d6e8b0f016e": 1796150438.491679,
 "de798006b5f876c6": 1795108830.446544,
 "de79e62a0c2c246b": 1795006224.0420785,
 "de7c72732c9a2f95": 1795285229.0986185,
@@ -38303,6 +38503,7 @@
 "e96b07591641c577": 1795431032.465548,
 "e96ce7026646c253": 1795525255.0446622,
 "e96e51bcf51c062f": 1795465231.749326,
+"e970381543f44104": 1796150438.491679,
 "e97903d1299c1944": 1794955223.4901257,
 "e97954987708d7cb": 1795946454.1897938,
 "e97c20829d4d4c9d": 1795544430.7316506,
