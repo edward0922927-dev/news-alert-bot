@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796229645.4248042,
+"ai_last_review": 1796230888.587208,
 "ai_log": [
-{
-"err": "",
-"kept": 7,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 34,
-"ok": true,
-"t": "12-01 14:11"
-},
 {
 "err": "",
 "kept": 5,
@@ -540,326 +531,25 @@
 "n": 19,
 "ok": true,
 "t": "12-02 16:40"
+},
+{
+"err": "",
+"kept": 6,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 33,
+"ok": true,
+"t": "12-02 17:01"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOGs4Sl9ValhpX3hobVVtU3R3UC0wWVZwVFdvekZPaWNxM1hKQ09QcHlqWG1USHIwWTUzaUU5cFNGaERQSXBkc3FMR1ZCMy02cnVQRTFBZjU3XzZZT2tzbmlQM2JaMER5MkpES3B4R2JUMG9HRldiZlBfQVNmTjNTLVQtNVI0VjhBLVR1dWtBVzMxaVVCV0pkTDdidlcwVVFRSEZXMi14UHRHZFVLS1lwNlZUajVNbzg2UlF5ZkxCSU1GejZjVjI1MnZn?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Pope Leo decries 'racist' attacks on Palestinian churches &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Pope Leo decries 'racist' attacks on Palestinian churches - Reuters",
-"ts": 1796214439,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYkVpRHlSMVQ5ZkFrVGxiOGFKN3pkc2wybWpRYVNyYmpJRjVHcjh0QVRCX0ZUcjJjSWdUbDhGRG9fcHV5M241QVpjYVRQTk9EbWpNRmlkT0swUFFxU3V5Y2hjR3dmUEVsMU94TlMwYlc2ajcwdDZoMVV3MC1oci1FSWhRSC1mcWlQSjAtUkswRkNtMzVoWG5FRmJudVRrcXpXclFhcXJYdGx0dHNidTBBTGRfamU?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Global Warming Reached 2C in November With El Ni\u00f1o Spiking Heat &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Global Warming Reached 2C in November With El Ni\u00f1o Spiking Heat - Bloomberg.com",
-"ts": 1796216402,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3NpU0hsajl2VXJtVkY4YVdPbGg0S0Q5azlXa0FPdXl5Q3llZ3JiNTZmUkdyaHp3b0pObi1XVmVZYjlfSGxtaWtSX2ZLSm0tQmhEdlhhVTNsZkxET2dwOUFDN0dTMllqWVdBSlVTUTlQMTlKano0ajZ0TTI5cHEwVzh3QXdyc1dBV08tTHU5eG0wVEZTWWktdW9QZHpwbm9PalZmdDMwc2tITWMyUDRoamQ0MHdYdw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas - Reuters",
-"ts": 1796216715,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXZqRG8yZEhpRGRCWWVETjdHQ014ZWZkcUVxS3JnN1UyNW1lTlRvbS1lX2ZPd3BZZlVpX2Q0YmprYk56bnZrc0tuLUtGLUtJbDJVZUpxTGhaOTNwUTZXdWljRVBldkFzZkxGWGNkSWFSNlFDZW1CbG9jV1Uyc1d2ZGQyTDFQVW8yd0trTlZCOFhlXzgyU2c?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "ETGGEUR.xbo &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "ETGGEUR.xbo - Reuters",
-"ts": 1796216735,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RcGk4MUZrdlBnWEg1Z0hEWTNxaVhhRGtQeFFVMjNfbDNvSlNKclhfQm00NEotNGFiT013NlJ6Z2U4WENTUjVNeXo2SmFzSkRBbE9JYjFpQzNMajBNZzg3U3BLcWlxbkdYOWRSZGJyQlRXUQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "SAHOL.IS &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "SAHOL.IS - Reuters",
-"ts": 1796217027,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQREtBOEpyR3VFNTJFbFdzREpaYTJlSGpUNjdxLUZKaUUzZWlzeFdrUnhyeHdaUWZkdWtueUhxWHVKQVRnVERuYnN3UEZxMTdLVlYzandZQ3kzY0tQTkFSOXpVQThYT3RkLVdGR2twWjhtZ21MWGhXaFQ1RjNXUXFLMlItYWVUZVlKdnpsT0JJR3JTOVNKZXZheUpnYkFvZHBOTkN5VzBLTUVrRVhrV3BOTVRNc3J5eDFVR3c?oc=5",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Amid surge in deaths at sea, Senegal asks TikTok to remove migrant boat content &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Amid surge in deaths at sea, Senegal asks TikTok to remove migrant boat content - Reuters",
-"ts": 1796220604,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSElzbW5OR2N5TTROT2VoVHIzSmx0U05XekZVUDAtV0JYc1dOQUpiOFJHYzdBQVQzVXdzYlc2WXpJaWYzanFiYWNpVDNjcVgwblhJRUE0NHFCM0YwemNVdkMxNlZ2MGRyZkVtLVhaU1NKZ1NUSU12TjNoQTNKTlJUWjZSYXdYT24zMEUzaU9xMUVfVVFrak1kRDgxODVEdi1YTFllZkg4LVNpTEYyVnVpRA?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Nvidia\u2019s Jensen Huang Arrives at GTC, Plans to Speak at Event &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"NVDA"
-],
-"title": "Nvidia\u2019s Jensen Huang Arrives at GTC, Plans to Speak at Event - Bloomberg.com",
-"ts": 1796225885,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzU4LXZzemR1MDFkdlROUDNFa1BEUWRCTC1QcUlyR3p0Vzd2d05ISFB6eGFvaUhINURJN0x0VmNtTzFCeXFfdTkyNXhXX3djSnNjQklUVllBUko0M1hOaVYzaVpLTkpremo0TXZLNmQ0TW1lM1ZrLXZxUFBxSGpzbDcyMnNPRWNPbUtPVTBHQmJ2UlZNaWNsNjFSOHpmaGRnS0I3Y2lkc0pBOGtHS0xnLTh0ZEtpdFZxTl9rZQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "EU countries, European Parliament strike deal to revise power grid rules &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "EU countries, European Parliament strike deal to revise power grid rules - Reuters",
-"ts": 1796228258,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-big-sky-industrial-stock-surging-today-93CH-5062126",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Big Sky Industrial stock surging today?",
-"ts": 1796229070,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdC1LRTdYWDhVLWg1X0JBWV9CLWsya0dfQm1LZGFVdV8xMkJZUE5CbVM1NVNqa2ZfUThDVDJLS0xyb1RtdTBJMGJJMi14Y1BqRXNIWjBxNzJZVTEzYjhTelFWS3B2Vk1QM2d0YXpGZF8zem5OR3FlbmVRdTJwLUJMNDdaaUhmRTg3NXdIeFE4NlU0M3dNcjcwRDEtcDFidV9qdDFXZG1NaE9kUTFKZDBueVFRd2hlRFFSWnRWMm51S19ucHNy?oc=5",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "Nigeria lawmakers launch probe into Chinese retailers over threat to local trade, jobs &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Nigeria lawmakers launch probe into Chinese retailers over threat to local trade, jobs - Reuters",
-"ts": 1796229258,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-037-5062127",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Poland stocks higher at close of trade; WIG30 up 0.37%",
-"ts": 1796229304,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678782-hershey-biopic-stumbles-at-the-box-office-but-could-be-brand-booster?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Hershey biopic stumbles at the box office but could be a brand booster",
-"ts": 1796229394,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/lutnick-to-testify-before-senate-banking-committee-on-december-17-5062128",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Lutnick to testify before Senate Banking Committee on December 17",
-"ts": 1796229409,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678778-google-building-17b-data-center-campus-in-georgia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"GOOGL",
-"data center"
-],
-"title": "Google building $17B data center campus in Georgia",
-"ts": 1796229468,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/honda-turns-to-india-for-ev-growth-after-scrapping-us-plans-5062131",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Honda turns to India for EV growth after scrapping US plans",
-"ts": 1796229468,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678776-weekly-etfs-six-of-11-sectors-record-inflows-healthcare-sector-leads-inflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Weekly ETFs: Six of 11 sectors record inflows; Healthcare sector leads inflows",
-"ts": 1796229499,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678784-northwest-bio-posts-survival-data-lead-asset?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Northwest Bio rises after long-term survival data for lead asset",
-"ts": 1796229508,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Google Plans $17 Billion Investment in New Georgia Data Center &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"GOOGL",
-"Data Center"
-],
-"title": "Google Plans $17 Billion Investment in New Georgia Data Center - Bloomberg.com",
-"ts": 1796229629,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.",
-"tags": [],
-"title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
-"ts": 1796229670,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/l3harris-refuses-to-turn-over-logs-from-november-ground-stop-issue-us-says-5062142",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
-"ts": 1796229758,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4678770-gold-fields-reportedly-unmoved-by-new-northern-star-takeover-proposal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Gold Fields reportedly unmoved by new Northern Star takeover proposal",
-"ts": 1796229760,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/former-google-chief-scientist-jeff-dean-raises-12-billion-for-ai-startup--ft-5062143",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"GOOGL"
-],
-"title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT",
-"ts": 1796229879,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "The Block",
-"summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners.",
-"tags": [],
-"title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
-"ts": 1796230218,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
 "low": "2026-11-18T20:00",
 "pct1-": "2026-11-27T14:00"
 },
-"last_date": "2026-12-02T14:00"
+"last_date": "2026-12-02T16:00"
 },
 "CURVE_10Y3M": {
 "last_date": "2026-11-06"
@@ -870,7 +560,7 @@
 "pct1-": "2026-11-27T14:00",
 "pct24-": "2026-11-20T20:00"
 },
-"last_date": "2026-12-02T14:00"
+"last_date": "2026-12-02T16:00"
 },
 "FNG": {
 "cool": {
@@ -900,11 +590,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-02T14:00"
+"last_date": "2026-12-02T16:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-02T14:00"
+"last_date": "2026-12-02T16:00"
 },
 "UST10Y": {
 "cool": {
@@ -937,9 +627,9 @@
 },
 "last_date": "2026-12-01"
 },
-"_last_check": 1796226648.1317534
+"_last_check": 1796230874.5522332
 },
-"last_run": 1796230242.1510758,
+"last_run": 1796230901.7273796,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3986,6 +3676,7 @@
 "245d813fbd7cbc9b": 1796130064.2118974,
 "2463b0b0bbb7aace": 1796143240.7973475,
 "2464d5bc3cd8544d": 1795390827.3373022,
+"24688c5ee9cf2e41": 1796230862.6309278,
 "2468dcda0902c8ba": 1795677633.482194,
 "246a8b06258cd94f": 1795267232.6333885,
 "246b5a7a786726d7": 1796058631.074054,
@@ -4748,6 +4439,7 @@
 "2da5dd9e883e0b73": 1795964621.0600467,
 "2da644decd8787a3": 1795113043.7219627,
 "2da939f7ce1c2e7d": 1795510233.7915628,
+"2dad8e6291b72eac": 1796230862.6309278,
 "2daf7b425244417d": 1796230231.0462976,
 "2db4f5818aa57833": 1795597253.807105,
 "2db98c96104a2056": 1795762854.7980394,
@@ -6363,6 +6055,7 @@
 "410966f4c570416a": 1796153451.6290472,
 "410ac34e41b290e2": 1795630834.2857125,
 "410d91a181b18f5b": 1796201433.016377,
+"410ee71527b554f3": 1796230862.6309278,
 "410fbc94cb5dd945": 1796022067.383491,
 "411271f6fb15d6cc": 1795189831.5996313,
 "4113933eb54b9b3a": 1795278032.714273,
@@ -7013,6 +6706,7 @@
 "48f4108cae84e451": 1795522831.0620425,
 "48f4e84f7feeccf4": 1795450835.6760118,
 "48f6ded7ca1ba240": 1795098643.6736474,
+"48fbc873fa3fa074": 1796230862.6309278,
 "48fce4b28e708338": 1795704630.1390717,
 "48fd201e74196cb1": 1795536630.3897965,
 "48fd57ff7759cca4": 1795417253.931719,
@@ -7540,6 +7234,7 @@
 "4f7b2ea00f6c24fe": 1795591229.272574,
 "4f7e7442a864aa7c": 1795443037.176791,
 "4f7ff55af08eb476": 1796066438.9599419,
+"4f80a15b416d5381": 1796230862.6309278,
 "4f82c33b713288c6": 1795993827.6707664,
 "4f830f950a687269": 1795039825.6283536,
 "4f83b965bf8c5f4d": 1795791657.7289705,
@@ -8353,6 +8048,7 @@
 "593d2a816ee4e5bd": 1795608055.1476088,
 "593d4a2cdc3e542a": 1795296030.3754878,
 "594476c3f2b2fa58": 1795167045.950594,
+"594696b8beb1fb8b": 1796230862.6309278,
 "5947e51d451b2878": 1795630228.6639032,
 "594c07f6d89c550a": 1795518056.4787076,
 "594e2fbece7078a6": 1795731028.3346257,
@@ -8846,6 +8542,7 @@
 "5f7bf14b82208b82": 1796161829.9565237,
 "5f8823c788cd66bd": 1796108466.1928072,
 "5f8d1faccbb1410d": 1795983030.8050005,
+"5f93c8bc5e31281a": 1796230862.6309278,
 "5f94366cd87900b9": 1795260033.994427,
 "5f96a3792698ff04": 1795785028.65748,
 "5f9a155ee1713812": 1796131231.057655,
@@ -11474,6 +11171,7 @@
 "7e661e5f3ba2f009": 1796056835.467223,
 "7e673bb9470c74f8": 1795546854.1753333,
 "7e67a468cce09504": 1796133032.0328157,
+"7e6855a56ae38ff6": 1796230862.6309278,
 "7e68fd49000f987b": 1795445431.26689,
 "7e696d1a0055e3b7": 1795380030.7244506,
 "7e6b1bb8e01c3470": 1795594228.8530045,
@@ -12070,6 +11768,7 @@
 "8580677c4c34ad03": 1796194856.4897861,
 "8581f0024a3b3fb9": 1795176629.67887,
 "85831548dfb8ca6d": 1795606242.8932483,
+"858ca9283388b722": 1796230862.6309278,
 "858cbe13484fec46": 1795417253.931719,
 "858dc059d97f4ba8": 1796142037.425155,
 "8591dd97345e2fd1": 1795095043.0046604,
@@ -12370,6 +12069,7 @@
 "8905bf3badf8bc69": 1796199032.848738,
 "890a510869060526": 1795292428.0600276,
 "89152e0ee7383c22": 1795256429.6,
+"891733362b24c098": 1796230862.6309278,
 "891b0eb9684a09b0": 1796199032.848738,
 "891bf0d78f6dc4fc": 1795508440.9960501,
 "891c33cbca670bd6": 1795202434.646052,
@@ -14243,6 +13943,7 @@
 "9fd00981562d219a": 1795417253.931719,
 "9fd6502294e88ef6": 1795993827.6707664,
 "9fd6662b80a2138b": 1795792228.3475604,
+"9fdb26519a77b884": 1796230862.6309278,
 "9fdcaaa3b5d491cf": 1795361444.3173711,
 "9fdfe72ad4522e1e": 1795818642.4214654,
 "9fe320b49649d833": 1795821030.968126,
@@ -15550,6 +15251,7 @@
 "af892ccaca09a22d": 1795101625.6528518,
 "af8a3afced255d9a": 1795296030.3754878,
 "af8ff28518de3ebd": 1796049046.7914248,
+"af920ab42fc63289": 1796230862.6309278,
 "af9803ff8ac2bc10": 1795080643.711667,
 "af9ee7d5ed9e6cd8": 1795677633.482194,
 "afa87f24a80de1ed": 1796205658.5109775,
@@ -19112,6 +18814,7 @@
 "d9d5bdeb7bee8af0": 1795606242.8932483,
 "d9d7d600266ba5a5": 1795077625.7047555,
 "d9df112f63b92bd1": 1795103425.424573,
+"d9e2d9865a2bd3cf": 1796230862.6309278,
 "d9e5cd1fc43c381f": 1796133657.4268227,
 "d9eaa5abcda0f392": 1796047259.1882281,
 "d9f01f2bca0fb5ee": 1795088426.8173113,
@@ -20184,6 +19887,7 @@
 "e66b4fe2c4bb154f": 1795627852.352331,
 "e66cd07e3308216a": 1795129825.1984618,
 "e674879bcbc127c8": 1795964621.0600467,
+"e685118afa3f93a1": 1796230862.6309278,
 "e689a8489fe00fac": 1795045224.2846985,
 "e68d7fd94bd9e677": 1795128626.024686,
 "e68f203ea67b5a59": 1795281628.2852693,
@@ -24741,6 +24445,7 @@
 "2000734fe7d52d31": 1795676460.7256558,
 "2000eebbf0d8c039": 1796060430.678101,
 "20043501cc43477b": 1796136029.9363482,
+"20092881c1a24c6a": 1796230862.6309278,
 "2011b3a6eae716d1": 1796194856.4897861,
 "20123ee08739de65": 1795244453.4863303,
 "20189b46ec5d0fb0": 1796108466.1928072,
@@ -25304,6 +25009,7 @@
 "27fbc807f2a7cdf5": 1795629032.4694085,
 "27fccc9bfdc11084": 1795127441.015189,
 "27fef0e56b4dcd13": 1795418428.136051,
+"28005e936c3e24a5": 1796230862.6309278,
 "2807c5d72cd03098": 1795202434.646052,
 "281123d40edda925": 1795368640.7004595,
 "28120e6fbb0a8bff": 1795248630.3193326,
@@ -26717,6 +26423,7 @@
 "3afc7036558209c8": 1796152833.297646,
 "3b0dd46bcba0e44d": 1795256429.6,
 "3b2919776e139b60": 1795119024.903376,
+"3b296f8fe44de7ab": 1796230862.6309278,
 "3b2985e0c0581b83": 1796028029.142619,
 "3b2f45d912056b7c": 1795278032.714273,
 "3b33c99a42c5ac10": 1795558232.1874566,
@@ -30376,6 +30083,7 @@
 "6d882fdae2feb04d": 1795071657.072108,
 "6d9347f1042cc3c6": 1795507253.370501,
 "6d96b6804d314349": 1795128626.024686,
+"6d9b624d4070df83": 1796230862.6309278,
 "6d9fc8cb31db405c": 1795116657.9451368,
 "6d9ff04a5ad6f5f9": 1795071657.072108,
 "6da1af7c275c619c": 1796108466.1928072,
@@ -30749,6 +30457,7 @@
 "727b74356b862886": 1795689630.7807798,
 "727f443cf933595a": 1796229631.7374933,
 "7284d0ca2a4e5ef7": 1795531831.1995533,
+"72867a393cd5c42b": 1796230862.6309278,
 "728b340bfc1d3881": 1795775445.7050078,
 "7294c658e25faafe": 1795608632.6109133,
 "7294eb02adb3bd49": 1796139047.4538157,
@@ -32465,6 +32174,7 @@
 "8a361162343e561c": 1796161234.2758532,
 "8a37e4e17a7280b3": 1796203847.5801282,
 "8a3a07de023d4094": 1795026027.4124646,
+"8a3f964e56dcec99": 1796230862.6309278,
 "8a4701a798bc52e4": 1795244453.4863303,
 "8a4c7396aae0f5dc": 1795786246.6368158,
 "8a5023c8a9e8eeb1": 1796142037.425155,
@@ -33114,6 +32824,7 @@
 "93ccad588f2137f8": 1795380030.7244506,
 "93ce358ae31bb8bc": 1795519236.0489879,
 "93d00937925d7524": 1795038024.384281,
+"93d012be1e5101e3": 1796230862.6309278,
 "93d0e74983174ce1": 1796142662.5285234,
 "93d3bb331d0e1d9a": 1795860053.2022576,
 "93d4dc482ff772a4": 1795450835.6760118,
@@ -34594,6 +34305,7 @@
 "a7d24453a8bbf2bc": 1795108830.446544,
 "a7d54b1d35bb51b6": 1795460453.0623782,
 "a7d6427d5c2199a2": 1795737028.172382,
+"a7d9479a87624ac9": 1796230862.6309278,
 "a7e02ce22ae0ae04": 1795849256.7349327,
 "a7e7523782fc9b62": 1796022067.383491,
 "a7ec025e5ce70c89": 1795110626.6560023,
@@ -35007,6 +34719,7 @@
 "ad1facaefbc244da": 1795218028.1279197,
 "ad2122ee95dd5aa9": 1795180832.7807841,
 "ad265c2e471b672a": 1795563042.5781112,
+"ad337b857125b1fa": 1796230862.6309278,
 "ad35fe6c4f1a5880": 1795119024.903376,
 "ad378120db7f1153": 1795765229.5435634,
 "ad3b498cd1d4a222": 1796055031.7103379,
@@ -36153,6 +35866,7 @@
 "bc24d59bc277490b": 1795093826.9410768,
 "bc28733deff8cee8": 1795546854.1753333,
 "bc299e92a58b5028": 1796116828.947803,
+"bc29deb204b714f2": 1796230862.6309278,
 "bc3378d98beaf310": 1795540831.5959532,
 "bc33f3d9d1dcea4e": 1796059845.1842825,
 "bc3b0635a4650840": 1795734054.758207,
@@ -38428,6 +38142,7 @@
 "daf0453283264bd7": 1795591229.272574,
 "daf9d5dd1ebfa786": 1795813255.657252,
 "dafac34db9d3f340": 1795207229.252274,
+"dafe8befdfd080d7": 1796230862.6309278,
 "dafe99f71a2e806a": 1796022067.383491,
 "db02dccb743b63e1": 1795636240.312388,
 "db048f0daf221764": 1795736428.3757756,
@@ -38758,6 +38473,7 @@
 "dfcd7f5ad73b19e9": 1795534256.8197846,
 "dfd48ad44c31d861": 1795101625.6528518,
 "dfd8d1fbfcc05dfe": 1795201831.6797352,
+"dfda9a70874f3039": 1796230862.6309278,
 "dfdb20439a05839e": 1796212234.223958,
 "dfdc980eaabebe90": 1795288830.0626028,
 "dfe1deee48006969": 1795957252.8668442,
@@ -40593,6 +40309,7 @@
 "fa27053eb0461a31": 1795696248.5226977,
 "fa2fca27c2675070": 1795503652.5968435,
 "fa3111b19873160f": 1796134232.6339636,
+"fa33b62ccaf3b2e2": 1796230862.6309278,
 "fa388c986cbb0825": 1796140231.295766,
 "fa3b36e1ed2dd7e7": 1795040426.1665328,
 "fa4019de40d21145": 1795762854.7980394,
