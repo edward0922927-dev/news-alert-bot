@@ -542,7 +542,34 @@
 "t": "12-02 23:01"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWI5SGt1QU9jdmtMT2l0dnhTUWlxN082LS1zemYweGtJY3VuRlVGRnF5Vl9pWFREdVNoWFE2VUZWcGZpbkhNb2h0dVZHOWIzUzVXeEdmS1VOV3FOYS0zVDNVbk0yYXNMeXFrTi1FeHNqbkNmUkVkX1ZpVVFqbGxEMGdnUzdPaUxfNlRUNUViQWdSc1RJcVlLdVFaRm5ndUNkYnJXZERPMkowQldBQlRjR0ZB?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "US appeals court allows execution of Fort Hood shooter to proceed &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "US appeals court allows execution of Fort Hood shooter to proceed - Reuters",
+"ts": 1796251364,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4678673-here-are-the-major-earnings-before-the-open-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Here are the major earnings before the open Thursday",
+"ts": 1796252429,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -629,7 +656,7 @@
 },
 "_last_check": 1796250068.651534
 },
-"last_run": 1796252477.073288,
+"last_run": 1796253057.0194046,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -8063,6 +8090,7 @@
 "584d6fcb1945030e": 1795158052.8119109,
 "5850f56bc77163c2": 1795473055.4063945,
 "58517e9fae21bba2": 1795555232.067856,
+"5852f26946027b00": 1796253048.3847342,
 "585318a3c7805136": 1796022067.383491,
 "585759eda1a85c65": 1796243449.2263646,
 "585804a0a65a7baf": 1795709427.780215,
@@ -15139,6 +15167,7 @@
 "ac12412e7dfb541d": 1795679430.5978253,
 "ac1716e4fba48c08": 1795079425.2441561,
 "ac17faaee510b3e6": 1795441829.5986109,
+"ac18a15b8da841c2": 1796253048.3847342,
 "ac240535be34df62": 1795849256.7349327,
 "ac2480bac6b4b34b": 1795771228.256996,
 "ac2581494e8b1cea": 1795094425.92926,
@@ -18479,6 +18508,7 @@
 "d3955e0d073e6db9": 1795607436.2763195,
 "d39654ee80956bd7": 1796120444.36426,
 "d39721306dba22f5": 1796077229.2638526,
+"d39b074b1d8ca43e": 1796253048.3847342,
 "d39d4d1a122aba00": 1795188034.9607267,
 "d3a14812b74a3ccc": 1796166633.8429914,
 "d3a167e3bccf9b31": 1795418428.136051,
@@ -19450,6 +19480,7 @@
 "de89b2d81236cab8": 1796231432.9276805,
 "de8b18abe9f25bc6": 1796143240.7973475,
 "de906015c35ded2e": 1795860053.2022576,
+"de91cc5f12780e12": 1796253048.3847342,
 "de92652f87dfa6eb": 1795676460.7256558,
 "de98ec2ecf408234": 1795553431.3097343,
 "de98eff17c9479a2": 1796120444.36426,
@@ -30283,6 +30314,7 @@
 "6d547d0e665984aa": 1796129429.0985959,
 "6d5480bc0c167879": 1795244453.4863303,
 "6d5812f537c37994": 1796022067.383491,
+"6d59c18f82c91dfa": 1796253048.3847342,
 "6d5a76f18b1a16c2": 1795420228.7158213,
 "6d5ad99e59d16764": 1795696248.5226977,
 "6d5dfb46fca71ade": 1795098643.6736474,
@@ -31153,6 +31185,7 @@
 "78dbc304c7996402": 1795524031.8062477,
 "78e16eb4e825ba85": 1795534256.8197846,
 "78e4b70b34e3718b": 1796047259.1882281,
+"78e7063ed061c5ce": 1796253048.3847342,
 "78e80a89c513bba8": 1795531831.1995533,
 "78ebd6a70dc0511d": 1795296030.3754878,
 "78f092cef14d1b7e": 1795762854.7980394,
@@ -34592,6 +34625,7 @@
 "a86c9ede4facca57": 1796194856.4897861,
 "a87a6fe77ec8d94b": 1795849256.7349327,
 "a88a835f3b670e28": 1795469441.512117,
+"a88e02ada553273f": 1796253048.3847342,
 "a8904124fb2b1053": 1796053235.1051362,
 "a8927851b4a4e959": 1796249433.2005055,
 "a8961f983a423a65": 1795084241.8486466,
