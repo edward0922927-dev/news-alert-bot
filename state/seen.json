@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796314861.8189042,
+"ai_last_review": 1796316052.4691133,
 "ai_log": [
-{
-"err": "",
-"kept": 4,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 31,
-"ok": true,
-"t": "12-02 13:40"
-},
 {
 "err": "",
 "kept": 11,
@@ -540,244 +531,18 @@
 "n": 26,
 "ok": true,
 "t": "12-03 16:21"
+},
+{
+"err": "",
+"kept": 9,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 23,
+"ok": true,
+"t": "12-03 16:40"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1E3ZWNzWEZZSHY3X2xfTHA5NjUzYnptcEl0LWRaSGFYNnotZm1BVVFhbk9ZTS1aQnExdUlwMVJhSGhJMnBYVHdVczBSNU9HSGYxZXNfLV9aaVJQcjZmVnUtSWFwc094RVhhaEV3d2pyR2Zuak9WMXJBMllER1RxUVF2d0oycGlhaFpRTGsyeTlpQ2dkcElNT2lFdTdqYTdMcVpjUnVfekZEcEFhZWNpTU8xLXF1REhpRXc0?oc=5",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Finland's ends probe of suspected Russian airspace violation &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Finland's ends probe of suspected Russian airspace violation - Reuters",
-"ts": 1796298583,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3FBVVhvN3ZWT3l4QVVWWWRQdEh3anpybmtfM3lCa1pvVGtSRXdDTWp4RTY3UHNtZ2ozc09xeW5lVEhpNVU4dzZhcGxBOUtXa3FaMW8zTnRqbDNfUDc4Zkd0SlVMdUpENHhVTGhULU1lbTJZUWZTMWRMRWJZN1RtQjZiN0JuU1pSbnExbXZVVl83aGpYbXowNWdPcG51dTlWa3FHd2dtWWJqblp4aXdEdzE2dHRoR2JUOWpGa2xfTWxTVzAybTN5N2p3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "New York Is Overdue for Another Crackdown on Blocking the Box &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "New York Is Overdue for Another Crackdown on Blocking the Box - Bloomberg.com",
-"ts": 1796301015,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Ethiopia's Prime Minister Abiy to become president following constitutional changes &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Ethiopia's Prime Minister Abiy to become president following constitutional changes - Reuters",
-"ts": 1796309016,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOUUxajEtLTQyTVA2b1dtRjBaQmNXaV9sY3pnYzFLM2lCb1hkOVRZUExaZVJNU083TWRNbFhvVDVpVUh3VU5YR0FhR1B3UDNsUGl0ODRUSEhvS0tYcDlFUGFzc1Vvdw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Jensen Huang is sworn in before testifying in front of US lawmakers &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Jensen Huang is sworn in before testifying in front of US lawmakers - Reuters",
-"ts": 1796313966,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/senator-warren-calls-trump-ownership-of-nvidia-stock-huge-corruption-scandal-5065052",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"NVDA"
-],
-"title": "Senator Warren calls Trump ownership of Nvidia stock \u2019huge corruption scandal\u2019",
-"ts": 1796314006,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2tRZTFtX2hsU2prb2w4Y0ZQZGNnWUJjNFR1UXd3eHdUMU5aY0RNNmhqTHhyd2dLNjN4N0JPam1id1BzUkxfU3JpYlpfSklxT1hiUVdYVHBDZU5DclVJd0dVZnlGMjB5MllGYklqbzBvcnFYaGhjakhJaDczWF96TXkteWpNbzJFVDM5TG9GSnZocmJZOUU4LTNlY0U0a0VKNFo3b1ByRUZ2THlUNURET0pjTQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Crypto \u4e3b\u6d41\u5a92\u9ad4",
-"summary": "Crypto Insiders Urge Calm as AI Fears Fuel Brutal Bitcoin Rout &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"BTC"
-],
-"title": "Crypto Insiders Urge Calm as AI Fears Fuel Brutal Bitcoin Rout - Bloomberg.com",
-"ts": 1796314383,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065053",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"TSLA"
-],
-"title": "Tesla shareholders set to meet as SpaceX merger talks loom",
-"ts": 1796314714,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pV1U0bjE4b3hSVlNDZ0VnbTBSYTExVWZ2Qkl3S2xTZ3hkSWhieUF2VEhCWkdVT2NKN2o4VExfcTIwQS1TNEgzay1hZWRoSnVsQ0FvbWxPaDJDbjUzYzAwcWdYR0JtUWlacWNEQ0RVOUNsbFlpdU11Q2xpSHZydw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Jensen Huang says he doesn't believe Nvidia sold restricted chips to China &nbsp;&nbsp; Reuters",
-"tags": [
-"NVDA"
-],
-"title": "Jensen Huang says he doesn't believe Nvidia sold restricted chips to China - Reuters",
-"ts": 1796314779,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679223-nscale-pushes-back-ipo-to-2027-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Nscale pushes back IPO to 2027 - Bloomberg",
-"ts": 1796314807,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679222-remitly-global-assigned-buy-equivalent-rating-at-oppenheimer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Remitly Global assigned Buy equivalent rating at Oppenheimer",
-"ts": 1796314841,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679228-roundhill-russell-2000-0dte-covered-call-strat-etf-declares-0_113-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Roundhill Russell 2000 0DTE Covered Call Strat ETF declares $0.113 dividend",
-"ts": 1796314881,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679229-roundhill-nasdaqminus-100-0dte-covered-call-strat-etf-declares-0_1155-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Roundhill Nasdaq-100 0DTE Covered Call Strat ETF declares $0.1155 dividend",
-"ts": 1796314891,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679230-roundhill-s-and-p-500-0dte-covered-call-strategy-etf-declares-0_1313-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Roundhill S&P 500 0DTE Covered Call Strategy ETF declares $0.1313 dividend",
-"ts": 1796314927,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679220-meta-rethinks-hardware-strategy-weighs-new-handheld-device-amid-ai-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Meta rethinks hardware strategy, weighs new handheld device amid AI push",
-"ts": 1796315047,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Users can fund their savings balances from a Solana wallet. The update adds a way to deposit, not a Solana lending market.",
-"tags": [
-"SOL",
-"USDT"
-],
-"title": "Aave App Adds USDC and USDT Deposits From Solana",
-"ts": 1796315118,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679232-incyte-posts-trial-win-skin-disease-drug-povofortay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Incyte eyes label expansion for skin disease therapy Povofortay after late-stage trial win",
-"ts": 1796315192,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Block",
-"summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
-"tags": [
-"ETH"
-],
-"title": "StarkWare pitches quantum-resistant \u2018vault\u2019 to replace Ethereum as Starknet\u2019s settlement layer",
-"ts": 1796315400,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -866,7 +631,7 @@
 },
 "_last_check": 1796313669.462888
 },
-"last_run": 1796315459.6208355,
+"last_run": 1796316070.9908483,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2011,6 +1776,7 @@
 "0cf6f8673e42bf08": 1795509048.248571,
 "0cf82903d129fd4e": 1795206646.9615252,
 "0cf8e6ab9db61ed4": 1796282429.400004,
+"0cfb735e405af557": 1796316031.3576255,
 "0d00768d062be825": 1795762854.7980394,
 "0d06ecbe75cc13df": 1795906856.288145,
 "0d077a06cee1d927": 1796022067.383491,
@@ -5526,6 +5292,7 @@
 "369336d727a6ba72": 1795518630.6097414,
 "3693899c295dc517": 1796041234.008324,
 "369519ff70ddd8e8": 1795676460.7256558,
+"36964c793f1492a1": 1796316031.3576255,
 "36997377860d58ff": 1796161234.2758532,
 "369bdf127f5834e6": 1795903251.9242687,
 "369e8958c19c8b19": 1796246431.886873,
@@ -9457,6 +9224,7 @@
 "64f09d325cc86242": 1795162226.0088658,
 "64f18ce021344c93": 1795807851.5254076,
 "64f5a4189d41eacb": 1795590061.8943424,
+"64fd65a6c407dc9c": 1796316031.3576255,
 "64feadef0ec486e9": 1795158052.8119109,
 "64fee87b9812e7f4": 1795528853.639959,
 "65001aee46dddccb": 1795203048.0303638,
@@ -10844,6 +10612,7 @@
 "74b70689e00c8879": 1796218834.7782488,
 "74bbee9ca5e68e0c": 1795299626.969477,
 "74ca823793c5fe21": 1795158052.8119109,
+"74d1751ccd7ccf1f": 1796316031.3576255,
 "74d550ef03d4b4bc": 1795706591.1578429,
 "74dc0b39cd6d901e": 1796247049.0175638,
 "74dfba28c2d6332d": 1795860053.2022576,
@@ -14088,6 +13857,7 @@
 "9a0b82eeaaf68011": 1796305829.1986892,
 "9a0cd3c826c01654": 1796299260.1680694,
 "9a115b74a9f3f97a": 1795518630.6097414,
+"9a13159bbc2644c3": 1796316031.3576255,
 "9a16112af1125e0c": 1796282429.400004,
 "9a1dfa4c7d7ca4ef": 1795888855.2436125,
 "9a1e5c9679c63b49": 1795190463.808645,
@@ -15823,6 +15593,7 @@
 "aebac8cfb59f25d9": 1796167234.9240212,
 "aebc0982713d4bd1": 1795696248.5226977,
 "aebe4b3443290f71": 1796313658.9156818,
+"aec0f971d7246d64": 1796316031.3576255,
 "aec24eedb88716de": 1796108466.1928072,
 "aec315c6de92f06f": 1795207229.252274,
 "aec34e6a51d159a1": 1795791657.7289705,
@@ -19175,6 +18946,7 @@
 "d5a3a7dab56884dd": 1795710031.8283439,
 "d5a3d3abfca0def0": 1796151660.8541322,
 "d5a9da82be451b5e": 1795417253.931719,
+"d5abcd09364dd740": 1796316031.3576255,
 "d5b02ddc2eb0d6db": 1795128626.024686,
 "d5b03d156cbc26ba": 1795417253.931719,
 "d5b173689c9c9834": 1796200831.1232076,
@@ -22273,6 +22045,7 @@
 "fa27dc575618812d": 1796161234.2758532,
 "fa2da124268e954a": 1795361444.3173711,
 "fa2ec577fe17ee27": 1795270832.3127162,
+"fa2ed4a3c0eb0a8b": 1796316031.3576255,
 "fa3850d9abb92250": 1795503652.5968435,
 "fa4201266592c2d1": 1796108466.1928072,
 "fa43a549cd4a577d": 1795215035.5998106,
@@ -24949,6 +24722,7 @@
 "1b94bbe352c818b5": 1796041234.008324,
 "1b9e7983af0e00e6": 1796209831.288277,
 "1ba0a4006102423a": 1795801826.8673813,
+"1ba2991e13c21377": 1796316031.3576255,
 "1ba33e342cc83431": 1795188034.9607267,
 "1baa829cc802a72e": 1796129429.0985959,
 "1bad7491073111a1": 1796075430.3256483,
@@ -28475,6 +28249,7 @@
 "4bd4c499204221a4": 1795475428.9364932,
 "4bdc7ae81b5ab31d": 1795467030.6505184,
 "4be1c523eed245d9": 1795522135.9361594,
+"4be33a798c3af74c": 1796316031.3576255,
 "4be9629e9e62e06e": 1795248630.3193326,
 "4beb7af436f66c5d": 1796159440.7672877,
 "4bebda69d68a6f91": 1796215830.8816946,
@@ -31941,6 +31716,7 @@
 "7aa0c4f55de1f2cb": 1795780232.2733512,
 "7aa248c821c643c4": 1796304030.9905977,
 "7aa40cdd711235d1": 1795953657.4464734,
+"7aa60da884345912": 1796316031.3576255,
 "7ab7200d837e2647": 1795210249.0756373,
 "7ab76a33e053a741": 1795591229.272574,
 "7abf67b3a58e9d75": 1795946454.1897938,
@@ -32257,6 +32033,7 @@
 "7f00fbb3adae73f4": 1795113043.7219627,
 "7f018b032dd0a012": 1796226640.128481,
 "7f03ebe482574cf1": 1795609856.2963748,
+"7f07bfdbefe1ddb3": 1796316031.3576255,
 "7f0a483ab53dec9e": 1796027448.504413,
 "7f0b80c8cbcffbe6": 1796163038.0045626,
 "7f0b95c7edc3cc34": 1795506030.3055909,
@@ -35185,6 +34962,7 @@
 "a695d3b141fb34a1": 1796208633.4749036,
 "a69b019de99f017c": 1796167844.6746724,
 "a69ccea9c9b3f9b9": 1795179034.7516718,
+"a69d7a9731d607e0": 1796316031.3576255,
 "a6a0b276ef6d1b0d": 1795158052.8119109,
 "a6a26b40e90d523c": 1796308830.805062,
 "a6a3af522761e4e7": 1796200831.1232076,
@@ -35340,6 +35118,7 @@
 "a8ff79ddfd941d0f": 1795528233.5900943,
 "a900565d6f7d971b": 1795957252.8668442,
 "a903f860a0580ce7": 1795676460.7256558,
+"a90894a3ed592ec1": 1796316031.3576255,
 "a91658738fc40aa2": 1795624248.6360343,
 "a918d858e4e26ed6": 1795163442.7197275,
 "a91ab9cc2d4588e8": 1795158052.8119109,
@@ -35357,6 +35136,7 @@
 "a92ee950d1336b2e": 1795530643.2510736,
 "a931455baf8814e4": 1795942852.1130178,
 "a93736856a65717f": 1795213243.8458028,
+"a93b2466597575c2": 1796316031.3576255,
 "a93b31e1bcfce7fa": 1796247049.0175638,
 "a93de2938a558526": 1795361444.3173711,
 "a94507c36012d44a": 1795471829.517248,
@@ -36488,6 +36268,7 @@
 "b769158e7da4f4bc": 1795590061.8943424,
 "b76af3237169c5be": 1795161024.8439593,
 "b76dc7ddd023712e": 1795433441.6814022,
+"b775bd8a668091be": 1796316031.3576255,
 "b7772b61ab31f98d": 1795540230.758373,
 "b777ee76c7fe7dbf": 1795171841.2384393,
 "b778764cb445445e": 1795186857.1059813,
