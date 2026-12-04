@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796406643.112486,
+"ai_last_review": 1796407846.58112,
 "ai_log": [
-{
-"err": "",
-"kept": 13,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 40,
-"ok": true,
-"t": "12-03 15:01"
-},
 {
 "err": "",
 "kept": 6,
@@ -540,103 +531,18 @@
 "n": 7,
 "ok": true,
 "t": "12-04 17:50"
+},
+{
+"err": "",
+"kept": 3,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 12,
+"ok": true,
+"t": "12-04 18:10"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDFIOHNTbk90RlFpS0JGNlRLTEJHOU9nSHdrbGZjaTlrajdnenpHRm40WmxkX2pxOXhtcVEzS1d1VmdCUXNNWGxMU2M3WGtMT1VrVWNES3dWekcwbms0NExBWFg0RlBMRzBpaGV5V2xpNDNhVXhzYXZIODM5ckhpOGw2SWREeGwwNjJ4RnNvZnlCOUJHLWFzNnp6TmcxRFFYZG8tX3hrX1ZvN2V2dmIzUEJ3aWZjT2ZkY1I3cA?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes - Reuters",
-"ts": 1796386459,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9uSVc2SktiSmt5QllNd2RiaE43VTlHV3RpWC1FTWpHRFBwS3ZDMjEtVFdvbWJwQVRyX2NSZ3FOekNGSTU5YlZ1b01uQjhNWGUzclY1dk1tby1mQ2k0Z0RZM2F0aFpZazdvQ3dmbF9SdXhXcVZoVTdhN3NGTDBQTmd2RW9NV3dxNHBXVmVPQnNHcGlmOFduN1RZZUw2RFNYVEhCbUNIRXhxTVZta3VVbGZlaWt0eTAzWHBUckJ3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country - Reuters",
-"ts": 1796390473,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQS05WE1JeXVlakZ3TUdpdnNmTkdXUE0tTUxQNldJdDVhVkpkTkl0cEVhWlo4SVRublllNEJnbUU2Mk5WYUxFZUY0MUZDMXQwcVRIZGlIYWNIcWdOTXNyc2J3dG8zc0lvbl9YeGNXLU9UU2FhUEpBR2REY0xWWjdMT0dWUURkOHd6QWtjRFNKYVRzVHF3VzVHc21lSEljX2hwYXZ6LTRzNTBYbnJBWFBkeEtfc2psQnkyTU1UNWFDNA?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "India lenders may get deposit relief as RBI allows general-purpose bonds &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "India lenders may get deposit relief as RBI allows general-purpose bonds - Reuters",
-"ts": 1796403033,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-"tags": [],
-"title": "CFTC sets out public-interest test for prediction markets",
-"ts": 1796406529,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679671-jpmorgan-in-talks-to-sell-barclays-paris-office-to-british-lender-for-250m---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "JPMorgan in talks to sell Barclays' Paris office to British lender for ~\u20ac250M - report",
-"ts": 1796406697,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4679674-only-two-utility-stocks-earn-strong-buy-quant-ratings-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Only two utility stocks earn Strong Buy Quant Ratings before year-end",
-"ts": 1796407042,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "Under the Dec. 3 proposal, a registered intermediary would handle customer checks and orders, with collateral held by the clearinghouse or its custodian. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [
-"BTC"
-],
-"title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
-"ts": 1796407201,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -645,7 +551,7 @@
 "pct1-": "2026-12-03T09:00",
 "pct24-": "2026-12-04T06:00"
 },
-"last_date": "2026-12-04T16:00"
+"last_date": "2026-12-04T17:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -657,7 +563,7 @@
 "pct1-": "2026-11-27T14:00",
 "pct24-": "2026-12-03T11:00"
 },
-"last_date": "2026-12-04T16:00"
+"last_date": "2026-12-04T17:00"
 },
 "FNG": {
 "cool": {
@@ -687,11 +593,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-04T16:00"
+"last_date": "2026-12-04T17:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-04T16:00"
+"last_date": "2026-12-04T17:00"
 },
 "UST10Y": {
 "cool": {
@@ -724,9 +630,9 @@
 },
 "last_date": "2026-12-03"
 },
-"_last_check": 1796403687.0807881
+"_last_check": 1796407838.9747355
 },
-"last_run": 1796407268.2310483,
+"last_run": 1796407853.1310747,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1047,6 +953,7 @@
 "037eaa8fe28ae46e": 1795591229.272574,
 "0383a00ed123caf7": 1796144461.78664,
 "0387857c9d004b27": 1796375433.1054566,
+"038d274009b232c4": 1796407828.7399838,
 "0394b296d9e8ad4a": 1795676460.7256558,
 "03955fb4e8565157": 1796139047.4538157,
 "03965a08a59d764a": 1796202057.349402,
@@ -1611,6 +1518,7 @@
 "0a5d8a2419f608b5": 1796129429.0985959,
 "0a61d610b950ce68": 1796236833.4025404,
 "0a6265444c2a5775": 1795935654.222812,
+"0a63b4a13323a1db": 1796407828.7399838,
 "0a66415047fdf887": 1796224830.216233,
 "0a695f4cf8d90b1e": 1795625432.3475084,
 "0a6c51fee428ea43": 1796031631.8768036,
@@ -2790,6 +2698,7 @@
 "177f975f595e6c7f": 1796383228.9756207,
 "17807ff0722f7b45": 1796057430.940561,
 "178663f7850bf040": 1795270832.3127162,
+"1786aa44e487bef2": 1796407828.7399838,
 "179a499db7d04524": 1795288830.0626028,
 "179cf4865303cd75": 1796168434.926381,
 "17a024758c742fb6": 1795793446.368434,
@@ -4959,6 +4868,7 @@
 "30e4b39ced1b2105": 1795623036.0267165,
 "30e83343181cba62": 1795708231.1852818,
 "30ec782086b591a7": 1796236250.324015,
+"30f2d57c90ea39c7": 1796407828.7399838,
 "30f81e3922b2d1f7": 1796194856.4897861,
 "30f894445f13b756": 1796229631.7374933,
 "30f89ff60a94b18e": 1795503652.5968435,
@@ -6536,6 +6446,7 @@
 "438985ed9f700a5b": 1796026233.0683048,
 "438e4c984eca7490": 1796334030.3225274,
 "438ed8af6fae059a": 1796223030.5314841,
+"438f7f047ae76b2e": 1796407828.7399838,
 "4394b456b7a01dba": 1796368831.3594801,
 "439597865a43162d": 1795696830.7663484,
 "4398dee433918eaf": 1795263629.5104356,
@@ -10824,6 +10735,7 @@
 "758420ea2df271ca": 1795860053.2022576,
 "7584a80371d3538a": 1796240444.3448653,
 "75891df4483fdf0f": 1795639828.9470375,
+"758a08ee8401c937": 1796407828.7399838,
 "7590000caa4796d7": 1796238634.1235085,
 "7595e038263e4376": 1795207843.4185839,
 "75966d641f0b718a": 1795870855.4280512,
@@ -19570,6 +19482,7 @@
 "daf38223e4276b3e": 1795888855.2436125,
 "daf52090721bd4dd": 1795551028.9998627,
 "daf60e683ec7e393": 1795417253.931719,
+"dafb216f01bd10dd": 1796407828.7399838,
 "daffe33410c0ca51": 1796214656.190859,
 "db013c0ef1af0d26": 1796328070.28962,
 "db02add9a4946471": 1795762854.7980394,
@@ -20817,6 +20730,7 @@
 "e947a4d67a9aad07": 1796138429.6101243,
 "e94a9d9f586e37dd": 1796056247.7017653,
 "e94aeb34a976f774": 1795476641.4529424,
+"e94ea9ac7b90d5f6": 1796407828.7399838,
 "e94f5c90f69d7774": 1796214028.9399843,
 "e950017394ca622f": 1795213243.8458028,
 "e9546b9462bc1852": 1796302244.713181,
@@ -26914,6 +26828,7 @@
 "3619ede51517c40e": 1796200831.1232076,
 "361ab734ea8e9226": 1796121052.2453904,
 "361ee95e76b5f61d": 1795372242.6344337,
+"361f4e6b0fe95d8a": 1796407828.7399838,
 "3621d0e71e2f6db8": 1796120444.36426,
 "3623c9f560cd9e54": 1795544430.7316506,
 "362c649d33908e0b": 1795248630.3193326,
@@ -27528,6 +27443,7 @@
 "3f08ae294365c675": 1796326832.0711453,
 "3f098765a85e6e75": 1795443037.176791,
 "3f0a7b9d22fdcd29": 1796047259.1882281,
+"3f0ba1713785ac6e": 1796407828.7399838,
 "3f1407ca7cece2e2": 1795383635.4668539,
 "3f15597672bcebd7": 1796307044.2158053,
 "3f24d35283bcf9c0": 1796282429.400004,
@@ -28978,6 +28894,7 @@
 "5392100a26b70392": 1795593649.7417002,
 "5392220f37352d34": 1795563042.5781112,
 "5392dc7a05d101bc": 1796367664.8511019,
+"53938f409c97b01a": 1796407828.7399838,
 "539392ef1f276bae": 1795676460.7256558,
 "5393dab7e44c5f7e": 1796339430.0709174,
 "53951caaf02ac977": 1795330854.3874993,
@@ -31173,6 +31090,7 @@
 "70ca1b0db00564c1": 1796367664.8511019,
 "70ca3c9387ab469f": 1796214656.190859,
 "70ca3ec286e4afc5": 1796161234.2758532,
+"70cb4f993d8a7841": 1796407828.7399838,
 "70cc978486458610": 1796311233.5458186,
 "70cf7c746d334ab6": 1795678832.400374,
 "70d07529afce21f9": 1796050860.3488047,
@@ -35570,6 +35488,7 @@
 "ac6e48c4fa34e97e": 1795676460.7256558,
 "ac70748702e24894": 1796025032.634161,
 "ac7734bb6aeb09a8": 1795446634.8296096,
+"ac799b864b719537": 1796407828.7399838,
 "ac7d810b4ba2d83e": 1796079041.7841763,
 "ac8a1f88803ad353": 1795432232.053469,
 "ac8d217e539c34e9": 1796224232.030638,
@@ -35869,6 +35788,7 @@
 "b05dd7b41907ffc0": 1796310634.8550246,
 "b05fca327f46a4e2": 1795591229.272574,
 "b062faacbf0e667d": 1795296030.3754878,
+"b070ff6459353da0": 1796407828.7399838,
 "b0726a67c8dad3c7": 1795785630.7624412,
 "b0732109c46b6bc0": 1795791657.7289705,
 "b07382c1207c3f11": 1795935654.222812,
@@ -37937,6 +37857,7 @@
 "cb909985ded38978": 1796302862.3972292,
 "cb922486c33aeb59": 1795522831.0620425,
 "cb9346a946c4c1bb": 1796162454.5682402,
+"cb96180d50097589": 1796407828.7399838,
 "cb99ce8984611c77": 1796194856.4897861,
 "cb9a6d1c12540ab6": 1795856453.7353785,
 "cb9adb60a32e3256": 1796403029.5589218,
@@ -39115,6 +39036,7 @@
 "daf0453283264bd7": 1795591229.272574,
 "daf9d5dd1ebfa786": 1795813255.657252,
 "dafac34db9d3f340": 1795207229.252274,
+"dafbbda57433fef9": 1796407828.7399838,
 "dafe8befdfd080d7": 1796230862.6309278,
 "dafe99f71a2e806a": 1796022067.383491,
 "db00a2d0961072cf": 1796407257.9111152,
