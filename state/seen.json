@@ -542,7 +542,98 @@
 "t": "12-04 22:11"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bitcoin Magazine",
+"summary": "&#9654; Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green .",
+"tags": [
+"BTC"
+],
+"title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+"ts": 1796417433,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
+"sent": "\ud83d\udcc9",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal &nbsp;&nbsp; Bloomberg.com",
+"tags": [
+"NVDA"
+],
+"title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal - Bloomberg.com",
+"ts": 1796421289,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4679753-ascend-wellness-to-sell-pennsylvania-and-michigan-assets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Ascend Wellness to sell Pennsylvania and Michigan assets",
+"ts": 1796422384,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Block",
+"summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+"tags": [
+"BTC",
+"MSTR"
+],
+"title": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+"ts": 1796422411,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "The chipmaker expects to file by Dec. 9 and says it is reviewing whether certain shipments in Taiwan complied with US export rules.",
+"tags": [
+"NVDA"
+],
+"title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
+"ts": 1796422494,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/frontier/ai/king-charles-hosts-launch-of-10-nonbinding-ai-principles",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "Nvidia, OpenAI and Anthropic helped shape guidelines that call for testing AI systems before deployment when they could cause severe harm.",
+"tags": [
+"NVDA",
+"OpenAI"
+],
+"title": "King Charles Hosts Launch of 10 Nonbinding AI Principles",
+"ts": 1796422767,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -632,7 +723,7 @@
 },
 "_last_check": 1796419855.5180862
 },
-"last_run": 1796422272.8782945,
+"last_run": 1796422836.670099,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -4247,6 +4338,7 @@
 "2942224834979430": 1796242235.292265,
 "2953dc0b48b1fa6c": 1795429229.2000046,
 "2954f3c76e65b006": 1796047259.1882281,
+"295c2ddf922713c7": 1796422826.7817895,
 "295db247e12ec066": 1796082629.4660003,
 "2966ece70e13d96d": 1796028631.547042,
 "296727a738b064cb": 1795557671.7965958,
@@ -8971,6 +9063,7 @@
 "608a1bee61bdebca": 1795550453.8306692,
 "608f44dabb13c6e9": 1795546854.1753333,
 "608f7ce501d617fb": 1795260033.994427,
+"608fe734820c316e": 1796422826.7817895,
 "6098245a7a04d716": 1795278032.714273,
 "609bade713cc63c8": 1795785630.7624412,
 "60a2a4e6733fd6c5": 1795681229.4283245,
@@ -10033,6 +10126,7 @@
 "6c866efb77794eab": 1796110246.1322887,
 "6c86ed634bac495f": 1795939252.2263567,
 "6c8808552443bbe3": 1796383858.2787082,
+"6c8dfeab2f72c2a1": 1796422826.7817895,
 "6c8f2cd93c5e2269": 1795417253.931719,
 "6c95f4b2805ae258": 1796243449.2263646,
 "6c9813eba682a575": 1796198457.1348119,
@@ -10410,6 +10504,7 @@
 "7085799ebfc86255": 1796418630.6063235,
 "708c297c214994bc": 1796325034.3817234,
 "708fa4caa16305a8": 1795681844.8274992,
+"7090e4df2f44f1a2": 1796422826.7817895,
 "7091062c62905ba7": 1795773028.937247,
 "709164073e7e1dbe": 1795531831.1995533,
 "70939c96aa4c625b": 1796214656.190859,
@@ -12928,6 +13023,7 @@
 "8ce48eddd61c0b13": 1796281261.102969,
 "8ce63a96fa5c14b6": 1795458034.7524655,
 "8cf34df59531880d": 1795540831.5959532,
+"8cf3d20484ecabc7": 1796422826.7817895,
 "8cf5e70a60f3273f": 1795390827.3373022,
 "8cfd8b7a31566ab1": 1795417253.931719,
 "8d00a09f05d40a50": 1796164832.424099,
@@ -13692,6 +13788,7 @@
 "956703e496ceca6f": 1795705840.908299,
 "956d6aefb9bde022": 1795935654.222812,
 "95841f5662edb56e": 1795643428.3749917,
+"9586f1c2eb12db62": 1796422826.7817895,
 "95935aa925dc6428": 1796281261.102969,
 "95975e479102a5d1": 1795437044.2825282,
 "95a4419e65fe67e6": 1795504830.6007786,
@@ -13716,6 +13813,7 @@
 "95dfb429e584f03d": 1796208633.4749036,
 "95e58351b06d3de5": 1795762854.7980394,
 "95e5a8392ace7599": 1796148644.7752624,
+"95e916f83b3d6bae": 1796422826.7817895,
 "95f18a861adabbea": 1796194856.4897861,
 "95fe098d4a150d2b": 1796402433.6452858,
 "9603a2ba1d0bb385": 1796145633.938801,
@@ -14809,6 +14907,7 @@
 "a27ee5fb5282e180": 1795433441.6814022,
 "a27f699da076b54a": 1796109634.2875712,
 "a28060a88c3bd349": 1795593027.5061767,
+"a28139ea736cc1d2": 1796422826.7817895,
 "a281ea3911c1a358": 1796224232.030638,
 "a284ee3bb75500d9": 1795267232.6333885,
 "a288117988045fa0": 1796155833.3891125,
@@ -15466,6 +15565,7 @@
 "aa59f46e17ff9337": 1796140859.7010095,
 "aa608e0feca19d65": 1795696248.5226977,
 "aa60aee61556880d": 1795455052.801025,
+"aa61acd312e84ce1": 1796422826.7817895,
 "aa6784b459faee2d": 1796296831.6480513,
 "aa68576cbdb41102": 1796389839.61595,
 "aa6a40d7e7ef7365": 1795256429.6,
@@ -21811,6 +21911,7 @@
 "f3887f8a9a6e2f44": 1795849256.7349327,
 "f38f1f72ef28f578": 1796194856.4897861,
 "f397b27fd6b941a5": 1796404231.3877952,
+"f398020fac8c817f": 1796422826.7817895,
 "f399fc48c920d670": 1796219428.1035714,
 "f39a404b50b5e073": 1796043657.8681297,
 "f39c8a8ce68faa18": 1796024432.2225688,
@@ -25717,6 +25818,7 @@
 "2456248b5c569684": 1796167234.9240212,
 "24572e48ab6f18d3": 1796078436.6875944,
 "2457ac45f26a4fdb": 1795770632.5722563,
+"2457fbe5972758f9": 1796422826.7817895,
 "245a1e709697606b": 1796194856.4897861,
 "246046dd2923f87f": 1796118030.072904,
 "24648a7293b6e5e8": 1796128830.2560432,
@@ -25768,6 +25870,7 @@
 "24f2f52e3a5fdb3e": 1796367664.8511019,
 "24f435ea7c8da627": 1796146259.3109272,
 "24f6c278ab10a8ba": 1796220647.206334,
+"25040ce1a79cff81": 1796422826.7817895,
 "250f0165bdc6941c": 1795288830.0626028,
 "251141094497eac8": 1796399430.3759124,
 "2513f3a0fb2055c7": 1795418428.136051,
@@ -26333,6 +26436,7 @@
 "2c48771a6431de47": 1796133657.4268227,
 "2c4cab98fc143034": 1796074247.927058,
 "2c4da6e55c85bf72": 1795558232.1874566,
+"2c4f606241b39794": 1796422826.7817895,
 "2c51c710fa6a940a": 1795590061.8943424,
 "2c520056b3b87ad3": 1795536630.3897965,
 "2c537eb984540cbb": 1795623036.0267165,
@@ -27507,6 +27611,7 @@
 "3c38dca82ba899b9": 1796399430.3759124,
 "3c38eb5a02d22757": 1796194856.4897861,
 "3c3a8ebd0d40da3d": 1795555232.067856,
+"3c3f5e6a40cc0c80": 1796422826.7817895,
 "3c41c23d1f895c7f": 1796108466.1928072,
 "3c41dd9bafbb38ee": 1795475428.9364932,
 "3c4600a9be166d47": 1795551028.9998627,
@@ -28678,6 +28783,7 @@
 "4c94d6e657f2666c": 1795534256.8197846,
 "4c993af393072c1f": 1796057430.940561,
 "4c9b22f74beab40c": 1795445431.26689,
+"4c9f4b2ea5bbaba8": 1796422826.7817895,
 "4cb09629cd541701": 1796282429.400004,
 "4cb8ce9740c3d681": 1795215655.5559592,
 "4cb9fe7feb419c57": 1796282429.400004,
@@ -31401,6 +31507,7 @@
 "70f8a53d8beb4eac": 1796108466.1928072,
 "70fa6bec003ee4c5": 1795432232.053469,
 "71016bf56b3ddc65": 1796390431.1791706,
+"710822060e527d0c": 1796422826.7817895,
 "71193b9ae926b57b": 1796058631.074054,
 "711af29f4dae4bee": 1795422646.5028543,
 "711d5f66dfba7bff": 1795935654.222812,
@@ -31461,6 +31568,7 @@
 "71cf4cedfb368bc8": 1796383228.9756207,
 "71d1497b1b46ef9a": 1795592432.2719753,
 "71d36c6fe4b7247a": 1795432832.338493,
+"71dbd7d0ed867496": 1796422826.7817895,
 "71dc523055c65c59": 1795303229.7491117,
 "71dd746b8db6b120": 1796379635.9541621,
 "71de68b6782422ed": 1796194856.4897861,
@@ -33547,6 +33655,7 @@
 "8de763c183330b45": 1795353633.3883834,
 "8def99738ba4daa4": 1795555842.034609,
 "8df254a6d4c2ebec": 1796308249.838974,
+"8df445be3bc91eee": 1796422826.7817895,
 "8df9d76614471a28": 1795521037.4676359,
 "8dffa48c968a6eac": 1795218028.1279197,
 "8e01e4867c944caf": 1796374232.9625723,
@@ -34419,6 +34528,7 @@
 "99fe827f34cbf3d9": 1795641629.05843,
 "9a0848b21f653aad": 1796401847.0257866,
 "9a0ed1f3b5bbe549": 1795630228.6639032,
+"9a1335ab54a1602e": 1796422826.7817895,
 "9a162891cc0e8e9a": 1796113845.1496031,
 "9a16d75b5cfb5cd7": 1795420852.275863,
 "9a196fa0d9a42bad": 1795813828.4771423,
@@ -42089,6 +42199,7 @@
 "ffcf7eb9781da8c1": 1796116828.947803,
 "ffd85866d7e23822": 1796223661.9600227,
 "ffd96308bc113286": 1795476641.4529424,
+"ffda207d68d5b9db": 1796422826.7817895,
 "ffda621df7fdcc4e": 1795775445.7050078,
 "ffdb9123d004e920": 1795299626.969477,
 "ffdd9cdf59461ebe": 1795531831.1995533,
