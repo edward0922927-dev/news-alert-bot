@@ -542,7 +542,165 @@
 "t": "12-07 13:32"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVJWZ3NzMXBxbTNCT0t0WTFpeFJxNWwzNTctNGVMS2gyQmpSa0QwTDBveC1ZZGhLWVZCYkF3VXZEUWNrcmFhbEdYYUtsR0pyd0M1Q01mcWlSUWVHb1hqUmpuNk5XcFpQeUJOUS00ZXhRU1pZM2UwRnlDZGxoZHlLSUtISkJhRXNKUy01ZDR0UkNwckV4YzNqV3JxSENYbzdDcmdWMkhjZWRJSmMxV242NHF4YVV6eHNuZE00anFB?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "French holdout student protesters risk losing a year as they keep up the struggle &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "French holdout student protesters risk losing a year as they keep up the struggle - Reuters",
+"ts": 1796636623,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uSmpUS1RXM2JocFZSWG5yR2pWU1lHRzNCT0dpS1hWcTJyQnpmV3Z6T1Bqd2ZVbjZ5cXQya3dVZlhfRmRqbHhnTURNOERoTlhuWXl3NU5iR25iRjVQVU5OVWVyckxJMzdtSllhVUVMMmw?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u878d\u8cc7",
+"summary": "Eisenkot\u2019s gambit to oust Netanyahu &nbsp;&nbsp; Financial Times",
+"tags": [],
+"title": "Eisenkot\u2019s gambit to oust Netanyahu - Financial Times",
+"ts": 1796645641,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2VNdmpzT2x4Mkk4M2RZLUxIdGdNOUJ4Z1MyS1BRaUlXNzgtdHNLZzU5RnFZQ3psU1BFaU1sOTZRV2JtWm0wTVVRLXNrVDdWOHRBOV8xenFUSDVTZk1CbkpkNEZWdEpRV3o1X0ExWXVTTzJEdm5IdzZ5aU02SEdfSzJXSFc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u878d\u8cc7",
+"summary": "Regulator probes executives named in damning Man City ruling &nbsp;&nbsp; Financial Times",
+"tags": [],
+"title": "Regulator probes executives named in damning Man City ruling - Financial Times",
+"ts": 1796646989,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "MarketWatch",
+"summary": "Micron\u2019s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+"tags": [
+"MU"
+],
+"title": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+"ts": 1796649960,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOE5vLTZZRFNYa0szMzNDVy1xVDRleldhdTFjWlZpUTlrSnFtOTZNcUZGV0I2cE51T0VjbEFqSG4xUmNtOU5xTEVWZWRvRUdlT0dWVkpMdXFZckhmMS1HUUZiakhlRGJQNGV0SmpwYkxUclEyN0c0emU0TTBZcXo2U2VDbzF3YUluSXo1aU1OV1hBdkU3cVlrekVVbno0N3Z3bHBSdVJ5UHphSHk0ZUs4OVF6RQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Grand Theft Auto VI unlikely to derail Roblox recovery, Bank of America says &nbsp;&nbsp; CNBC",
+"tags": [],
+"title": "Grand Theft Auto VI unlikely to derail Roblox recovery, Bank of America says - CNBC",
+"ts": 1796650141,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Cointelegraph",
+"summary": "Strategy\u2019s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
+"tags": [
+"BTC"
+],
+"title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+"ts": 1796650185,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "Bitcoin touched $48,736.65 on Coinbase on Monday and fell to $47,581.22 by 11:00 UTC, still 2.6% above Sunday\u2019s close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"tags": [
+"BTC",
+"COIN"
+],
+"title": "Bitcoin rebounds 19% from its weekend low, then slips back below $48,000",
+"ts": 1796650242,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4679939-coreweave-files-to-offer-7m-and-93m-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"CRWV"
+],
+"title": "CoreWeave files to offer 7M and 93M warrants",
+"ts": 1796650401,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4679914-bitcoin-rebound-holds-near-47k-after-slumping-to-41k-on-the-weekend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"BTC"
+],
+"title": "Bitcoin rebound holds near $47K after slumping to $41K on the weekend",
+"ts": 1796650490,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bitcoin Magazine",
+"summary": "Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC Strategy (MSTR) bought 500 bitcoin for $24.1 million last week. This post Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+"tags": [
+"BTC",
+"MSTR"
+],
+"title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+"ts": 1796650599,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4679941-archer-aviation-unit-gets-80m-contract-from-middle-east-customer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Archer Aviation unit gets $80M contract from Middle East customer",
+"ts": 1796650626,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +710,7 @@
 "pct24+": "2026-12-07T06:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-07T11:00"
+"last_date": "2026-12-07T12:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +723,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-07T11:00"
+"last_date": "2026-12-07T12:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +753,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-07T11:00"
+"last_date": "2026-12-07T12:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-07T11:00"
+"last_date": "2026-12-07T12:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +790,9 @@
 },
 "last_date": "2026-12-04"
 },
-"_last_check": 1796646662.1764376
+"_last_check": 1796650960.44991
 },
-"last_run": 1796650351.895626,
+"last_run": 1796650964.091779,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -857,6 +1015,7 @@
 "02175a0dd9eee04a": 1795819230.3950114,
 "021d21f02cc91661": 1796403678.1202497,
 "021d9674c6a166f5": 1795620650.8661814,
+"02203341d4f34d21": 1796650952.9723167,
 "02229a46fc1f9f30": 1795888855.2436125,
 "0224349908e0b1c1": 1796482858.666222,
 "022cab486f23feb4": 1795694458.977991,
@@ -1088,6 +1247,7 @@
 "04bb81235c10b6a6": 1796282429.400004,
 "04c7c2f2435f9ab5": 1796029261.4072678,
 "04c7c4ec9f0e029f": 1796367664.8511019,
+"04cf8b9758264965": 1796650952.9723167,
 "04d1f85fa4d29a38": 1796209264.1348398,
 "04d63f5798784cdd": 1796368831.3594801,
 "04dc70ec60d5625c": 1795695031.8096206,
@@ -1376,6 +1536,7 @@
 "08223e6eb32fae23": 1796371834.1356897,
 "0824828a6b588c2d": 1796074247.927058,
 "0824bb7d54df0c00": 1795860053.2022576,
+"08265182cad2e93c": 1796650952.9723167,
 "0826fdcb532b428c": 1795555842.034609,
 "0827ad5388904a3c": 1795767032.9726915,
 "082a3d74963ba835": 1795594228.8530045,
@@ -3835,6 +3996,7 @@
 "233419d6051a9fba": 1795512646.8371634,
 "23366ecf853f25fd": 1796382065.4283621,
 "2337d93a74eff948": 1796389258.214654,
+"2338bf5286b51bae": 1796650952.9723167,
 "233a6d9c2199bbdf": 1796161829.9565237,
 "2341be30c085792b": 1796544049.0400372,
 "2343996cfa053673": 1795706591.1578429,
@@ -4872,6 +5034,7 @@
 "2ec8053ae3c44bbe": 1796554850.9575481,
 "2ecce2b5d1cc134a": 1796109634.2875712,
 "2ecd12e4175189f5": 1796205658.5109775,
+"2ece14d363095822": 1796650952.9723167,
 "2ed05ef86cfc8dae": 1795598431.8352804,
 "2ed3698d677b0d3c": 1796112055.7466068,
 "2ed76a63923cf3fb": 1796030433.0231192,
@@ -6008,6 +6171,7 @@
 "3b7b53b65b36904d": 1795856453.7353785,
 "3b7c747c026d8416": 1796207448.7086146,
 "3b8275ba15da7c20": 1796122858.367815,
+"3b8521e5dd8b35e0": 1796650952.9723167,
 "3b854bed0e793fa3": 1796403029.5589218,
 "3b8dd25e7d860fee": 1795526928.1659977,
 "3b9136c565b7f698": 1795822827.0893352,
@@ -11407,6 +11571,7 @@
 "77486ecab0880165": 1796426430.32826,
 "7748dd3c355087f7": 1796048436.7599683,
 "7749a949dac7efb4": 1795632030.5923052,
+"774ce4cd305f1f24": 1796650952.9723167,
 "774de1e73f25fe32": 1796073631.465846,
 "774eadec7574371b": 1796468453.7457905,
 "7755f189d95e055e": 1795445431.26689,
@@ -12996,6 +13161,7 @@
 "8813961bc140dc46": 1796041848.961333,
 "8813fd8e35ec44c2": 1795503652.5968435,
 "8814b2579aa75df7": 1796073032.9342272,
+"88175b4b5b411106": 1796650952.9723167,
 "88198b4dac7d60f3": 1795626628.8382757,
 "881fae909be595e4": 1796319050.320696,
 "882031a0095f8f42": 1795512028.924125,
@@ -14065,6 +14231,7 @@
 "93cda44444c3507d": 1795896052.339509,
 "93d1708f6211f1fd": 1796373628.220706,
 "93d242611da212ad": 1796218249.009919,
+"93d5046a7c06a85c": 1796650952.9723167,
 "93d66c3caad18d3b": 1795676460.7256558,
 "93d7bc4b61678ca1": 1795522831.0620425,
 "93d99b1c2caacfcb": 1796464854.8536944,
@@ -14445,6 +14612,7 @@
 "980a175101883fac": 1796108466.1928072,
 "980cf94514855c2a": 1795465231.749326,
 "980f793d022eb6ce": 1796544049.0400372,
+"98124022bb50d15b": 1796650952.9723167,
 "9814b177733dcb19": 1796426430.32826,
 "98175c77b72b7371": 1796160029.8210528,
 "9817bdc4a136c2d3": 1796424630.4841099,
@@ -17220,6 +17388,7 @@
 "b71f23ffcb82fdeb": 1795530643.2510736,
 "b71ff39821bc93a1": 1795540230.758373,
 "b7223810d35ff4d8": 1795791657.7289705,
+"b72ee2e1e95b82af": 1796650952.9723167,
 "b72f4a62428a2fbd": 1796389839.61595,
 "b73ccbe635f226b0": 1796409631.7628834,
 "b744f4f75b0823a9": 1796544049.0400372,
@@ -24204,6 +24373,7 @@
 "043ec878328135b2": 1795813828.4771423,
 "0442b4277b4b88ac": 1796108466.1928072,
 "0447d6a2055e1712": 1795525255.0446622,
+"04489e6eaee5a11c": 1796650952.9723167,
 "044a16cb886fed11": 1796626858.493912,
 "045058a6c6ed7bc5": 1796242834.485994,
 "04524e6c1725cba9": 1796160652.9027019,
@@ -24982,6 +25152,7 @@
 "0dcdbfa902cf5d66": 1796135446.8972273,
 "0dcf015d09cb1d6b": 1796022067.383491,
 "0dd0ba11e0540a2d": 1795676460.7256558,
+"0dd38661088c3b20": 1796650952.9723167,
 "0dd612148daa8e43": 1795709427.780215,
 "0dd87990f61fe013": 1796368831.3594801,
 "0dde0d5d41610927": 1795625432.3475084,
@@ -25175,6 +25346,7 @@
 "10190ddd9e1604aa": 1796060430.678101,
 "101e68c090f2289c": 1796311233.5458186,
 "102623d2491e4b77": 1796322034.904743,
+"102c1b19afb7677c": 1796650952.9723167,
 "1036beb672e7d06c": 1796311233.5458186,
 "1037adbb2e152f5b": 1796113845.1496031,
 "103c6be45cecf39e": 1796165428.6863651,
@@ -25392,6 +25564,7 @@
 "12a306ada4660454": 1796626858.493912,
 "12a4843169a439b2": 1796468453.7457905,
 "12a59a6084206c05": 1795519236.0489879,
+"12a894d3f14889b8": 1796650952.9723167,
 "12a8cbe49a697ef4": 1796242834.485994,
 "12afd4d156419784": 1795680630.041649,
 "12b04e56911b36bb": 1796312431.1120925,
@@ -28415,6 +28588,7 @@
 "3831a024a9a19b44": 1796479256.5335433,
 "38353522d0c8f3df": 1796108466.1928072,
 "383e7a1aa9fb1d89": 1795802456.7493534,
+"384182a73202bad7": 1796650952.9723167,
 "3842a478f9d72972": 1795515632.47442,
 "3844150b43977ead": 1796422229.376794,
 "3845f865242f8df5": 1795559445.342183,
@@ -29119,6 +29293,7 @@
 "42123583d666b07a": 1796043657.8681297,
 "421c1c2ddf9757bd": 1795546854.1753333,
 "421ca819b7136850": 1796383228.9756207,
+"421d607178aa462d": 1796650952.9723167,
 "421efea11621541d": 1796338228.2591507,
 "422130d02ac83a12": 1795818029.4388015,
 "4222fe7348bf17e9": 1796401847.0257866,
@@ -32220,6 +32395,7 @@
 "6a785b2bd59b8638": 1796647831.8185995,
 "6a7a8cb945e7bdda": 1796384444.8573089,
 "6a7ae3fbb835b011": 1795445431.26689,
+"6a7c7d76b5298100": 1796650952.9723167,
 "6a83b4388cc3b323": 1796544049.0400372,
 "6a86a8b0a36808a1": 1796252458.0936038,
 "6a87f3bfb0b4199f": 1796212234.223958,
@@ -33644,6 +33820,7 @@
 "7c846509b7b4be19": 1796048436.7599683,
 "7c88221531201c29": 1796249433.2005055,
 "7c8b0e5129476d06": 1796409631.7628834,
+"7c8f7d66ceae8042": 1796650952.9723167,
 "7c8f9bad56e02548": 1795716053.6620038,
 "7c9266be2c9a5cd0": 1795638031.9336524,
 "7c929577127624ba": 1795676460.7256558,
@@ -34715,6 +34892,7 @@
 "8a44ae280cf14205": 1796232647.9701848,
 "8a4c7396aae0f5dc": 1795786246.6368158,
 "8a5023c8a9e8eeb1": 1796142037.425155,
+"8a51074210355e6c": 1796650952.9723167,
 "8a524ee3d2e54bd8": 1796504452.1751518,
 "8a594f6445752edc": 1796380835.5904388,
 "8a60ec30bec2fbf7": 1796196034.6350765,
@@ -37343,6 +37521,7 @@
 "ac5f6a1d2b5215a3": 1795503652.5968435,
 "ac6358c8072cc9db": 1796322656.7026563,
 "ac65ac527c537c1f": 1796310063.7792642,
+"ac682ab7fbe55cb8": 1796650952.9723167,
 "ac6c4eb985714f47": 1795610433.6240678,
 "ac6e48c4fa34e97e": 1795676460.7256558,
 "ac70748702e24894": 1796025032.634161,
@@ -41669,6 +41848,7 @@
 "e3566a261d05ca17": 1795860053.2022576,
 "e35ad686f50da04e": 1795687256.8125465,
 "e35ff1b9a770a435": 1796026840.5249012,
+"e360e6d0fd443eed": 1796650952.9723167,
 "e36119e2f1fddbe1": 1795782035.457038,
 "e367c8ef60af5bdb": 1795503652.5968435,
 "e368bcb63a0553a3": 1796308830.805062,
