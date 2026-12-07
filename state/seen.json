@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796669449.7630959,
+"ai_last_review": 1796670665.7801569,
 "ai_log": [
-{
-"err": "",
-"kept": 5,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 16,
-"ok": true,
-"t": "12-05 15:01"
-},
 {
 "err": "",
 "kept": 5,
@@ -540,77 +531,18 @@
 "n": 22,
 "ok": true,
 "t": "12-07 18:50"
+},
+{
+"err": "",
+"kept": 4,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 12,
+"ok": true,
+"t": "12-07 19:11"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazRtSVNMaVVpTi12aTJ4eFRaNEdaTVFjRVlIMkpvSzY1TG9Yams0UkJDTzUwZ1BOZ0RBM3UwNnZIVUpMcFRDdkJ2WnhPeEw4VVk0aEJZQ0EzYndybHNwNEJZQTlIUWxnekE3UVpvSE8xZVB3eVI3emZ2RUw1dEgzQjBTNmRlbzR5cS1reGpJWnFJNEgzZzJFTXlTRGtWVEVPelcyeEE0UlotVmJxWGtjeVp3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg \u5b8f\u89c0",
-"summary": "Revlon Seeks Deal to Refinance $1.5 Billion Loan at Hefty Cost &nbsp;&nbsp; Bloomberg",
-"tags": [],
-"title": "Revlon Seeks Deal to Refinance $1.5 Billion Loan at Hefty Cost - Bloomberg",
-"ts": 1796657831,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4680087-mercadolibres-move-into-digital-banking-is-expected-to-pay-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "MercadoLibre's move into digital banking is expected to pay off",
-"ts": 1796669555,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4680086-cyberattacks-disrupt-businesses-force-whi-holdings-to-withdraw-ipo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Cyberattacks disrupt businesses, force WHI Holdings to withdraw IPO",
-"ts": 1796669558,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "Bitcoin rebounded toward $48,000 on Monday after falling below $41,000 over the weekend, but the recovery has yet to show convincing evidence that buyers are returning. The weekend crash marked Bitcoin&#039;s lowest level since January 2024, as concerns about advances in artificial intelligence and quantum computing intensified fears over Bitcoin\u2019s cryptographic security. While the subsequent\u2026 Rea",
-"tags": [
-"BTC"
-],
-"title": "Bitcoin\u2019s biggest problem after the quantum crash may no longer be the sellers",
-"ts": 1796669703,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/baseten-adds-goodfire-safety-monitors-to-kimi-k3-1-pro",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Goodfire reported zero universal jailbreaks in a fixed FAR.AI test that counted flags as blocks, though some successful attempts went unflagged.",
-"tags": [],
-"title": "Baseten Adds Goodfire Safety Monitors to Kimi K3.1 Pro",
-"ts": 1796670045,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -620,7 +552,7 @@
 "pct24+": "2026-12-07T06:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-07T17:00"
+"last_date": "2026-12-07T18:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -633,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-07T17:00"
+"last_date": "2026-12-07T18:00"
 },
 "FNG": {
 "cool": {
@@ -663,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-07T17:00"
+"last_date": "2026-12-07T18:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-07T17:00"
+"last_date": "2026-12-07T18:00"
 },
 "UST10Y": {
 "cool": {
@@ -700,9 +632,9 @@
 },
 "last_date": "2026-12-04"
 },
-"_last_check": 1796667039.8531692
+"_last_check": 1796670650.4834054
 },
-"last_run": 1796670070.2951517,
+"last_run": 1796670674.5671642,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2000,6 +1932,7 @@
 "0dd3dbeee0825359": 1796028029.142619,
 "0dd90d0ce6f794f7": 1796291433.953529,
 "0ddaeb95fcd6afd8": 1795849256.7349327,
+"0de8377210778ac6": 1796670639.1654165,
 "0dee9dd9686eb484": 1795528233.5900943,
 "0def515a59ab6ae0": 1796367664.8511019,
 "0defbe30b8009736": 1796630460.7454572,
@@ -4147,6 +4080,7 @@
 "25921724d4692d97": 1796540459.3687506,
 "259268b9207d0f57": 1795953657.4464734,
 "259a519bed275424": 1796565652.481403,
+"259b4708f4319235": 1796670639.1654165,
 "25a1563f14250ff4": 1796218249.009919,
 "25a18ca86f81e125": 1796158228.4640117,
 "25a6146e54975a83": 1796212868.5116642,
@@ -9749,6 +9683,7 @@
 "64a3798587a4d24b": 1795640462.9374511,
 "64a3aa3d5eaa114f": 1796304030.9905977,
 "64a4d66c2289a3ac": 1796626858.493912,
+"64a6e42595a84078": 1796670639.1654165,
 "64a81f890ab86824": 1796194856.4897861,
 "64a8704197638c3a": 1795558232.1874566,
 "64a9cfe7a68264ed": 1796454056.57357,
@@ -10782,6 +10717,7 @@
 "6f50ecc36bb3c74b": 1796399430.3759124,
 "6f56a9d7f26f6525": 1796112639.3519819,
 "6f5a13fc52657a4c": 1795521037.4676359,
+"6f5b42d99acd76e2": 1796670639.1654165,
 "6f5f34edb4cd89a3": 1796412029.4152203,
 "6f5f3d217de48221": 1796206831.537364,
 "6f643ee130b6ad5f": 1796161829.9565237,
@@ -11021,6 +10957,7 @@
 "722ca1a2f823ff5c": 1795683655.1534028,
 "722eaa15d4f26175": 1796547653.4844947,
 "72363a536237099c": 1796660435.5502052,
+"72385575fd12ccef": 1796670639.1654165,
 "723b210e930ac72a": 1795878056.5390615,
 "723c5e4ba628c6c9": 1796109634.2875712,
 "72432516514f6ab7": 1796065259.0391252,
@@ -11978,6 +11915,7 @@
 "7cc38d1aaa4dd4e8": 1795530643.2510736,
 "7cc3d8585b2ad2ba": 1795703449.5461612,
 "7cc7c18050450fb1": 1795600233.4201007,
+"7cca7331a23cb610": 1796670639.1654165,
 "7ccbc40ed987ac5a": 1795503652.5968435,
 "7ccf32ae10e88073": 1796544049.0400372,
 "7ccfad10ef424bf2": 1796425257.9964213,
@@ -16544,6 +16482,7 @@
 "af5260cb063b872d": 1796242834.485994,
 "af529bda01db58d4": 1796073631.465846,
 "af617c713688d59e": 1795591229.272574,
+"af683da73caa4eef": 1796670639.1654165,
 "af68b5951f00ff99": 1795863655.5016735,
 "af6936f2c9ff56a1": 1795765229.5435634,
 "af6a9cfb6c6f827f": 1795797635.4241536,
@@ -19642,6 +19581,7 @@
 "d122ef48eec2567a": 1795530643.2510736,
 "d1243e809272a276": 1795906856.288145,
 "d12499cf8af0cc7f": 1795555232.067856,
+"d124e76991f297f7": 1796670639.1654165,
 "d12873640e8da882": 1796207448.7086146,
 "d12a83571919e542": 1795729827.2993307,
 "d12cddfd4b7d711e": 1795795254.3056738,
@@ -25401,6 +25341,7 @@
 "1268ce71fe91ca65": 1795849256.7349327,
 "126952e8579d1dda": 1796454056.57357,
 "126c675c78842cfa": 1796337631.2865343,
+"127d2614fe2c58fb": 1796670639.1654165,
 "12818e71276a84cd": 1796427046.045319,
 "128feef4e3331a69": 1796664645.7829726,
 "1290e5382ad3ae85": 1796194856.4897861,
@@ -26663,6 +26604,7 @@
 "2220ec2b49a63cee": 1796224232.030638,
 "2222045850946f0f": 1796398248.9358535,
 "22289ef6a3e474af": 1795555842.034609,
+"222d4b1bc41cfb58": 1796670639.1654165,
 "223521a7d30e9006": 1795676460.7256558,
 "223a5e1aae3db6e4": 1796108466.1928072,
 "223bc29ff2984faa": 1796282429.400004,
@@ -27585,6 +27527,7 @@
 "2dc68bc33c6e6e4f": 1796322034.904743,
 "2dc80e98fb8b54a3": 1796204441.7584126,
 "2dcebd3c12c28284": 1796113236.1128159,
+"2dd2fdea826802c1": 1796670639.1654165,
 "2dd43977e31fe3ce": 1796427046.045319,
 "2dd4bd9378023761": 1796400056.8904638,
 "2dd5a98923d83897": 1796124032.8413236,
@@ -27970,6 +27913,7 @@
 "326a7c8acbcaae11": 1796312431.1120925,
 "3275283ba9341507": 1796500855.1256194,
 "327b608729f4e833": 1796282429.400004,
+"3280ae492e251f53": 1796670639.1654165,
 "328cf5624c53609f": 1796135446.8972273,
 "328f88d344f1478e": 1795558232.1874566,
 "32923a77f435f7bd": 1796657445.8710704,
@@ -29229,6 +29173,7 @@
 "436621781ed47a9e": 1796392857.379361,
 "436c0626cd78c108": 1795473055.4063945,
 "436c2f973846a2cd": 1796647831.8185995,
+"436e81288ee7c5d4": 1796670639.1654165,
 "436efa9020a26d09": 1795764027.8378568,
 "4374b774b251fbba": 1796026840.5249012,
 "437e74b1d136affb": 1796652056.3147197,
@@ -35260,6 +35205,7 @@
 "914bf207775af2ca": 1795514451.7026076,
 "914da21ac8446494": 1795702230.7007987,
 "914f98b305b9f9a1": 1795614635.6133494,
+"91529b4839b90637": 1796670639.1654165,
 "915377f83995edf7": 1796652630.8214538,
 "915406f5b848c572": 1796367664.8511019,
 "915589e7bc4b9290": 1796220056.3125882,
@@ -36679,6 +36625,7 @@
 "a40a426b0a96caf5": 1796052652.679672,
 "a40ad66a3e42968c": 1796407257.9111152,
 "a40f2190046e12dd": 1796287829.4510858,
+"a417d40254c00c22": 1796670639.1654165,
 "a418f785414c02c6": 1795707630.1168537,
 "a41b29240c4c06a7": 1796050232.407744,
 "a42b5cb56cef3176": 1796022067.383491,
@@ -42414,6 +42361,7 @@
 "ed6892d1ffa63989": 1795613455.1242185,
 "ed694f48109e4073": 1795692030.910056,
 "ed6d319992a347d9": 1796457654.6194618,
+"ed6de164931d9476": 1796670639.1654165,
 "ed71e6e8b5dcd580": 1796032229.2508988,
 "ed73571536e48f1e": 1795712457.6358123,
 "ed76e6096ad24fa5": 1796230231.0462976,
