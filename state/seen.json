@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796684467.0240543,
+"ai_last_review": 1796685643.2029624,
 "ai_log": [
-{
-"err": "",
-"kept": 3,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 10,
-"ok": true,
-"t": "12-06 10:01"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,144 +531,18 @@
 "n": 10,
 "ok": true,
 "t": "12-07 23:01"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 13,
+"ok": true,
+"t": "12-07 23:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPck8zbW9YbFJZLXdJMWhzLTNlRWxCdEJHeFFxV2x3T25xbUJoOTk1Mk9pOHRWUFRNQjhENmJYc1BjLU1ZeVV6NHYtZU5XMk5vLWxfX3FKUE5QY2ZrQl9wWU1pZzBabU5ac1lmbTlhUjNSNGU1UUo3S3ZldDRKQkN2a205b0NsZ1k3UjBOZ2g0WGVxZVdka3NDNzRyNEloR0d6TzQ1VTVCSjM0bHFOZ1YxZm5pTQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Lilly Plans Up to $30 Billion Buyback as Obesity Drug Sales Soar - Bloomberg.com",
-"ts": 1796667398,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1obno0TTJRVkc1TEQwdVJpOE81cHJ0OGVPVzZnY3RqNFVOVDVVYjZ3Tm1LYll1OUx6eTlRNzJsY3F6MnYxVjMtX3JQdlVGYmFweGhzTGtnd3owVC1sek12aUdlN0NBc2QtVl8yRE11OXVpVmNyODI0QnFrOEZkTVV2NTVmSFhaNno0X21aMUpLMEI0d21rVEJmbmJ0VnlWSjU1czBKU2pTTjJHSUYyVnhZYXBkY0RFNjJMYXo2TQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Nestle probes possible cyberattack, says operations unaffected &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Nestle probes possible cyberattack, says operations unaffected - Reuters",
-"ts": 1796671602,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQlhXSFZMNDdwaW5Kb3lVUUVDOTlPbXROdGVaSFJ0NmRLNlp3VHhlck1wZXBpRnJWQmZtZC15b0FQbWdQc09KUnJ1RkFiMVpEQ01GMXpneWlPa3FSeklzRF8yeWxCb0k3RV9hOHRCVVRTT3A5c0k2SHFaSHFFYTZFa3Jvc1JNNV9LM2ZmdzMxd2Ixc2FWTm1DbkYweFVsUVBLLXRaaXBoY1FHYktoNDlISktxZkc?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "1 1 2 3 4 COMMITTEE ON FOREIGN AFFAIRS, 5 joint with the 6 SELECT COMMITTEE ON THE STRATEGIC COMPETITION 7 BETWEEN THE UNITED ST &nbsp;&nbsp; CNBC",
-"tags": [],
-"title": "1 1 2 3 4 COMMITTEE ON FOREIGN AFFAIRS, 5 joint with the 6 SELECT COMMITTEE ON THE STRATEGIC COMPETITION 7 BETWEEN THE UNITED ST - CNBC",
-"ts": 1796678951,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/ford-hit-with-us-lawsuits-over-bronco-escape-suv-recalls-5072087",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Ford hit with US lawsuits over Bronco, Escape SUV recalls",
-"ts": 1796683719,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/us-senator-blasts-nvidia-donation-for-trump-ballroom-as-paytoplay-scheme-5072091",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"NVDA"
-],
-"title": "US senator blasts Nvidia donation for Trump ballroom as \u2019pay-to-play scheme\u2019",
-"ts": 1796684094,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/life-time-stock-drops-3-after-announcing-share-offering-5072095",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Life Time stock drops 3% after announcing share offering",
-"ts": 1796684259,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4680170-ximen-mining-announces-up-to-1_5m-in-two-private-placements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Ximen Mining announces up to $1.5M in two private placements",
-"ts": 1796684335,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "The Dec. 3\u20135 on-chain tally measures the shortfall on coins that moved during the sell-off following a US cryptography warning. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [
-"BTC"
-],
-"title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
-"ts": 1796684427,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4680168-airbus-delivered-88-planes-last-month-needs-december-delivery-record-to-meet-full-year-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Airbus delivered 88 planes last month, needs December delivery record to meet full-year target",
-"ts": 1796684719,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-"tags": [],
-"title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-"ts": 1796684760,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -769,7 +634,7 @@
 },
 "_last_check": 1796683241.911952
 },
-"last_run": 1796685039.0746698,
+"last_run": 1796685645.4034853,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2017,6 +1882,7 @@
 "0d5c5bc2ee8925c0": 1796293846.2515397,
 "0d5dd44759c6e665": 1796674228.4368353,
 "0d5fa330ef5e97fc": 1796369446.6446283,
+"0d614de57e23c882": 1796685630.0922716,
 "0d62b4fb029b4002": 1796151031.6667492,
 "0d63cf67cbda0919": 1795710031.8283439,
 "0d657cb21e071b86": 1796238061.0313227,
@@ -2782,6 +2648,7 @@
 "15a0c4dedf415cb0": 1796209264.1348398,
 "15a26c8b7d6f297f": 1796108466.1928072,
 "15a9544e0e523456": 1795709427.780215,
+"15afcebda7a78040": 1796685630.0922716,
 "15afe67d1f2821f4": 1795553431.3097343,
 "15b3d5a1e6f4d74b": 1795762854.7980394,
 "15b4b4b5fa4c87a3": 1796482858.666222,
@@ -18808,6 +18675,7 @@
 "c7348f2fb820f556": 1795935654.222812,
 "c7357ccaab970720": 1796392857.379361,
 "c7359481bcf9650c": 1795505443.2945387,
+"c7389528d4bee1cd": 1796685630.0922716,
 "c73bc6c411d77cbe": 1795503652.5968435,
 "c73dc0114260b3aa": 1796652630.8214538,
 "c73ddb8c78481362": 1795594228.8530045,
@@ -19193,6 +19061,7 @@
 "cb810223d9d41096": 1796475654.239119,
 "cb8aed92899e13af": 1796078436.6875944,
 "cb8dcfc9e684e3ca": 1796681435.3855867,
+"cb99c1c16f256154": 1796685630.0922716,
 "cb99d87440b4f580": 1796068232.3834975,
 "cb9b278a779bf032": 1796076633.8870816,
 "cb9d2e654ff7d897": 1795504830.6007786,
@@ -31822,6 +31691,7 @@
 "6464c66f108a5c4b": 1796454056.57357,
 "6464ec7bb4628104": 1796454056.57357,
 "6467e19771b03208": 1796404231.3877952,
+"64696b6dd34a9f28": 1796685630.0922716,
 "647d9cd75ef5bb6e": 1795775445.7050078,
 "647dabb2ecfab97e": 1796138429.6101243,
 "6486dedb969e6e70": 1795555842.034609,
@@ -37876,6 +37746,7 @@
 "b1d426e33487d70c": 1796298631.1458719,
 "b1d51089bc89a35f": 1796196034.6350765,
 "b1dc55d3c9e0c8a6": 1795957252.8668442,
+"b1def39bca41513d": 1796685630.0922716,
 "b1e023916e5aad74": 1795522135.9361594,
 "b1e0ddb5d19c8f6f": 1795776029.533458,
 "b1e49d3f674c3a74": 1796482858.666222,
@@ -41677,6 +41548,7 @@
 "e29e31a3e78ba5c5": 1796658029.7331307,
 "e2a24d0ab504b5c9": 1796031631.8768036,
 "e2a2f89ec6604f99": 1796655662.5324483,
+"e2a92c87729bab2f": 1796685630.0922716,
 "e2a985c3f175dc3b": 1796646651.9292219,
 "e2ac9207b8193563": 1796287230.8209639,
 "e2b3ac47dee4dd68": 1796226640.128481,
@@ -43505,6 +43377,7 @@
 "fa8f117c3596ab59": 1795503652.5968435,
 "fa914e95797143f3": 1795789858.1626017,
 "fa91f11401e3ebdb": 1796320234.2108343,
+"fa954def6dd45241": 1796685630.0922716,
 "fa98396ff9e3272b": 1795515034.5100744,
 "fa988b6076bfd646": 1795791657.7289705,
 "fa9b559b8c988482": 1795632030.5923052,
