@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796815248.3647892,
+"ai_last_review": 1796816447.8166142,
 "ai_log": [
-{
-"err": "",
-"kept": 4,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 19,
-"ok": true,
-"t": "12-08 08:01"
-},
 {
 "err": "",
 "kept": 2,
@@ -540,105 +531,18 @@
 "n": 20,
 "ok": true,
 "t": "12-09 11:20"
+},
+{
+"err": "",
+"kept": 4,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 16,
+"ok": true,
+"t": "12-09 11:40"
 }
 ],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1NicE1DLVVzay1aRldmcXZqOER0bFBHUjF2b2xvRExPWlcyZDh3WnRwVy1XRjFtWUFmY0djNGUtbE9JQWlHbDdGdkZvTE9CVEJFY1lhTFNLTXlOenNiWHF0ZEM4SEJsMkZBRzRZT0lwcjh3RzJlQ1hPUVpLM0RnX3hGbld0UWFtU0ZsY2VSN0xkbkd1RlkyZExFdE14TEgwMGpkTDZLenBuLUkxcUpkb2V5LUlHdVU?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "Only half of euro zone workers find AI useful, ECB poll shows &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Only half of euro zone workers find AI useful, ECB poll shows - Reuters",
-"ts": 1796800482,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdW5Ga1hiZ0FyYVk0WHdTZjVXdnhWbzZLLWJDSTJzaXVHSml0Zmw5WW45QkRmR3AxUFBiLVFBNnJtZlBkN2s5a2R5SUdWQld4XzVXSEsxLUFxX0YyS3JsRmpNNTBIOC10aF9KcVkwQXkwQUlzb3NTZ21uZGw5LU1hQW00bm9lRFFXLXNjaGd3T1k2dnFacy1VR1c1eGRhNlo2M3hTLTBUWTk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Latvia seeks prosecution of couple for spying on behalf of Russia &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Latvia seeks prosecution of couple for spying on behalf of Russia - Reuters",
-"ts": 1796808600,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFQxajFYYUY5SlY2ZVItTGp5TWdPR2Jud1N4NzNVaVVEUEJodzk3UGROV2FlRGpzTERlVlNjNkFCSlhqT0lEdV9OcHlnejhwLUh1YTdpUjRFeWUwNzlQMXFmYmxURW5rbWhzQmJoLTlBR3FBWDZ4SjZ4UG1pbVhqbUlGUGVKaF9QWE4xTi1uWi1vZDMzSW9DTEEwbWZMN3d3Wkw2QXFBdXJhckZwU3QxVFZrdVdpRmdkQUNV?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Australia's most populous state bans smart glasses in public schools &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Australia's most populous state bans smart glasses in public schools - Reuters",
-"ts": 1796813413,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFZZWFJMU1QxUHZMVVBmbV9OaVo3TEl5X2wyV19Sbkt5Nzc4aXJxZ0MxSXFPUDhlN1BacGp1VUZfZk10TkYweUhiVlRNOXlDbHl1NWQ2d0d3eFFRT0Y0eG9UQjB6S012TmYyS1VFODZJVDlvLVJUSmVKSVNmTmdxS3B0d0hPeGtnZ2Z1VjdvVUNNRG1zRmFiWkxhU0RIb3d5bXRoRg?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "TSX futures little changed ahead of Fed, BoC rate calls &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "TSX futures little changed ahead of Fed, BoC rate calls - Reuters",
-"ts": 1796813983,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"ASML"
-],
-"title": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs - Bloomberg.com",
-"ts": 1796814769,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3BocmdzVHN5NUl3U0hHc0hKNTBkSF9iNEZVWW1VNlhjREJ5ZkF0YkswdHFnYU13Wmx2UVZjdFJKUUktN1U1SEd3YnJuV2hYT0hfUHdYa2UtVERNa2JtT3BvMjc1V1psYWY0VFVYV0V2aEhtWk1NQ0k4bXZpb19zZmIyWmUtalJiOUNqRVZoQ01sN1VJR1QzRGd0N3F1VGprOEtDTnhaSzBtQnd6ZzlUSzJ6Q3VhUGM?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds &nbsp;&nbsp; Reuters",
-"tags": [
-"NVDA"
-],
-"title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds - Reuters",
-"ts": 1796815038,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbURXV0FBUW5TczBqZV84UHh2UzV5QXFzMHJDbTktMHo0eWVFUE9kU1lDbkFmMkVRcHJIWUFOY2Mtd3UxejVVcmJfRjBSNV9Rb2UzUmZ4UnQ3S1UzM09WOG82dU90cTRuRXctVkpwX29sVXJrUEFTbXZzQVlrdG5SektnbXM1bGlCTnF6dVpqbFBzbHdLLVBGdThaNlNMUFJMWkpRYzU1T3FKaHpwN1JJdFB2WUwyQkVJMDV0SUNVMnM?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "AI Agents Are a Lot Better But Still Overconfident &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "AI Agents Are a Lot Better But Still Overconfident - Bloomberg.com",
-"ts": 1796815681,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -648,7 +552,7 @@
 "pct24+": "2026-12-07T06:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-09T09:00"
+"last_date": "2026-12-09T10:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -661,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-09T09:00"
+"last_date": "2026-12-09T10:00"
 },
 "FNG": {
 "cool": {
@@ -691,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-09T09:00"
+"last_date": "2026-12-09T10:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-09T09:00"
+"last_date": "2026-12-09T10:00"
 },
 "UST10Y": {
 "cool": {
@@ -728,9 +632,9 @@
 },
 "last_date": "2026-12-08"
 },
-"_last_check": 1796812260.497767
+"_last_check": 1796816438.8394873
 },
-"last_run": 1796815856.472777,
+"last_run": 1796816456.0137827,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1200,6 +1104,7 @@
 "04e054584f6fc1c3": 1795639228.885218,
 "04e4528bf3f721a8": 1796743846.5456865,
 "04e96665567f4496": 1796640033.6344504,
+"04ef63514f8fbb31": 1796816428.9899576,
 "04f1a1520adfdf61": 1795693829.7977486,
 "04f1cfcefa1fbeda": 1796037030.8492405,
 "04f3ab635096aef9": 1796201433.016377,
@@ -1649,6 +1554,7 @@
 "0a0aa1db86ba526a": 1796295666.6907947,
 "0a0adc16264262dd": 1796632244.3537798,
 "0a0f2b8b6ec2bb6c": 1796073032.9342272,
+"0a147b6513b43cab": 1796816428.9899576,
 "0a16e36797da8d94": 1795870855.4280512,
 "0a18d8c2532a9997": 1796197240.282003,
 "0a198447495001cf": 1795797044.442124,
@@ -2270,6 +2176,7 @@
 "109d8e1bfbb64827": 1796223661.9600227,
 "109dac5f51d9b332": 1796299260.1680694,
 "109db061632ab9dc": 1796341235.6499605,
+"109dfaf9267ff7ca": 1796816428.9899576,
 "109dffbdaa2c314d": 1795676460.7256558,
 "10aa60d9f478ffb0": 1795619432.125747,
 "10abebe64dabde6f": 1796814630.9929504,
@@ -2321,6 +2228,7 @@
 "115b2bf94d0f7f02": 1795788631.2750385,
 "1162b78dbfbcadc4": 1796652056.3147197,
 "116553c04ed8440d": 1795935654.222812,
+"117264d3a54b01b8": 1796816428.9899576,
 "1174d6548dce6228": 1796497254.168871,
 "1175a767eed60919": 1796812249.1632266,
 "1175b2736c1e3e41": 1796754648.8752034,
@@ -2646,6 +2554,7 @@
 "14a537782c6f6b8f": 1796108466.1928072,
 "14a6a643e5aa0e99": 1796807429.686422,
 "14a70fc1a4f6c435": 1796393431.742841,
+"14a9a451003a126e": 1796816428.9899576,
 "14ab789faa8d9b2e": 1796194856.4897861,
 "14ac887a85af74ed": 1795608055.1476088,
 "14ad9326591ea6bf": 1796504452.1751518,
@@ -7508,6 +7417,7 @@
 "4c94e181f6fd49b0": 1796023233.3800838,
 "4c979188ed6725c9": 1795791657.7289705,
 "4c991e0f3f433c4e": 1796594453.2765288,
+"4c9df8fe0dc39069": 1796816428.9899576,
 "4c9ffdc580354783": 1796475654.239119,
 "4ca0db414d55d394": 1796286039.0077057,
 "4ca207aa1ae9361b": 1796194856.4897861,
@@ -10315,6 +10225,7 @@
 "6c5baa0bcfe7d71d": 1796626858.493912,
 "6c5fc5e89cee7484": 1796309447.454694,
 "6c60e151f19aa686": 1796289631.0305922,
+"6c66713ca472d42c": 1796816428.9899576,
 "6c6787028a873111": 1795791657.7289705,
 "6c67eb7297053feb": 1796060430.678101,
 "6c68ad1837613202": 1795806642.846392,
@@ -10879,6 +10790,7 @@
 "72b1a5478c3bdc2c": 1796116231.160349,
 "72b1bba7a190895e": 1796293846.2515397,
 "72b2396dc7faeaed": 1796134232.6339636,
+"72b3d3872c83677b": 1796816428.9899576,
 "72b3e6714babb016": 1796660435.5502052,
 "72b558a1d0d1b65c": 1795896052.339509,
 "72b9e42adf4fca8a": 1795762854.7980394,
@@ -12804,6 +12716,7 @@
 "87e7c67de523d9be": 1796367664.8511019,
 "87e8ad6217343cd3": 1796547653.4844947,
 "87ea544d0ef2dd8e": 1795849256.7349327,
+"87f42b886405f8ff": 1796816428.9899576,
 "87f506488788c1ea": 1796022067.383491,
 "87f7184e636ae422": 1796402433.6452858,
 "87f7aeff525ed4dc": 1796421661.1842308,
@@ -14620,6 +14533,7 @@
 "9bf55e0443ab05c2": 1796321434.1030037,
 "9bfa9009765d5a78": 1796583654.5281868,
 "9bfebc8b9eadb903": 1795725629.9142785,
+"9bff1f3d43cf39d9": 1796816428.9899576,
 "9bffa4741222c188": 1796504452.1751518,
 "9c0298d6eb0176b9": 1796504452.1751518,
 "9c0506fa532c9770": 1796628644.7878635,
@@ -17195,6 +17109,7 @@
 "b92b24e771c96376": 1796748632.2383282,
 "b92b6812d0137d93": 1796281261.102969,
 "b92c648d68d34a08": 1795681229.4283245,
+"b92ce3e39c35846c": 1796816428.9899576,
 "b92f088fe1ba8a69": 1796799662.9077368,
 "b933035057ae9ff1": 1796136029.9363482,
 "b933efa701bd75cc": 1796544049.0400372,
@@ -20593,6 +20508,7 @@
 "de7a0a2a28be0de7": 1796200255.6583576,
 "de7ce0b1e4928615": 1796646048.6430423,
 "de7f06a7f997e5aa": 1796216459.3372242,
+"de7f23a57b6dab3d": 1796816428.9899576,
 "de7f29f2808f3283": 1795953657.4464734,
 "de80c6067f604ded": 1796036456.4372902,
 "de83d17c0171ce9a": 1795774230.7869887,
@@ -21682,6 +21598,7 @@
 "ea65e758bfcc2b59": 1796679633.014539,
 "ea694db0f3db248b": 1796587250.677234,
 "ea70782b224125bc": 1795627852.352331,
+"ea71ca9887d71c3c": 1796816428.9899576,
 "ea73e9158d14cbfe": 1795762854.7980394,
 "ea753f5135d1bd0e": 1796748632.2383282,
 "ea777aba836a3824": 1795693237.7441056,
@@ -25490,6 +25407,7 @@
 "16c7e8f8f0f5b32d": 1796590825.3649244,
 "16c9829169991461": 1796646048.6430423,
 "16d6ef26cb49681c": 1796629231.4736645,
+"16d77a568cb6d301": 1796816428.9899576,
 "16da235e6cdf0669": 1796304030.9905977,
 "16db485324739ab3": 1796281261.102969,
 "16df63f6ec15c0d9": 1796218249.009919,
@@ -25972,6 +25890,7 @@
 "1d05a195c1e4a5e7": 1796772646.2416167,
 "1d05d9ad94c4a50d": 1796647831.8185995,
 "1d06475b274367fe": 1796135446.8972273,
+"1d0922351283764e": 1796816428.9899576,
 "1d0a65ecfd1e5995": 1795782646.358051,
 "1d16a09fe3c2b3f9": 1795762854.7980394,
 "1d181a92272fd799": 1796242235.292265,
@@ -28654,6 +28573,7 @@
 "3f12f5d724472701": 1796454056.57357,
 "3f14d2ce5e9b0f8a": 1796664645.7829726,
 "3f15597672bcebd7": 1796307044.2158053,
+"3f1e00ef1b3d61f2": 1796816428.9899576,
 "3f2208e5169a8c15": 1796475654.239119,
 "3f224fdd1c00fdce": 1796558452.4414856,
 "3f24d35283bcf9c0": 1796282429.400004,
@@ -32740,6 +32660,7 @@
 "74373a29985c2054": 1796333457.0657806,
 "74374d8fe6ed50ef": 1796551251.9791055,
 "743b27de30977ad8": 1795775445.7050078,
+"743b50c11b2b872d": 1796816428.9899576,
 "743d50778f47405f": 1796394045.8503473,
 "7441113dafb5723a": 1795815044.1693995,
 "7444781af8df1b01": 1796729446.9031377,
@@ -33994,6 +33915,7 @@
 "84b5969b36d40da0": 1796247640.586566,
 "84b5fc34eaa4be5e": 1796108466.1928072,
 "84bcacb0951a5bea": 1795676460.7256558,
+"84bd69d07a915109": 1796816428.9899576,
 "84bf54baa60b480b": 1796163038.0045626,
 "84bfd07c1b8b00af": 1796594453.2765288,
 "84c2cfc9e3d7a299": 1796551251.9791055,
@@ -38971,6 +38893,7 @@
 "c5adc6e89b3dd5aa": 1796194856.4897861,
 "c5b059d4ce8733df": 1795705258.622927,
 "c5b27348f2052254": 1795676460.7256558,
+"c5b515677a778bb1": 1796816428.9899576,
 "c5b786dd85ec5393": 1795796432.087333,
 "c5ba843ce0ba5f1d": 1795680058.9546218,
 "c5bc15c0c629945a": 1795676460.7256558,
@@ -39387,6 +39310,7 @@
 "cb319bf1b63a84e5": 1795975829.7551348,
 "cb37608a6a1a0105": 1796802032.216685,
 "cb3bf0262ada97fc": 1795860053.2022576,
+"cb4065b3408c0893": 1796816428.9899576,
 "cb45f5c0fcb5d927": 1795762854.7980394,
 "cb45fb9d3716e367": 1796081442.847994,
 "cb4871026d9fec7d": 1795856453.7353785,
@@ -40326,6 +40250,7 @@
 "d6a883e7f324e9fc": 1796799662.9077368,
 "d6ab2df14d82b0c8": 1796338228.2591507,
 "d6ab4c250827c470": 1796421029.215068,
+"d6b1ae0f9224b15f": 1796816428.9899576,
 "d6b97476ba391e44": 1796078436.6875944,
 "d6be3a1caeb4df24": 1796244032.8587868,
 "d6c04bcd1e1600f5": 1796022067.383491,
@@ -40870,6 +40795,7 @@
 "ddfb0ea5de6379ed": 1796511654.0693831,
 "de0806c1e43beb0d": 1795935654.222812,
 "de0878faa14f17c1": 1796160029.8210528,
+"de0b188b2de043c6": 1796816428.9899576,
 "de0d366656653882": 1796161829.9565237,
 "de0dcd496f516360": 1796123438.7594643,
 "de107d84e7fd55b9": 1796626858.493912,
@@ -41826,6 +41752,7 @@
 "ea35bf0f2bc58eb8": 1796648458.115647,
 "ea3a596d162324f7": 1795849256.7349327,
 "ea3caddc75c2e55f": 1796679633.014539,
+"ea3ff38e1221a97f": 1796816428.9899576,
 "ea4c57bf03fb4ea9": 1796290841.0083408,
 "ea4eda2f7eedee15": 1796662859.0728633,
 "ea4f198e34b07256": 1796026840.5249012,
@@ -42387,6 +42314,7 @@
 "f1d98ce5e8bc56ed": 1796050232.407744,
 "f1daa086a5d2059e": 1796759429.1183875,
 "f1db3b9698f31698": 1796052652.679672,
+"f1dc6213ccb90c25": 1796816428.9899576,
 "f1de4eefe86f1420": 1796194856.4897861,
 "f1e373fef75739ad": 1795678246.132981,
 "f1e40af88230be11": 1796374232.9625723,
@@ -42476,6 +42404,7 @@
 "f32f02d6419df340": 1796244632.6863928,
 "f33479e6a46b0f4a": 1796114434.4413586,
 "f3356cd799bad860": 1796074247.927058,
+"f336d1de26b622c5": 1796816428.9899576,
 "f3374ce40212da20": 1795713028.1289015,
 "f33962b837f85679": 1796374232.9625723,
 "f33f38b2f4f6d943": 1796052040.3366055,
@@ -43273,6 +43202,7 @@
 "fd2c14c375eb3aa3": 1795678246.132981,
 "fd2e150e1415bae0": 1796037629.2083857,
 "fd30ecf3e4c1034d": 1796638835.1592941,
+"fd30f5f454fb0caf": 1796816428.9899576,
 "fd3e9d468fe53588": 1796133032.0328157,
 "fd401839e14eaa96": 1795620650.8661814,
 "fd40229bc8b24041": 1796716856.8753889,
