@@ -542,7 +542,34 @@
 "t": "12-09 23:31"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1psc3RzcHk4VmxRWmRoSDAxWjM1S01VaVl0d1o5SWtGM2h5S1d1MWtNMk1iRDBjS184WFFaSHJ5V1BDanM0RkNRcFFGaUdYSF9aSEpIR25XV05UUU5kRFI2ZlU3ZHVISkJ5aVBxX2VLWElwd2c0NXlxRWNzUGVoejN1ZU16RGxzWUIwWEMxLXFtbkdrUHRkY2UzOWd1UnlFUGJpamVPY1Q2TXdIRDJCV3pn?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "UK's Hargreaves hit by cyberattack, says investments are safe &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "UK's Hargreaves hit by cyberattack, says investments are safe - Reuters",
+"ts": 1796854806,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXBmZnFXQVBtN3hKNHZCbzJIbm45cWVYelQ5UUd5RnNHeklkOUFsRXRGQm5XSW02LWxYME9kdndURWJ1U0JjdTRVQUNUaWlnUnh4OU11MkFIb3ZqRGVPUWdmWGtITm5uUFdtMXNOM092OTZaUVlxSGVLM3JOOVQtMGUzMDJ0TTVRT2s3eWZHcE9nR3FBWmNKcUllZzduRFRfTk5KUC0zRGhlNEVQeWhlOVVmLThkb2dm?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters \u5b8f\u89c0",
+"summary": "Japan firms see Middle East conflict, oil prices as top risk for 2027 &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Japan firms see Middle East conflict, oil prices as top risk for 2027 - Reuters",
+"ts": 1796857559,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +579,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-09T21:00"
+"last_date": "2026-12-09T22:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +592,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-09T21:00"
+"last_date": "2026-12-09T22:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +622,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-09T21:00"
+"last_date": "2026-12-09T22:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-09T21:00"
+"last_date": "2026-12-09T22:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +659,9 @@
 },
 "last_date": "2026-12-08"
 },
-"_last_check": 1796855464.821057
+"_last_check": 1796859641.4556048
 },
-"last_run": 1796859076.1589088,
+"last_run": 1796859644.3775682,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3797,6 +3824,7 @@
 "22aa18c0b3288425": 1796204441.7584126,
 "22ae6ad2530ee17a": 1796281261.102969,
 "22afd854aa1d3b29": 1795942852.1130178,
+"22b088e00a4e4a5c": 1796859629.7891643,
 "22b140ff99c3dbea": 1796751044.0708826,
 "22b22d0195c9966c": 1796023233.3800838,
 "22b533e7b9b89392": 1796652056.3147197,
@@ -9197,6 +9225,7 @@
 "6062120243e154e7": 1796812828.352574,
 "6062e20099691c1c": 1796800832.8358448,
 "606459124f1ae154": 1796109634.2875712,
+"6064a5461cd6890c": 1796859629.7891643,
 "6065a69ffa51dc2c": 1796835035.1208394,
 "606aab732027337e": 1796655662.5324483,
 "606e3e7a476c91cb": 1796486454.3064194,
@@ -11724,6 +11753,7 @@
 "7c1e7aa90aad97ce": 1796112055.7466068,
 "7c22a576b67376b9": 1796217633.6654148,
 "7c234a1c35ba0192": 1796208633.4749036,
+"7c25ebd3a6cb808e": 1796859629.7891643,
 "7c2647133f1b978c": 1796500855.1256194,
 "7c271fa6dd6a47c4": 1796194856.4897861,
 "7c2725fc44b81dfc": 1796551251.9791055,
@@ -17976,6 +18006,7 @@
 "c09354113ce9797a": 1796803831.3167083,
 "c0953134857aa06d": 1796806856.009292,
 "c0959677ecd3c380": 1796411431.8534663,
+"c097ffae75a23d89": 1796859629.7891643,
 "c099f13c47975dd7": 1796022067.383491,
 "c0a1aa7e6f96c7e4": 1796281261.102969,
 "c0a2a24beaf56d1c": 1796335834.3174589,
@@ -25994,6 +26025,7 @@
 "1bb9a8ad74e342e6": 1796419845.1196434,
 "1bbd31147a5f2f97": 1796657445.8710704,
 "1bc028edef2bf810": 1796023233.3800838,
+"1bca8e7cffbd79a0": 1796859629.7891643,
 "1bcaebed7bb2692e": 1796799662.9077368,
 "1bcb476f1044ac5a": 1796475654.239119,
 "1bcbcfeb9fe89e84": 1796134232.6339636,
@@ -28590,6 +28622,7 @@
 "3c24f1c0f9276083": 1795849256.7349327,
 "3c26efa2811b17c0": 1796144461.78664,
 "3c28976e03da0661": 1796052040.3366055,
+"3c28c01840463392": 1796859629.7891643,
 "3c3200d2796da08f": 1796685028.771253,
 "3c335d0ed955ea31": 1796135446.8972273,
 "3c3416bc94e1d8a9": 1796108466.1928072,
@@ -40813,6 +40846,7 @@
 "d879e8caf68d3952": 1795769428.209995,
 "d87b8f09dece0fb0": 1796640631.6784065,
 "d87e8a6cc1a8ecb6": 1796847633.5676205,
+"d87efa21ff1bbfa5": 1796859629.7891643,
 "d87f34719c39653d": 1796804437.899242,
 "d88c68c6ed1567ae": 1796142037.425155,
 "d8980e4a88ed1f54": 1796422229.376794,
@@ -42364,6 +42398,7 @@
 "ec38b64396e48475": 1796140231.295766,
 "ec39b6d24084b3c2": 1796626858.493912,
 "ec3bd43d1b005ea1": 1796835035.1208394,
+"ec4166c196672cbe": 1796859629.7891643,
 "ec43b5f5740bdaca": 1796200255.6583576,
 "ec444a87c3a3f21c": 1796078436.6875944,
 "ec44eb14f28d53f9": 1796475654.239119,
