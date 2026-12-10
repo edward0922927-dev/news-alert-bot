@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796905872.6535292,
+"ai_last_review": 1796907049.5854845,
 "ai_log": [
-{
-"err": "",
-"kept": 4,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 18,
-"ok": true,
-"t": "12-09 09:20"
-},
 {
 "err": "",
 "kept": 6,
@@ -540,185 +531,18 @@
 "n": 19,
 "ok": true,
 "t": "12-10 12:31"
+},
+{
+"err": "",
+"kept": 4,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 20,
+"ok": true,
+"t": "12-10 12:50"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlR0WENKN1d3dWtkSk1MSG5qZTkwX2dJNlJBNEdBNVd3UkNTZlB1MVhnelJLV0NsSHlzOU45U1I5VDEyZHA1eE1jSERFZ3JHSWNqZjQxYW5HVzN1NzAycXBMZ2ZaU282aWJlVE1tSURpRXFodGp3S1ZLX1FHX0NTQTRJSlJtNUxzUTFTUWpoQW1ZLV9hVE9GT09WZkJodzRNMEVOVzFmeGJuM2FvSnp0U21obkQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again - Bloomberg.com",
-"ts": 1796895999,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says - Bloomberg.com",
-"ts": 1796897428,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS181ZUI3R1N5TXp2ZlpUQTIzODkwbmZ3WG42bTZteWJuWngtcmdYZllibGowbWZTRWloN1c5QjRVaFpkMXVjTFV2MmNiVzFOelpiTzV0TWYtX3lXSmVBOWVSa1R3QmR2OTNSVHBnN3NJQmRRVEoxWDd2U1l3Vkp3OUdDTWZRMU9lM1BVamllREQ0bWdtSE1RRk9BTUVhaE5EamlhVHhCd3ZTY2tEZ3RCak43ZkdGdw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Nvidia\u2019s Huang to Be Pressed by Congress on Chinese Spying Risks &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"NVDA"
-],
-"title": "Nvidia\u2019s Huang to Be Pressed by Congress on Chinese Spying Risks - Bloomberg.com",
-"ts": 1796900400,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/ohla-stock-jumps-18-on-sale-of-czech-unit-for-295-million-to-vinci-5079087",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "OHLA stock jumps 18% on sale of Czech unit for \u20ac295 million to Vinci",
-"ts": 1796905005,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHY1TWpkejUzRF9qWF9xdlRISVRjWXJ4Vl9lV0tCRVh4QnhHQlpsa2JRbVY4YmlfbGpiSklnTllpdndtX3pXNmNZT1VfWXlMU2xrM3g4c0djWnI0Q3NlejhVZnBHSU1zQm5CXzF3ZkVPck1JRnhBRHdLekh5YmI2RHFVZkNIdktYSlRLcUpjendyQ3NoQlo3OXhlaldlcEZlZnhMY0pHMVN2UQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "Britain plans $2.2 billion investment in India over five years &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Britain plans $2.2 billion investment in India over five years - Reuters",
-"ts": 1796905793,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "OKXICE already offers eligible U.S. customers round-the-clock trading, while Nasdaq and Cboe are pursuing different ways to widen access. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [],
-"title": "Cboe and Ondo explore a US venue for tokenized stocks",
-"ts": 1796905851,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Block",
-"summary": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.",
-"tags": [
-"BTC"
-],
-"title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
-"ts": 1796905917,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-michelin-stock-sliding-today-93CH-5079149",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Michelin stock sliding today?",
-"ts": 1796905974,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"CPI"
-],
-"title": "Gold slips as Fed signals further rate hikes, investors await CPI data",
-"ts": 1796905978,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681149-broadcom-in-spotlight-as-wall-street-weighs-in-on-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Broadcom in spotlight as Wall Street weighs in on Q4 results",
-"ts": 1796906036,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide",
-"ts": 1796906093,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/infrastructure/ciena-sets-2027-revenue-outlook-as-optical-sales-rise",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Fiscal fourth-quarter revenue rose 33%, and the networking equipment maker\u2019s board authorized up to $5 billion in share buybacks.",
-"tags": [],
-"title": "Ciena Sets 2027 Revenue Outlook as Optical Sales Rise",
-"ts": 1796906151,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681154-xpo-trades-lower-after-deutsche-bank-calls-a-top?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "XPO trades lower after Deutsche Bank calls a top",
-"ts": 1796906214,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -728,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T10:00"
+"last_date": "2026-12-10T11:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -741,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T10:00"
+"last_date": "2026-12-10T11:00"
 },
 "FNG": {
 "cool": {
@@ -771,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-10T10:00"
+"last_date": "2026-12-10T11:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-10T10:00"
+"last_date": "2026-12-10T11:00"
 },
 "UST10Y": {
 "cool": {
@@ -808,9 +632,9 @@
 },
 "last_date": "2026-12-09"
 },
-"_last_check": 1796902843.1714492
+"_last_check": 1796907044.4084733
 },
-"last_run": 1796906442.3976347,
+"last_run": 1796907057.7888553,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -4636,7 +4460,6 @@
 "2a8916392abc4ca2": 1795762854.7980394,
 "2a8b749f3b38bb80": 1796332236.1615448,
 "2a8be04102c6b459": 1796073631.465846,
-"2a8def771baf6a2e": 1795697432.5045822,
 "2a8ec4c571dd9411": 1796895629.3860557,
 "2a908462eed5b700": 1796424630.4841099,
 "2a949071c632121b": 1795813255.657252,
@@ -4912,6 +4735,7 @@
 "2d8be73e5d700629": 1796799662.9077368,
 "2d8f9c513c8aafd6": 1796319050.320696,
 "2d947c864662f57f": 1796284228.449879,
+"2d9582edbea877aa": 1796907033.462242,
 "2d9a85841dc74f90": 1795784456.3265882,
 "2d9e3bacfeb7fa39": 1796713255.862079,
 "2d9eca0894625481": 1796303438.217885,
@@ -5283,6 +5107,7 @@
 "31692f317c8414ea": 1796551251.9791055,
 "316bcfcd71e049bd": 1796540459.3687506,
 "316d3811ce0133c7": 1795762854.7980394,
+"31717a9f4142556b": 1796907033.462242,
 "3173a27d1ae3a99b": 1796160029.8210528,
 "3173e75731f0867d": 1796830832.6285217,
 "31774c680b0da123": 1796755244.011198,
@@ -8384,6 +8209,7 @@
 "5560361381091878": 1795849256.7349327,
 "5561fc56435dd927": 1796317830.7244911,
 "5564a09325318756": 1796475654.239119,
+"5565cc2d212acf49": 1796907033.462242,
 "556a1ec2318a78d2": 1796392857.379361,
 "556c2897dc77fb73": 1795762854.7980394,
 "556db87c2e0408d1": 1796830832.6285217,
@@ -8802,6 +8628,7 @@
 "59c8b6f9a85fe6c0": 1796289631.0305922,
 "59ca9b87b5edfc97": 1796576370.4475696,
 "59cc215d21f82d41": 1796799662.9077368,
+"59ce274da9583253": 1796907033.462242,
 "59d2b5dbe350519f": 1796799662.9077368,
 "59d4a7929aa85efb": 1796421661.1842308,
 "59d530864328834b": 1796716856.8753889,
@@ -8954,6 +8781,7 @@
 "5b56173a0eb86440": 1796251229.789744,
 "5b5698d08d1e2e01": 1796749258.7494385,
 "5b59e3fcff664e16": 1796686246.4068239,
+"5b5badcf67df5cd8": 1796907033.462242,
 "5b5cf48e6e0b155c": 1796286039.0077057,
 "5b5d5d33d9509b29": 1796725232.9443989,
 "5b5dd3c9c2bd2060": 1796760638.3253856,
@@ -11552,7 +11380,6 @@
 "786357ddfdd77aa6": 1796331036.893728,
 "786b4d0754419161": 1795771850.2472777,
 "786d05b124ff27fc": 1796208030.4200149,
-"787039e6021f7bb7": 1795697432.5045822,
 "78722d7302cdafff": 1796341837.1123965,
 "7872459e73ca9593": 1796054457.8626149,
 "787376429dd69de0": 1796569251.3090682,
@@ -15859,7 +15686,6 @@
 "a736034d13e71c59": 1796713255.862079,
 "a73ac5ee03ad7d4f": 1796713255.862079,
 "a73adcc3fd775795": 1796745032.348922,
-"a73bf35be1e343cc": 1795697432.5045822,
 "a7430c8830cbd02f": 1796209264.1348398,
 "a74444b64ada5fd6": 1796713255.862079,
 "a745724c3077aefd": 1796209831.288277,
@@ -17065,6 +16891,7 @@
 "b50cb972d4f19eec": 1796425833.560123,
 "b50e2dc19b966004": 1796887855.4034462,
 "b50e41d72a9109f6": 1796638835.1592941,
+"b5121dae9a525484": 1796907033.462242,
 "b51a41342573d34a": 1796139047.4538157,
 "b51ec438976bab74": 1796235038.5653982,
 "b5227264762d10d8": 1796626858.493912,
@@ -17422,7 +17249,6 @@
 "b8fc326e2f9f31dc": 1796163038.0045626,
 "b900bc836f4d884f": 1796713255.862079,
 "b905b9e2ddaafb62": 1796837447.9250515,
-"b9060bc53af29714": 1795697432.5045822,
 "b90a3ab7fcce4c2a": 1796411431.8534663,
 "b90eb3bb526db36f": 1796311849.8263152,
 "b9116135091de528": 1796303438.217885,
@@ -17706,6 +17532,7 @@
 "bbd7b8f99dc1d6bb": 1796845827.7771144,
 "bbdd5c870c6b120b": 1795707630.1168537,
 "bbe039c1b3024715": 1796041234.008324,
+"bbe0e12c6a0e63ce": 1796907033.462242,
 "bbe44b5eb49f70b4": 1796158856.3599498,
 "bbe45dca217afda4": 1796647831.8185995,
 "bbe5b0c23e5f61db": 1796594453.2765288,
@@ -18040,6 +17867,7 @@
 "bf7a6da572d49b78": 1796398845.2116363,
 "bf7b3234ea5473d3": 1796141441.779594,
 "bf7e44892163b755": 1796320856.9604616,
+"bf7eee3dfe0968e7": 1796907033.462242,
 "bf808d9730bf7d9c": 1796464854.8536944,
 "bf810e256578abdc": 1796286039.0077057,
 "bf8828136893f6fa": 1796023233.3800838,
@@ -19477,7 +19305,6 @@
 "cf2ae47aeb93c7dc": 1796121052.2453904,
 "cf3193f8645bcc00": 1796329849.720811,
 "cf3255ecbb08feb9": 1796215830.8816946,
-"cf3526664d55855d": 1795697432.5045822,
 "cf3da9983ad6a059": 1796508052.2744913,
 "cf452930bb653c8c": 1796112055.7466068,
 "cf46daec16d17f07": 1796154633.8073728,
@@ -20612,7 +20439,6 @@
 "dc2cafa94c56a021": 1795819230.3950114,
 "dc2eb0ed0ac58aca": 1795791028.945007,
 "dc30e6be3eb03ac8": 1796508052.2744913,
-"dc319f13e8208434": 1795697432.5045822,
 "dc31c3674bb3252c": 1796626858.493912,
 "dc326a2ad69a5737": 1795780232.2733512,
 "dc37d58490bb01ac": 1796281261.102969,
@@ -20878,6 +20704,7 @@
 "de98eff17c9479a2": 1796120444.36426,
 "de99a464930a4bd8": 1796594453.2765288,
 "de99ccaf50e4125f": 1796750430.8079708,
+"dea4c96207e1640f": 1796907033.462242,
 "dea8403e8441c752": 1796890842.3549745,
 "dea8d212c2578b88": 1796580050.3378165,
 "deb443f8b7967552": 1795935654.222812,
@@ -23050,7 +22877,6 @@
 "f68f85efcb5b4455": 1796633428.7951975,
 "f69a14e1080ac8d6": 1796229631.7374933,
 "f69a40dac42fd4df": 1796653845.4244473,
-"f69c7f3deec75c49": 1795697432.5045822,
 "f69f8cedd91eb96a": 1796551251.9791055,
 "f6a41902ce8049ea": 1795903251.9242687,
 "f6a50d585d7cc2b8": 1796572851.0698535,
@@ -27479,6 +27305,7 @@
 "2c5103b6dcdcbe6f": 1796856629.5118923,
 "2c5c3e12debdadae": 1796728228.8118694,
 "2c5e095282ed6868": 1796209264.1348398,
+"2c5ed42142f6ba38": 1796907033.462242,
 "2c6a121ff99d5947": 1796822432.222263,
 "2c6e0e9b3d0c1cc4": 1796281261.102969,
 "2c6e220c3bd5c867": 1796886072.7461412,
@@ -29842,6 +29669,7 @@
 "49f56760ad85d017": 1796806856.009292,
 "49fb0944e62e9adf": 1796319050.320696,
 "4a0101f1915f0728": 1796640033.6344504,
+"4a010fc3b1efa4de": 1796907033.462242,
 "4a03ff138cc54afd": 1796253629.9227912,
 "4a0a8fa4d08f86c0": 1795800646.1459696,
 "4a0b484af0225760": 1796022067.383491,
@@ -34372,6 +34200,7 @@
 "842ca935c86d77fa": 1795849256.7349327,
 "842cf5ea4cc93392": 1795704042.8638597,
 "842e8f677cc5ef17": 1796638229.6946473,
+"842f194a2f665f16": 1796907033.462242,
 "84315ebc7e7664c0": 1796727030.1583762,
 "8435ae0d42de4938": 1796023233.3800838,
 "84385eb76d95d53f": 1796626858.493912,
@@ -34578,7 +34407,6 @@
 "86a94eb59a10b8b6": 1796576370.4475696,
 "86a9fb2c1aa32e55": 1796893257.484078,
 "86adc1c5e9bb4904": 1796802629.7483184,
-"86b427ef55fe0b41": 1795697432.5045822,
 "86b5fcafa0d8f24c": 1796048436.7599683,
 "86b601fb19709245": 1796626858.493912,
 "86b81386b022c026": 1796032229.2508988,
@@ -36111,7 +35939,6 @@
 "9ab051d574bf513c": 1796418630.6063235,
 "9ab237ae3b5cce8b": 1796371834.1356897,
 "9abd66b66145270a": 1796679054.9408958,
-"9ac575a0c997703c": 1795697432.5045822,
 "9ac6c8f6ddb22b8e": 1796194856.4897861,
 "9ac9d10ea1008b17": 1795816235.321944,
 "9aca2278100fbe73": 1796886072.7461412,
@@ -36757,6 +36584,7 @@
 "a35d2733348bc4a8": 1796835035.1208394,
 "a35e1d4bc3b010b9": 1795856453.7353785,
 "a35fbdd6e15e37d7": 1796215830.8816946,
+"a362d86055fa90ef": 1796907033.462242,
 "a3635ae2e0cb980d": 1796860231.6103776,
 "a3685d5aa3958c47": 1796626858.493912,
 "a36a915f32cf0f07": 1796840435.0594296,
@@ -38197,6 +38025,7 @@
 "b5a42470c1d392f6": 1796130064.2118974,
 "b5a440d6379bdc93": 1796283043.9615424,
 "b5afbc2da29b817c": 1796395836.8060164,
+"b5affa6524e3c3c5": 1796907033.462242,
 "b5b057fe4485922a": 1796146259.3109272,
 "b5b353226f58a0f6": 1796208633.4749036,
 "b5b7b32996190b5d": 1796244032.8587868,
@@ -38689,7 +38518,6 @@
 "bbfa78c3ec255672": 1796629836.468801,
 "bbfbd5aefaff441c": 1796379032.421414,
 "bbfbff6c1b8d8cb1": 1796886072.7461412,
-"bbff728c773d14e6": 1795697432.5045822,
 "bc0354913b7f45ff": 1796213434.2985344,
 "bc14fc2cab54183d": 1796486454.3064194,
 "bc19eb8405e0af0d": 1796400903.1168458,
@@ -39658,7 +39486,6 @@
 "c810850e6d81f81c": 1796890234.405454,
 "c81b9362850399a6": 1795874453.39606,
 "c81fcb5b38d22fe1": 1796716856.8753889,
-"c822a4996760f363": 1795697432.5045822,
 "c8285c5ddfbc0c4e": 1795714245.9923651,
 "c82ad20f6033d17d": 1796234467.275073,
 "c82ca46756b7a73d": 1796218249.009919,
@@ -41855,6 +41682,7 @@
 "e3b4adf2e08fb2d2": 1796211631.4968033,
 "e3b585c370e6e222": 1796250040.7605736,
 "e3b9c615ee0bef91": 1796886072.7461412,
+"e3bb78f8d07d753b": 1796907033.462242,
 "e3c71fcf3fecd909": 1796071236.948878,
 "e3c8a0d1e5b4d74a": 1796230231.0462976,
 "e3cb1d742248ef25": 1796054457.8626149,
@@ -43267,6 +43095,7 @@
 "f5c88d22ab688571": 1796835035.1208394,
 "f5c99109e6a375c6": 1796750430.8079708,
 "f5cde9c0bfb3690e": 1796715629.2745686,
+"f5ce08053d7457d6": 1796907033.462242,
 "f5d7a1a47b81453e": 1796080231.2326047,
 "f5d8daa14b9d3619": 1796047259.1882281,
 "f5da2d2a97e178ec": 1796894430.679745,
