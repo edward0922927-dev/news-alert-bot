@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796932250.1970618,
+"ai_last_review": 1796933453.9413414,
 "ai_log": [
-{
-"err": "",
-"kept": 1,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 14,
-"ok": true,
-"t": "12-09 16:50"
-},
 {
 "err": "",
 "kept": 5,
@@ -540,108 +531,18 @@
 "n": 18,
 "ok": true,
 "t": "12-10 19:50"
+},
+{
+"err": "",
+"kept": 3,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 9,
+"ok": true,
+"t": "12-10 20:10"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGdOb1V4Mk5uc2QxU20zM2c4eHJIQ2xTNUVBcnpRclI3TlpaSnJ1bk9FUnVuWHpFdl82MTdhdFVhUEhjYVZ1NVpPM3dETzRKVExseXdUWWszQk16VWVNNW85bmFRbXVUemxBWkZVb3c3SC1kNkZSNWk4ZGI2U0J6Tm04bW40aFJ0VHB6dlQxd0pWSDZXblBJMnBjSGw5MmhBY1lqNG81R0dVVGpfRDllNg?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Don\u2019t Count on Kevin Warsh to Stop This Selloff in Stocks &nbsp;&nbsp; Bloomberg",
-"tags": [],
-"title": "Don\u2019t Count on Kevin Warsh to Stop This Selloff in Stocks - Bloomberg",
-"ts": 1796916214,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlRCdkxaN19JMFlBSjU0bFFOajBRUU9RNlhlMVNLd2dDZ0lUSWNQOE05Rkg4VUhGVUdNcHVhckNyUGM4bkZSTVNiYURuNXNyMmpuMDVmZzJWVm5SUXdsMDZnZ0swakVJd0c0YWt2UnlXc05WVG80aFFmbWZEaEI5Y3U5Vjk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "Nscale board considers selling off flagship West Virginia site &nbsp;&nbsp; Financial Times",
-"tags": [],
-"title": "Nscale board considers selling off flagship West Virginia site - Financial Times",
-"ts": 1796930993,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/nscale-weighs-sale-of-flagship-data-center-following-ipo-delay-ft-reports-5080208",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"data center"
-],
-"title": "Nscale weighs sale of flagship data center following IPO delay, FT reports",
-"ts": 1796931913,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "The exchange is moving customers\u2019 funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-"tags": [
-"BTC",
-"COIN"
-],
-"title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-"ts": 1796931963,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/vanda-rejects-bausch-health-takeover-bid-adopts-poison-pill-5080212",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Vanda rejects Bausch Health takeover bid, adopts poison pill",
-"ts": 1796932099,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/dan-loebs-response-to-mamdanis-tax-the-rich-plan-audi-5000-5080215",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Dan Loeb\u2019s response to Mamdani\u2019s \u2019Tax the Rich\u2019 plan: \u2019Audi 5000\u2019",
-"ts": 1796932179,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "In the preprint\u2019s Ethereum sample, 9.8% of eventually included transactions waited at least as long as key recovery would take on a hypothetical quantum fleet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [
-"ETH"
-],
-"title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
-"ts": 1796932225,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -733,7 +634,7 @@
 },
 "_last_check": 1796931058.993301
 },
-"last_run": 1796932866.3659396,
+"last_run": 1796933460.7077713,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -9149,6 +9050,7 @@
 "5db7ed3b88391bc6": 1796799662.9077368,
 "5db9e4cf201459b3": 1796914862.139123,
 "5dbc48edd19058c4": 1796402433.6452858,
+"5dbe9da02c4b4426": 1796933441.8289676,
 "5dc4d55793daa371": 1796297452.0062537,
 "5dc95fe676a153d3": 1796375433.1054566,
 "5dcb337bc7652da3": 1796130064.2118974,
@@ -13909,7 +13811,6 @@
 "915ca6efb8ffbae7": 1796682029.4590185,
 "915e4c0f4a88fde1": 1796023233.3800838,
 "9160f6b953fe1585": 1796497254.168871,
-"9161092f585744e2": 1795723827.2956471,
 "91616e7a3581dcd9": 1796040067.1993232,
 "91660a613fe2c96c": 1796413231.363525,
 "91681a202888f629": 1796759429.1183875,
@@ -16681,6 +16582,7 @@
 "afeb3856dc3f2ea8": 1795896052.339509,
 "afeb4fab6ec1311e": 1796282429.400004,
 "afeca2955ce3e88b": 1796843430.9384356,
+"afef41878b702e7f": 1796933441.8289676,
 "afef87a2732b0293": 1796800832.8358448,
 "afefc88c64d91b75": 1796194856.4897861,
 "aff56bae34cdb3dd": 1796367664.8511019,
@@ -18163,7 +18065,6 @@
 "bff866fd1c4bbf7a": 1796255431.9920938,
 "bffb0da9f6d6d702": 1796733047.074595,
 "bffc5928a74ca5e3": 1796482858.666222,
-"bffe51aa3843b897": 1795723827.2956471,
 "bffefce5991cbadc": 1796656233.7543423,
 "bfff6add8fa890d3": 1796213434.2985344,
 "bffffd8aceb3df65": 1796540459.3687506,
@@ -24805,7 +24706,6 @@
 "09070666c12d3508": 1796562053.7835088,
 "090e5af3751be3a5": 1796713255.862079,
 "09141e64c12828e9": 1796804437.899242,
-"0914447966937d5e": 1795723827.2956471,
 "0915a7d188b05920": 1795885259.7673328,
 "0915fb7c4ec648a8": 1796713255.862079,
 "0917bc6d15e39749": 1796464854.8536944,
@@ -31407,7 +31307,6 @@
 "5b0dbb31b7b91700": 1795899655.0702193,
 "5b13632a0b2747b0": 1796409631.7628834,
 "5b15a1767abf6998": 1796828463.7471297,
-"5b165e09d999595c": 1795723827.2956471,
 "5b1d19d4c96b9dd5": 1796631030.996809,
 "5b1d88da853cf47c": 1796059845.1842825,
 "5b1d932119f1552f": 1796629836.468801,
@@ -36533,6 +36432,7 @@
 "9c40acff658acfa3": 1796369446.6446283,
 "9c447ea76f3f4c22": 1796284228.449879,
 "9c44a67c255e3239": 1796127639.5303998,
+"9c47a6024cc0955f": 1796933441.8289676,
 "9c4886eb71426743": 1796799662.9077368,
 "9c4eef038b183c40": 1795939252.2263567,
 "9c50d5cf826ef130": 1796686246.4068239,
@@ -38566,6 +38466,7 @@
 "b638bcf720b0948a": 1796806242.9663723,
 "b63bee9df9f2eb3f": 1796640631.6784065,
 "b63dd2e38820372f": 1796679633.014539,
+"b63e8539eef4db9f": 1796933441.8289676,
 "b642489290c8dce6": 1796133657.4268227,
 "b645b1c6d39573ef": 1795780232.2733512,
 "b649158076dfd93b": 1795942852.1130178,
