@@ -542,7 +542,140 @@
 "t": "12-10 18:10"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/ubs-names-top-equity-ideas-for-2027-six-trades-to-watch-5080084",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "UBS names top equity ideas for 2027: six trades to watch",
+"ts": 1796925616,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/tko-in-early-talks-to-acquire-formula-1-in-28b-deal--report-5080088",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "TKO in early talks to acquire Formula 1 in $28B deal - report",
+"ts": 1796925631,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/un-to-delay-poll-on-next-leader-as-britain-holds-firm-against-uae-candidate-sources-say-5080098",
+"sent": "\ud83d\udcc9",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
+"ts": 1796925976,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4681321-gogold-resources-inc-gaap-eps-of-0_12-revenue-of-120_06m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "GoGold Resources Inc. GAAP EPS of $0.12, revenue of $120.06M",
+"ts": 1796926308,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4681319-corning-slides-7-percent-amid-broad-market-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Corning slides 7% amid broad market sell-off",
+"ts": 1796926386,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bitcoin Magazine",
+"summary": "Bitcoin Magazine Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades In his weekly CIO memo on Wednesday, Hougan said last week\u2019s AI cryptography scare leaves crypto in \u201cthe best of all possible worlds\u201d if blockchains deliver upgrades in time. This post Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum",
+"tags": [
+"BTC"
+],
+"title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
+"ts": 1796926398,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/frontier/ai/us-air-force-locks-down-platform-one-reuters-reports",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "Two sources told Reuters that the move followed an AI firm\u2019s discovery of Chinese-made code in vetted software. The report did not establish a breach.",
+"tags": [],
+"title": "US Air Force Locks Down Platform One, Reuters Reports",
+"ts": 1796926438,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/chile-regulator-files-safety-charges-against-codelco-over-fatal-accident--reuters-5080110",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "Chile regulator files safety charges against Codelco over fatal accident - Reuters",
+"ts": 1796926570,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4681322-adf-group-gaap-eps-of-c033-revenue-of-c964m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "ADF Group GAAP EPS of C$0.33, revenue of C$96.4M",
+"ts": 1796926606,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4681323-fbs-global-limited-gaap-eps-of-0_39-revenue-of-18_85m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "FBS Global Limited GAAP EPS of -$0.39, revenue of $18.85M",
+"ts": 1796926708,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +685,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T16:00"
+"last_date": "2026-12-10T17:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +698,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T16:00"
+"last_date": "2026-12-10T17:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +728,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-10T16:00"
+"last_date": "2026-12-10T17:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-10T16:00"
+"last_date": "2026-12-10T17:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +765,9 @@
 },
 "last_date": "2026-12-09"
 },
-"_last_check": 1796923245.32138
+"_last_check": 1796926846.9465897
 },
-"last_run": 1796926263.4318085,
+"last_run": 1796926849.7531805,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1231,6 +1364,7 @@
 "0641db4236fd626f": 1796887232.8663511,
 "0642ce87a3d03ee4": 1796158856.3599498,
 "06453a9b65b3a6e3": 1795770632.5722563,
+"06459d3dc5979937": 1796926834.6144834,
 "064efe01b884d17c": 1796804437.899242,
 "0650487546fae4a8": 1796250040.7605736,
 "0651cb3bebdda9e8": 1796196034.6350765,
@@ -3553,6 +3687,7 @@
 "1f9feb3a177116d2": 1796490023.633545,
 "1fa606dec9e969f5": 1796715629.2745686,
 "1fa9819ad4afe9e1": 1796168434.926381,
+"1fa9f32ed45ce792": 1796926834.6144834,
 "1fae82f9ff73ab9e": 1796829029.5008292,
 "1fb3c885af663e64": 1796232033.610292,
 "1fb6783a90af03a4": 1796722244.6194434,
@@ -4211,7 +4346,6 @@
 "27035e9075adf765": 1795957252.8668442,
 "27047d1ddae03858": 1796235038.5653982,
 "2704afc8bdf959bf": 1796391640.006358,
-"270a909a1dc16144": 1795717232.9680603,
 "270d779d475c4942": 1796424630.4841099,
 "2712b9bcd958f141": 1796918466.0548182,
 "271684cd33deab7f": 1796022067.383491,
@@ -4945,6 +5079,7 @@
 "2f36963885bc8af6": 1796748632.2383282,
 "2f3916307d5d9c61": 1796046628.792875,
 "2f3be7685e9856b4": 1796070042.0028381,
+"2f3da6705608ade0": 1796926834.6144834,
 "2f3ee5ed8d6f35ca": 1796922061.9521658,
 "2f4014ffc6a46681": 1796736645.1475976,
 "2f450ba58f91e44b": 1795794031.067091,
@@ -8848,7 +8983,6 @@
 "5b791a8f66be94cd": 1796079655.5792897,
 "5b7aaf41eb3ebadc": 1796464854.8536944,
 "5b7ad1c0565e92c6": 1796218834.7782488,
-"5b7ead73c79a9c73": 1795717232.9680603,
 "5b812eaf3d88e4cb": 1796454056.57357,
 "5b83d61c8a79eb8a": 1796218834.7782488,
 "5b899242eabe3b8f": 1796301639.3790307,
@@ -10170,6 +10304,7 @@
 "69f7cbc509d45d13": 1796154032.1802135,
 "69f897e8d46db132": 1796194856.4897861,
 "69f978708f46e5c7": 1796207448.7086146,
+"69fd6b12840d9641": 1796926834.6144834,
 "69ffa8e7893e3493": 1796629836.468801,
 "6a029792689790b7": 1796807429.686422,
 "6a03b1b336aff38e": 1796762430.6185274,
@@ -11038,6 +11173,7 @@
 "73cfdac918d7c8d3": 1796629231.4736645,
 "73d45fb950743933": 1796230231.0462976,
 "73d60c1c5cd59ccc": 1796070644.6416838,
+"73d65552b8d4b72a": 1796926834.6144834,
 "73d70b7e18bdc1ed": 1796421661.1842308,
 "73d9a2d987254e7d": 1796166633.8429914,
 "73dc1141dea2351f": 1796295034.58939,
@@ -13706,6 +13842,7 @@
 "909b23f68c7c3a8e": 1796826031.0033545,
 "909bc332aa80bef6": 1795849256.7349327,
 "90a0ae08acf9f66b": 1796672138.8031344,
+"90a3640e2dc3e95d": 1796926834.6144834,
 "90a7ee4c48235fdd": 1796544049.0400372,
 "90ac51af2cdc6f7d": 1796232033.610292,
 "90ae67be06314c7d": 1796547653.4844947,
@@ -15390,6 +15527,7 @@
 "a3298b7560108db0": 1796334633.9231603,
 "a32b322dce3c97eb": 1796236250.324015,
 "a3330012aba70988": 1796687430.5006015,
+"a335fd0c2879ba21": 1796926834.6144834,
 "a336a18b84052ad9": 1796319050.320696,
 "a3382a67681d3865": 1795906856.288145,
 "a3441a39afb26c73": 1796916034.3927987,
@@ -15441,6 +15579,7 @@
 "a3b391e3220b235d": 1796369985.053508,
 "a3b421ff22b33967": 1796665232.808884,
 "a3b9bca44d22bd8a": 1796282429.400004,
+"a3bc7aa48dd8cdb5": 1796926834.6144834,
 "a3be053e1214b9a0": 1796418630.6063235,
 "a3bf6a8d12ed7a2c": 1796822432.222263,
 "a3bf71aa625a2b00": 1796382631.0761132,
@@ -17534,7 +17673,6 @@
 "bb05f5c018f77edb": 1796587250.677234,
 "bb07c980acd525a1": 1796890842.3549745,
 "bb081bf7a645980e": 1796829630.525433,
-"bb0ba5405f012646": 1795717232.9680603,
 "bb0bd64b38d0d797": 1796641260.30411,
 "bb0d7e98dd4af88a": 1796661644.1977453,
 "bb0fb1d82291099c": 1796224232.030638,
@@ -18055,6 +18193,7 @@
 "c079243522a7f539": 1796196034.6350765,
 "c07ec34801b3abfb": 1796669432.1062531,
 "c08112af49ee41c2": 1796400056.8904638,
+"c0825f5063531695": 1796926834.6144834,
 "c0845824f230cccb": 1795803039.8297596,
 "c085eb0cc7a8639c": 1796654429.4658778,
 "c087960818fd7363": 1796809831.240491,
@@ -21745,6 +21884,7 @@
 "e8c4febbef19519e": 1796853037.3820114,
 "e8cf0da8a1978b09": 1796667637.4767227,
 "e8cf1be8e0951f6c": 1795867253.8856418,
+"e8cfc58f7a2c7538": 1796926834.6144834,
 "e8d0375f9353f61d": 1796313658.9156818,
 "e8d472328af757c9": 1796713255.862079,
 "e8d4cf4311ff85d3": 1796325034.3817234,
@@ -22424,6 +22564,7 @@
 "f01b607b756b3e6d": 1796544049.0400372,
 "f01cb0bc9231cbe7": 1796286648.5939627,
 "f01f1554427e0aa3": 1796237433.9932206,
+"f020703d2454b144": 1796926834.6144834,
 "f020fb12767fb661": 1796134232.6339636,
 "f02691e49dfeb1ff": 1796076633.8870816,
 "f029b16176fe8b2d": 1796658631.843537,
@@ -23034,6 +23175,7 @@
 "f6d23b7e6e28a97a": 1796806856.009292,
 "f6d4476b48576d02": 1796219428.1035714,
 "f6d83e2e7a5acea6": 1796332236.1615448,
+"f6e174c1551e1835": 1796926834.6144834,
 "f6e43cca92a48199": 1796742632.3847065,
 "f6e91acb23168bb7": 1796118030.072904,
 "f6f1744b49469f62": 1796315449.3075714,
@@ -24006,7 +24148,6 @@
 "01719cc517659fcb": 1796658029.7331307,
 "017a1a547a6965ce": 1796836834.508265,
 "017bb9b2c1ae64ae": 1796247640.586566,
-"0183cb2222d57129": 1795717232.9680603,
 "01875e73abfacd6f": 1796416251.3911817,
 "018892761ccc125e": 1796196034.6350765,
 "018af7a7f53aa31f": 1796194856.4897861,
@@ -26577,6 +26718,7 @@
 "2179ffdb78c68495": 1796375433.1054566,
 "217a809c581e93f3": 1796655029.0443332,
 "217f690d496aea11": 1796194856.4897861,
+"218336258caecacb": 1796926834.6144834,
 "2188dcf0e96ddd62": 1796392857.379361,
 "218ab022b3928d34": 1796845827.7771144,
 "218ae0e2c7220148": 1796667029.8010159,
@@ -27895,7 +28037,6 @@
 "317e9af5929f3ce6": 1796486454.3064194,
 "318319c94855a15c": 1796751635.4046366,
 "3183c37561a120d7": 1795849256.7349327,
-"31842703e32dd37f": 1795717232.9680603,
 "3185b6285ebd06e3": 1796649633.743797,
 "318a39856e1969a5": 1796232647.9701848,
 "318fcfdec01a4828": 1795990229.2829158,
@@ -28308,6 +28449,7 @@
 "35fef13edcbb88d3": 1796587250.677234,
 "3600ff04ded486f9": 1796194856.4897861,
 "360406a3ba89743f": 1796071833.7313457,
+"360e666f21afeecc": 1796926834.6144834,
 "3611dbdc1cefd6b6": 1796837447.9250515,
 "36148464a28eb1d5": 1795939252.2263567,
 "361950fca2290ae4": 1795737028.172382,
@@ -30904,6 +31046,7 @@
 "576e9bc566cc5bd7": 1796594453.2765288,
 "576fa1c2da9de4d8": 1796302244.713181,
 "5772decf16e5586c": 1796113845.1496031,
+"5775ae086b188af7": 1796926834.6144834,
 "57768672c20f1fc0": 1796194856.4897861,
 "57776ad8a0e323ed": 1796479256.5335433,
 "577bd61e4fd2bddd": 1796626858.493912,
@@ -31133,6 +31276,7 @@
 "5a29fb566ac01de5": 1796055031.7103379,
 "5a2de05c6b7105ea": 1796320856.9604616,
 "5a3363a53c5964da": 1796139633.2326813,
+"5a39afddf3ab3f1b": 1796926834.6144834,
 "5a3e136b45f41463": 1796194856.4897861,
 "5a40ae120616d2d2": 1796396462.1082866,
 "5a4a886e11b5da7d": 1795765229.5435634,
@@ -33878,6 +34022,7 @@
 "7cdc2e90a7656b54": 1796923233.5963316,
 "7cdeb35008fa3323": 1796367664.8511019,
 "7cdfb09fecde2f32": 1796544049.0400372,
+"7ce60bb29b06bf88": 1796926834.6144834,
 "7ceaf7b2c3836a59": 1796679633.014539,
 "7ced13fc4cbb2279": 1796734864.2159958,
 "7ced4ac8c541bc81": 1796661644.1977453,
@@ -34217,6 +34362,7 @@
 "8148edfc4a27b9fb": 1796194856.4897861,
 "814976251dd1af77": 1796754648.8752034,
 "815088116cbdc930": 1796070644.6416838,
+"816758ee049bd981": 1796926834.6144834,
 "816c0fc7db6d2dd9": 1796065259.0391252,
 "817123f88251dc9d": 1796632244.3537798,
 "81712a2304ab4b03": 1795780232.2733512,
@@ -37631,7 +37777,6 @@
 "ad50740655eab8bc": 1795762854.7980394,
 "ad510dc92c93f8d2": 1796572851.0698535,
 "ad525a79cdc2450b": 1796422229.376794,
-"ad52ee34b6ae31d9": 1795717232.9680603,
 "ad535327165d3a88": 1796736645.1475976,
 "ad537e6112300178": 1796656233.7543423,
 "ad5941314c608a38": 1796317830.7244911,
@@ -38978,6 +39123,7 @@
 "be4ed2a24fb1b3e3": 1796108466.1928072,
 "be4ed81fca35ec06": 1796058058.3306608,
 "be53d09dbfdbab48": 1796649633.743797,
+"be5421886a12896d": 1796926834.6144834,
 "be557ab35bb87412": 1796426430.32826,
 "be59c7615ad50e77": 1796845237.5905075,
 "be5cb5c07e599623": 1796713255.862079,
@@ -40154,6 +40300,7 @@
 "cd5c43cdec1e460b": 1796305230.870545,
 "cd6025c8379b6d20": 1796576370.4475696,
 "cd60af0a2c84bcd4": 1796397645.4261007,
+"cd642974dc4483ae": 1796926834.6144834,
 "cd655019f9a909b5": 1796660435.5502052,
 "cd6e1752f5146db0": 1795776633.0980277,
 "cd6ea461958c4212": 1796059230.9574497,
@@ -40794,6 +40941,7 @@
 "d50832407e03ff12": 1796886072.7461412,
 "d509e74943072fb6": 1796385658.9680743,
 "d50d99a107a8490e": 1796242834.485994,
+"d514dc043fbe0e89": 1796926834.6144834,
 "d5163921416eca12": 1796022067.383491,
 "d51716ab9d5fc34f": 1796854838.2210631,
 "d51af4668566bb90": 1796390431.1791706,
@@ -41060,6 +41208,7 @@
 "d84b8fe903f3900a": 1796824232.685682,
 "d850a089ad18f433": 1796644228.5277903,
 "d850ef4884c6c32b": 1796208633.4749036,
+"d852394d81ed4325": 1796926834.6144834,
 "d852979adfe41a46": 1796799662.9077368,
 "d853d7749ce75d46": 1796194856.4897861,
 "d8587ef0321bf876": 1796369446.6446283,
@@ -42547,6 +42696,7 @@
 "eab5cf3ba751837d": 1796295666.6907947,
 "eab787c2bbb4f820": 1796750430.8079708,
 "eaba6bb39ff802b4": 1796640631.6784065,
+"eaba8bedecd797f5": 1796926834.6144834,
 "eabde23b713f1dc0": 1796472055.6476793,
 "eabdeb0d215db8fc": 1796424028.5639522,
 "eabea4b4474039b0": 1796926234.6280832,
@@ -43697,6 +43847,7 @@
 "f9a4fd77d91fd441": 1796842856.3986952,
 "f9a88125ca2be79c": 1796309447.454694,
 "f9a9c2c49b1b8de4": 1796748632.2383282,
+"f9aa37326eca1122": 1796926834.6144834,
 "f9ac9e5df843046d": 1796497254.168871,
 "f9ad031355a3f419": 1796311849.8263152,
 "f9b4243c15c7b835": 1795762854.7980394,
