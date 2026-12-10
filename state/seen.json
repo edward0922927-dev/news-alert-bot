@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796929860.4781637,
+"ai_last_review": 1796931083.0049415,
 "ai_log": [
-{
-"err": "\u8d85\u6642\uff08[gemma-4-31b-it] ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)\uff09",
-"kept": 5,
-"missing": 0,
-"model": "",
-"n": 27,
-"ok": false,
-"t": "12-09 16:02"
-},
 {
 "err": "",
 "kept": 2,
@@ -540,205 +531,18 @@
 "n": 14,
 "ok": true,
 "t": "12-10 19:11"
+},
+{
+"err": "",
+"kept": 5,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 18,
+"ok": true,
+"t": "12-10 19:31"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEUyRWdGd1g1dHdZWTdhOU5lVWxFZ3M5N0RwU1Y1Nk9hN3Foa3Jmc0otUEYxajlDSHZEb0FySl9UbnpWSjdEb1FmMmhiMzRLQlRDZ2xTZHUtajJqcXVseC0zZ2JxLTk1UDU3YXZyTmFhYnM4VTB1VkNyYkpmaGtXVTJPQUxFQ2lyeVJERlVPSEtsUE15WmVEUUNnRG5wai12XzhYdDRlX2R2azNhZGpjU1pvRGhWdw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "UK picks Anduril to develop Apache 'loyal wingman' drones &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "UK picks Anduril to develop Apache 'loyal wingman' drones - Reuters",
-"ts": 1796909267,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUS0lQOGRlbXZHTUtySjQ1RExLVDY0a0xZcDlLVUFXVFh5LUU1cXBDaFJmYlpRdzF0TEg3N1c4Snc0aTVSMVRXa2VlMlVTOFhmOGNXUUJnQUNqLWN0azlFbmhZTXZYU2NXcS13YmFqa3p6aDROX2Zv?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans &nbsp;&nbsp; CNBC",
-"tags": [
-"ORCL"
-],
-"title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans - CNBC",
-"ts": 1796926530,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bitcoin Magazine",
-"summary": "&#9654; Bitcoin Magazine Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer first appeared on Bitcoin Magazine and is written by Patrick Green .",
-"tags": [
-"BTC",
-"rate hike"
-],
-"title": "Doomberg: The Fed Hike Is \u201cTheater\u201d to Unleash the Money Printer",
-"ts": 1796928685,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/johnson-outdoors-set-to-report-earnings-friday-93CH-5080159",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Johnson Outdoors set to report earnings Friday",
-"ts": 1796929228,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/iea-report-fed-speakers-and-rig-count-among-events-due-friday-93CH-5080161",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "IEA report, Fed speakers, and rig count among events due Friday",
-"ts": 1796929252,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-spdr-sp-500-etf-trust-sliding-today-93CH-5080164",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is SPDR S&P 500 ETF Trust sliding today?",
-"ts": 1796929399,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-stock-sliding-today-93CH-5080166",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Invesco QQQ Trust stock sliding today?",
-"ts": 1796929556,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/senator-blumenthal-questions-hertzs-use-of-ai-scanners-to-inspect-rental-cars-5080168",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Senator Blumenthal questions Hertz\u2019s use of AI scanners to inspect rental cars",
-"ts": 1796929593,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/amd-yandex-among-market-cap-stock-movers-on-thursday-93CH-5080170",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"AMD"
-],
-"title": "AMD, Yandex among market cap stock movers on Thursday",
-"ts": 1796929595,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-ishares-russell-2000-etf-sliding-today-93CH-5080171",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is iShares Russell 2000 ETF sliding today?",
-"ts": 1796929819,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681329-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"data center"
-],
-"title": "Rowan Digital Infrastructure pausing work on Texas data center: report",
-"ts": 1796930079,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681328-residential-reits-gain-as-higher-mortgage-rates-bode-well-for-rental-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Residential REITs gain as higher mortgage rates bode well for rental markets",
-"ts": 1796930132,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
-"tags": [],
-"title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-"ts": 1796930163,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.",
-"tags": [
-"BTC",
-"COIN",
-"USDT"
-],
-"title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million",
-"ts": 1796930431,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -748,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T17:00"
+"last_date": "2026-12-10T18:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -761,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-10T17:00"
+"last_date": "2026-12-10T18:00"
 },
 "FNG": {
 "cool": {
@@ -791,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-10T17:00"
+"last_date": "2026-12-10T18:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-10T17:00"
+"last_date": "2026-12-10T18:00"
 },
 "UST10Y": {
 "cool": {
@@ -828,9 +632,9 @@
 },
 "last_date": "2026-12-09"
 },
-"_last_check": 1796926846.9465897
+"_last_check": 1796931058.993301
 },
-"last_run": 1796930447.2663763,
+"last_run": 1796931094.1094077,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3299,7 +3103,6 @@
 "1a369c78271ead57": 1796162454.5682402,
 "1a36ff7c84d4053a": 1796887232.8663511,
 "1a3a1b4274b9bf95": 1796427046.045319,
-"1a3cf6d94bd81d28": 1795721444.9681647,
 "1a3d8fcc25de4af0": 1796327430.499699,
 "1a40ea4361995dbb": 1796424630.4841099,
 "1a41f959e93b5596": 1796497254.168871,
@@ -3650,6 +3453,7 @@
 "1e4372be3ace3e79": 1796194856.4897861,
 "1e46086fa306bcef": 1796230231.0462976,
 "1e462927521ec556": 1796420430.6810098,
+"1e47e7228968d3a9": 1796931049.3512075,
 "1e4f1c5496ec2f9d": 1796415640.2583494,
 "1e516a0391ba5d2d": 1796368831.3594801,
 "1e524752131a20e4": 1796072350.964147,
@@ -6296,7 +6100,6 @@
 "3c3dd1af83ff47dc": 1796842856.3986952,
 "3c44aa4be65503f7": 1796217039.2231705,
 "3c4caacff5cac16a": 1795762854.7980394,
-"3c4d45d72600bd4f": 1795721444.9681647,
 "3c4ec00caad6ee86": 1795762854.7980394,
 "3c5077b66574e351": 1796490023.633545,
 "3c53ef1d7aebe95a": 1796655029.0443332,
@@ -9129,6 +8932,7 @@
 "5c426930232e95e9": 1796167234.9240212,
 "5c435d8f1d13c7f1": 1796403029.5589218,
 "5c48a7cbecb2608c": 1796799662.9077368,
+"5c5129c1c2e6badb": 1796931049.3512075,
 "5c5467b8a2b147f0": 1795968629.2970731,
 "5c557e5b5394106e": 1796799662.9077368,
 "5c6036d0a41949d5": 1796110246.1322887,
@@ -11520,6 +11324,7 @@
 "76dafe08e768702a": 1795979430.818775,
 "76dcd1971ac49720": 1796635232.5506754,
 "76e32b119029770d": 1796212234.223958,
+"76ec33398fed4610": 1796931049.3512075,
 "76ec6c9d6aec8781": 1796281261.102969,
 "76ee4f84af14bb1c": 1796223661.9600227,
 "76f2e298a268b9b1": 1796482858.666222,
@@ -18216,6 +18021,7 @@
 "bfa33ca938c2ddff": 1796281261.102969,
 "bfa54419018c7e84": 1796846458.2443924,
 "bfa5ac794e602cbd": 1796218834.7782488,
+"bfa5b5ef9286c2cc": 1796931049.3512075,
 "bfa71736d270c905": 1796421661.1842308,
 "bfa90185681091a8": 1796422229.376794,
 "bfabfeea7e86347d": 1796479256.5335433,
@@ -21106,7 +20912,6 @@
 "df194d9215403b9e": 1796133032.0328157,
 "df1d998c399f0990": 1795849256.7349327,
 "df1fc8df8f1bd7b9": 1796801448.2508798,
-"df1ffd2262def834": 1795721444.9681647,
 "df22d38f0be6a912": 1796255431.9920938,
 "df264fd42c815a76": 1796367664.8511019,
 "df290cfd51a47d9f": 1796236250.324015,
@@ -22539,7 +22344,6 @@
 "eea3050f62962946": 1796026840.5249012,
 "eea329f19aa07c70": 1796305829.1986892,
 "eea5176a104d7532": 1796037629.2083857,
-"eea63735459e56d0": 1795721444.9681647,
 "eea691ab11795215": 1795975829.7551348,
 "eeac8d227d7fbf69": 1795888855.2436125,
 "eeae0f188d6a83e8": 1796422229.376794,
@@ -23174,6 +22978,7 @@
 "f5745b3506d554d5": 1795791028.945007,
 "f575ae739ef96300": 1796678431.8324146,
 "f575fbd888add99a": 1796147430.6990948,
+"f57768aa05fafd70": 1796931049.3512075,
 "f578eba9cab701d8": 1796040630.7308564,
 "f57ad7d5bec6dd44": 1796194856.4897861,
 "f57ce7fcb9c263af": 1796217039.2231705,
@@ -31881,6 +31686,7 @@
 "60a9acf2071eb6b4": 1796281261.102969,
 "60ade462662f99cb": 1796649633.743797,
 "60ae1c1b97e7a099": 1795953657.4464734,
+"60b22f00aebb8eb8": 1796931049.3512075,
 "60b2903fe4e077af": 1796324458.0472703,
 "60b44dea4e0315e7": 1796902831.1985817,
 "60be275432086268": 1796414459.0419254,
@@ -34797,7 +34603,6 @@
 "851ab5c8af385edd": 1796389839.61595,
 "851e869884e568e8": 1796718030.7471461,
 "85204a24d116f0ec": 1796108466.1928072,
-"8530048bd9798c42": 1795721444.9681647,
 "8534dffd925f72aa": 1796311849.8263152,
 "853655776e53f6c0": 1796562053.7835088,
 "85391b528b2013e9": 1796310063.7792642,
@@ -35943,7 +35748,6 @@
 "93d9c81b087bb8c1": 1796134830.029888,
 "93da8ab1f6cf2104": 1796391640.006358,
 "93df0c17243a0600": 1796418065.0810502,
-"93e153f3528cdbe3": 1795721444.9681647,
 "93e6c92e4eab2d07": 1796901644.6608243,
 "93e8fa565889e595": 1796645431.683659,
 "93eb10afdb01bb9e": 1796766031.7703936,
@@ -37487,6 +37291,7 @@
 "a7be5472c54d7328": 1796740247.723521,
 "a7bf8a7f91b0365c": 1796887232.8663511,
 "a7c7ff52cffa88ec": 1796508052.2744913,
+"a7c83537c683b8cd": 1796931049.3512075,
 "a7ca8c1ac0662557": 1796322034.904743,
 "a7cc79d7013db700": 1796108466.1928072,
 "a7cca244ec3f4bb5": 1796392857.379361,
@@ -39726,6 +39531,7 @@
 "c3f7f7fb25bd2d5d": 1796109634.2875712,
 "c3fa2638b2d9f4c3": 1796842230.4915407,
 "c3fb33d25dd6db03": 1796590825.3649244,
+"c3fd409301700e6f": 1796931049.3512075,
 "c3fe34d91c9e3f81": 1796472055.6476793,
 "c406b85cf982decb": 1796493662.7478492,
 "c4095d77da2e3d88": 1796425833.560123,
@@ -42602,6 +42408,7 @@
 "e79bd1ef8529f6fb": 1796222433.1407588,
 "e79f9fca31c9455d": 1796394599.282221,
 "e79fdbf6911da11f": 1796736032.124118,
+"e7a0880afc5e5c77": 1796931049.3512075,
 "e7a2195532350773": 1796915435.8159528,
 "e7a24f305c939a03": 1796022067.383491,
 "e7a2cae85df55d33": 1796722838.3210695,
@@ -43650,6 +43457,7 @@
 "f4d606d86051d3d2": 1796682029.4590185,
 "f4d7d6120df687a0": 1796382065.4283621,
 "f4dce626a3ee19d1": 1796367664.8511019,
+"f4e8a1ad2f69b5e1": 1796931049.3512075,
 "f4f1752dbefc304a": 1796655662.5324483,
 "f4f498dfbce1a22b": 1796202631.8979838,
 "f4f5439fa10da88c": 1795798231.252884,
