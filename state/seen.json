@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797031252.6420536,
+"ai_last_review": 1797032448.0061667,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 16,
-"ok": true,
-"t": "12-10 20:50"
-},
 {
 "err": "",
 "kept": 5,
@@ -540,36 +531,18 @@
 "n": 5,
 "ok": true,
 "t": "12-11 23:20"
-}
-],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15MzU3LWx2UDgxME1pLXB1dUJIekpXenM4TVo4UWNGcU81aVJBemVvQ1IyRUs2dkZsaGlwcUt4b1N5Sk50dXFMZkNVdWFyRDBxX0R3ZEdFODBDMWJwX3YyRVlFei1VdXRzbzlZZVNJaUhvQmhmWjlUNQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "ASTS.B &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "ASTS.B - Reuters",
-"ts": 1797016032,
-"unmatched": true
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men\u2019s World Cup tournaments, according to reports. Some analysts wonder if that\u2019s too much.",
-"tags": [],
-"title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
-"ts": 1797031200,
-"unmatched": true
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 4,
+"ok": true,
+"t": "12-11 23:40"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -661,7 +634,7 @@
 },
 "_last_check": 1797031249.3304782
 },
-"last_run": 1797031855.8568888,
+"last_run": 1797032450.245675,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -6128,7 +6101,6 @@
 "3b8521e5dd8b35e0": 1796650952.9723167,
 "3b854bed0e793fa3": 1796403029.5589218,
 "3b86b56090c0ca61": 1797018042.3001378,
-"3b9136c565b7f698": 1795822827.0893352,
 "3b949d23519ca38a": 1796831433.059648,
 "3b960f152547fb11": 1796806856.009292,
 "3b9943b3c3414ba7": 1796934647.609415,
@@ -7148,6 +7120,7 @@
 "474b9177e3c573ed": 1796656233.7543423,
 "474e5dc3770325ce": 1796454056.57357,
 "4750cefa3a1852f5": 1796391061.7307997,
+"475ee096d7e4dda6": 1797032438.706849,
 "475efd5305f55653": 1796734864.2159958,
 "47629177fd7367fc": 1796108466.1928072,
 "47674d352bcbc317": 1796809231.838372,
@@ -16303,6 +16276,7 @@
 "aae30d22400220cd": 1796283043.9615424,
 "aae3f57834dc9b42": 1796572851.0698535,
 "aae515a1af483075": 1796838632.0061803,
+"aae99435e6d2455d": 1797032438.706849,
 "aaea4f60e3677fb2": 1797022856.4847367,
 "aaee72869e0d88b8": 1796540459.3687506,
 "aaefce37805f8851": 1795896052.339509,
@@ -20567,7 +20541,6 @@
 "d98802d28416816e": 1796926234.6280832,
 "d9899e3ff7f55676": 1795849256.7349327,
 "d98a752775eefb2f": 1796767830.6530764,
-"d98d097b7cbb62eb": 1795822827.0893352,
 "d98edf3460c18b71": 1795942852.1130178,
 "d98f2cc9d098d0b3": 1796056835.467223,
 "d99659c218df1f9c": 1796580050.3378165,
@@ -20822,6 +20795,7 @@
 "dc8a9687c1d037b3": 1796828463.7471297,
 "dc8af44a363999d7": 1796638835.1592941,
 "dc8bc2be9c3c00a3": 1796479256.5335433,
+"dc8c790a7074b25e": 1797032438.706849,
 "dc8d509dcff9ab5f": 1796901644.6608243,
 "dc8e476957a96df2": 1796511654.0693831,
 "dc901cd670ee120e": 1796841048.437619,
@@ -25394,7 +25368,6 @@
 "0f9d72d36be6b10a": 1796110832.0087135,
 "0f9e8fbe1f7edee8": 1796635232.5506754,
 "0f9eeb1d87c76272": 1796281261.102969,
-"0f9f27887a1a3525": 1795822827.0893352,
 "0fa9a82f491539dd": 1796388029.885919,
 "0fae1899cd0d6e2b": 1796286039.0077057,
 "0fae2474bbf0ba9b": 1796629836.468801,
@@ -31849,6 +31822,7 @@
 "5f26923c67bb3b1e": 1796544049.0400372,
 "5f273cd31638047a": 1796662859.0728633,
 "5f2867df448e2492": 1796928634.081204,
+"5f315fd7c4771ed6": 1797032438.706849,
 "5f3bd8669fdd8016": 1796748632.2383282,
 "5f3deb7cf7e885fb": 1796281261.102969,
 "5f3ea9c394f8c124": 1797016241.3074026,
@@ -37379,6 +37353,7 @@
 "a491b8c3845a7b4c": 1796886072.7461412,
 "a492405c6623ccfa": 1796140231.295766,
 "a4962c070882ceca": 1796291433.953529,
+"a49e3f6caacd624c": 1797032438.706849,
 "a4a209988008b682": 1795870855.4280512,
 "a4a3bd2deed59a48": 1796125829.5916717,
 "a4a527418baa6770": 1796254838.0657272,
@@ -39093,7 +39068,6 @@
 "ba0d69c3b87e5a03": 1796762430.6185274,
 "ba1b3d0ca004bd39": 1796218249.009919,
 "ba20efbd8b7f7452": 1796886072.7461412,
-"ba214e412d00fbf8": 1795822827.0893352,
 "ba231925b7ca6c64": 1796904633.802186,
 "ba25d49097a48066": 1796887855.4034462,
 "ba2e4560efe62d26": 1796050860.3488047,
@@ -39346,6 +39320,7 @@
 "bd356c4e42527b0a": 1796497254.168871,
 "bd37731804eeb4fe": 1796250040.7605736,
 "bd38103297b7f50d": 1796856629.5118923,
+"bd3868f7cb40e5a4": 1797032438.706849,
 "bd3f7e94d94c8a53": 1796988645.9205043,
 "bd416fd4424a1109": 1796137831.7190924,
 "bd4221a92467d09d": 1796239246.724698,
