@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1796974926.658678,
+"ai_last_review": 1796976123.3405197,
 "ai_log": [
-{
-"err": "",
-"kept": 8,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 30,
-"ok": true,
-"t": "12-09 21:51"
-},
 {
 "err": "",
 "kept": 7,
@@ -540,187 +531,18 @@
 "n": 6,
 "ok": true,
 "t": "12-11 07:42"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 16,
+"ok": true,
+"t": "12-11 08:02"
 }
 ],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "AI debt binge is starting to rattle credit markets &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "AI debt binge is starting to rattle credit markets - Reuters",
-"ts": 1796970027,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0h0NDRlN3NKc3ZuTEFZRnFSdWg3RlpZU0cwb2cxU2dvX2xvOHc3UGFnV0hqVWkxQ3RxYmw2SndaQ3Q0NWxQc3Q1X0ZPVERJUFBiZ2NtODBBVFpGMGllN09CUEt2Y040WjNtOXQyYm9xcVNMenh3TXdJTWkxdzVCMS1DZHBtNjJxSkc2NGI4NWNiUjZaX25ydGVUbXdOMWhVMThRQTgtOVBGRHNqVm5jTEV6VGJTUktX?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "Institutional investors push Incred Holdings' IPO past the line on final day &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Institutional investors push Incred Holdings' IPO past the line on final day - Reuters",
-"ts": 1796972100,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0htT3FzZFBwbzl2YTBGeUtfVVFPSU1FZFdIbGhhVHVmOV85OC1ZT2JJYUM2T3RaOW9PeEtOT1BZbnBIYlZvZ2d5NXFORDFsY2RFMUw5aHZnOUd4b0piUGQ0THNFWVY2RDhSWUY0d3BOYWtoZG5rVVR0SkZPVUlTbXUyZS1jOUF0bXBRVnM3NUtmRHV0T1lMdVZMOEg1ek8tQVlZTlpabEhka2R6WGhvRVdkSWlDb0dnbjVkdQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Japanese same-sex couples vow to fight for marriage equality as Supreme Court sets March hearings &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Japanese same-sex couples vow to fight for marriage equality as Supreme Court sets March hearings - Reuters",
-"ts": 1796972667,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Putin sticks to Ukraine war demands as Russians ask when it will end &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
-"ts": 1796973009,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTM0NEFwdXVaSlpkd2lSMmxWcXBKOFo3eTBWYmFUaGZPZE9WRlk2WmxYa0dVZVJSZEdPOUlQNDNQRnczbEVqWHN1QUZfY1VQZG91Sm9uelVzTnROTlFidGdfUjVlTXF4cE5kTTVJa0hDMHRFNVQtenpTdm5qak1HVkVET0pUVW0xZ2VPX2g3blZNeTQ0?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Crypto \u4e3b\u6d41\u5a92\u9ad4",
-"summary": "Fidelity Europe Equity Research Enhanced UCITS ETF - Net Asset Value(s) \u2013 Company Announcement &nbsp;&nbsp; Financial Times",
-"tags": [],
-"title": "Fidelity Europe Equity Research Enhanced UCITS ETF - Net Asset Value(s) \u2013 Company Announcement - Financial Times",
-"ts": 1796973420,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamxqNEhBOFN4emk0ZTNpeTN4MTNPQm93dzcwc1FEczY0bnp5MlVTX3pwcTlnbXNMdHYtejdHenFHNFRuZDliWHpLUDctb0FqeE5fTUVZcnJGWWhEeld4aGhhbVBST24yQlFNYXh2Q1lkUnFKanZ1Vklwem1LczBZcnBabjRaQktDSHc5b0dtNnNYZDZ6?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Crypto \u4e3b\u6d41\u5a92\u9ad4",
-"summary": "Fidelity Global Equity Research Enhanced UCITS ETF - Net Asset Value(s) \u2013 Company Announcement &nbsp;&nbsp; Financial Times",
-"tags": [],
-"title": "Fidelity Global Equity Research Enhanced UCITS ETF - Net Asset Value(s) \u2013 Company Announcement - Financial Times",
-"ts": 1796973540,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681485-ft-vest-tsla--target-income-etf-declares-03967-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"TSLA"
-],
-"title": "FT Vest TSLA & Target Income ETF declares $0.3967 dividend",
-"ts": 1796975015,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681488-ft-vest-spcx--target-income-etf-declares-03639-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "FT Vest SPCX & Target Income ETF declares $0.3639 dividend",
-"ts": 1796975143,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681489-ft-vest-pltr--target-income-etf-declares-03674-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "FT Vest PLTR & Target Income ETF declares $0.3674 dividend",
-"ts": 1796975189,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681490-ft-vest-djia-dogs-10-target-income-etf-declares-01677-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "FT Vest DJIA Dogs 10 Target Income ETF declares $0.1677 dividend",
-"ts": 1796975220,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681491-ft-vest-nvda--target-income-etf-declares-02211-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"NVDA"
-],
-"title": "FT Vest NVDA & Target Income ETF declares $0.2211 dividend",
-"ts": 1796975260,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681492-ft-vest-meta--target-income-etf-declares-03368-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"META"
-],
-"title": "FT Vest META & Target Income ETF declares $0.3368 dividend",
-"ts": 1796975286,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681493-ft-vest-msft--target-income-etf-declares-03619-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"MSFT"
-],
-"title": "FT Vest MSFT & Target Income ETF declares $0.3619 dividend",
-"ts": 1796975320,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -730,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-11T06:00"
+"last_date": "2026-12-11T07:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -743,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-11T06:00"
+"last_date": "2026-12-11T07:00"
 },
 "FNG": {
 "cool": {
@@ -773,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-11T06:00"
+"last_date": "2026-12-11T07:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-11T06:00"
+"last_date": "2026-12-11T07:00"
 },
 "UST10Y": {
 "cool": {
@@ -810,9 +632,9 @@
 },
 "last_date": "2026-12-10"
 },
-"_last_check": 1796972502.5762417
+"_last_check": 1796976119.6788266
 },
-"last_run": 1796975467.6497724,
+"last_run": 1796976125.3732584,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1522,6 +1344,7 @@
 "076cdb0de6d88287": 1796157629.7791216,
 "076ec0ff1f07babe": 1795849256.7349327,
 "07711b632284b7cf": 1796929263.8109832,
+"0771958f3d114366": 1796976065.459909,
 "077370ceb4b580c9": 1796322656.7026563,
 "0774ec8b6d034335": 1796540459.3687506,
 "07756200d98e69ec": 1795863655.5016735,
@@ -3235,7 +3058,6 @@
 "1973a4cb5402dcb3": 1795789858.1626017,
 "197fb69478993806": 1796425833.560123,
 "1982258db2fb98ab": 1796637030.9139652,
-"1983c25175fa4bc8": 1795766455.9619803,
 "19868f272d5a1401": 1796319050.320696,
 "1989ec16e15948f0": 1796806242.9663723,
 "198af4bea2aff9ff": 1796825430.1105378,
@@ -4266,7 +4088,6 @@
 "25249ee0db0bd11d": 1796572851.0698535,
 "2527098b73f8bdaa": 1796140231.295766,
 "25298b1a0cd8f3e4": 1796662859.0728633,
-"252d4b2293c25b27": 1795766455.9619803,
 "252fd5c7595913b9": 1796762430.6185274,
 "2532b90aaf9982e4": 1796080843.7267776,
 "2533434a1a176d10": 1796761231.071538,
@@ -5369,7 +5190,6 @@
 "315b5c8575bd5109": 1796941844.8992157,
 "316003239664eb4f": 1796061030.5453317,
 "3161b324fa8710e1": 1796849435.387262,
-"3164e2f83e6c2ddf": 1795766455.9619803,
 "31692f317c8414ea": 1796551251.9791055,
 "316a1f7242835d45": 1796936457.4922035,
 "316bcfcd71e049bd": 1796540459.3687506,
@@ -5894,6 +5714,7 @@
 "3703156a948f4b11": 1796369446.6446283,
 "37045b7c347c6e9e": 1796220647.206334,
 "37069b6b4b522c17": 1796108466.1928072,
+"37088a4fab3c9748": 1796976065.459909,
 "370cd10b5357e8d2": 1796972462.1041586,
 "370e8f94f8c67dfc": 1796806242.9663723,
 "370ed594c41a04f6": 1795942852.1130178,
@@ -6069,7 +5890,6 @@
 "3913df75f8999776": 1796325034.3817234,
 "3915b5a4f4c53d83": 1796647831.8185995,
 "3918fc12e537a3d1": 1796854838.2210631,
-"392084b8c051cc19": 1795766455.9619803,
 "392c1d9ceabc92eb": 1796848244.7112982,
 "392eb967c844813f": 1795874453.39606,
 "393238dce31069e2": 1796598058.0249772,
@@ -8177,7 +7997,6 @@
 "51bbb29820b57830": 1796235038.5653982,
 "51be4e6ae668c402": 1796799662.9077368,
 "51c150a53f794110": 1796936457.4922035,
-"51c30c121fbabd0a": 1795766455.9619803,
 "51c61ef0fa75ea1e": 1795860053.2022576,
 "51c9d151fbe5c1ca": 1796128830.2560432,
 "51ca4c62947b5d18": 1796135446.8972273,
@@ -8894,6 +8713,7 @@
 "59b580047e90b284": 1796752861.2726681,
 "59b684bba4a56d97": 1796713255.862079,
 "59b86c09d408752b": 1796142037.425155,
+"59bb0a54c0c46d50": 1796976065.459909,
 "59bb38176651dc0d": 1796425833.560123,
 "59c1cf0e3e548e03": 1796850056.7814484,
 "59c706a6d351d142": 1796626858.493912,
@@ -9190,6 +9010,7 @@
 "5ce324374f60445d": 1796281261.102969,
 "5ce4c129f6bb88f7": 1796221849.717892,
 "5ceccd93161af7b9": 1796720458.2791135,
+"5cedd91dcc12e35c": 1796976065.459909,
 "5cef1226d9135792": 1796047259.1882281,
 "5cf11e015db8655f": 1796386229.290027,
 "5cf334e8f591789d": 1796893257.484078,
@@ -13260,7 +13081,6 @@
 "88fd834cff90bca7": 1796659257.30811,
 "88fe56e7a30fabcc": 1796973632.0120947,
 "88ffa2a01df1d1d4": 1796414459.0419254,
-"8901f1e817ff7943": 1795766455.9619803,
 "8905bf3badf8bc69": 1796199032.848738,
 "890658acc257a68c": 1796281261.102969,
 "89077e93d7897d27": 1796972462.1041586,
@@ -15198,7 +15018,6 @@
 "9e4f378a7bad4675": 1796377230.7085035,
 "9e50e626509bd1af": 1796079041.7841763,
 "9e549497c50bb0fc": 1796312431.1120925,
-"9e59504fe0e2e915": 1795766455.9619803,
 "9e5c2432d0acd37b": 1795801231.0152822,
 "9e5e7a0d32217a67": 1796479256.5335433,
 "9e63f977f272dd3c": 1796194856.4897861,
@@ -19397,7 +19216,6 @@
 "cbbd3ebbee12f83d": 1796066438.9599419,
 "cbbf2e23be330c4f": 1795776633.0980277,
 "cbbf74b54887d9e2": 1796758833.5766191,
-"cbc0184f47fceb51": 1795766455.9619803,
 "cbc1ad8520205146": 1796200831.1232076,
 "cbc22f7a7f407ddc": 1796313658.9156818,
 "cbca2ce5d00b1474": 1796973632.0120947,
@@ -19436,7 +19254,6 @@
 "cc39ba55c192e7ce": 1796454056.57357,
 "cc3b116ad7cc2b6f": 1796169030.153898,
 "cc3b3c4cd4653255": 1796479256.5335433,
-"cc3b94eff5dbcb36": 1795766455.9619803,
 "cc3ca8f54c661f68": 1796652630.8214538,
 "cc3ee3af3a3909a7": 1796419845.1196434,
 "cc42be9bd5753904": 1796394045.8503473,
@@ -21352,6 +21169,7 @@
 "e1729e5b11d23a97": 1796644228.5277903,
 "e17613505a7e57c5": 1796844033.992735,
 "e17b1c8ea21c8553": 1796626858.493912,
+"e17bedc093a99274": 1796976065.459909,
 "e18436836488272c": 1796324458.0472703,
 "e184cac2eb46bdf5": 1796637030.9139652,
 "e184ee3624d590a9": 1796307044.2158053,
@@ -27224,7 +27042,6 @@
 "259b742a5b25cd98": 1795903251.9242687,
 "259f353a3eabaa34": 1796137262.6500401,
 "25a749c2b36b186c": 1796886072.7461412,
-"25acad6dd6073313": 1795766455.9619803,
 "25ae95f3a4c947d8": 1796022067.383491,
 "25aee82a1a6f440b": 1796309447.454694,
 "25b3a61682bbd4fa": 1796194856.4897861,
@@ -28069,7 +27886,6 @@
 "2fa0bc32509f99be": 1796929841.601726,
 "2fa1d4b6cdb1118e": 1796750430.8079708,
 "2fa4453160c8293c": 1796887232.8663511,
-"2fa72a68da550c9c": 1795766455.9619803,
 "2fa83b57f9cd079a": 1796139633.2326813,
 "2fafb0f571e8ffb1": 1796116231.160349,
 "2fafb7ae98026bc0": 1796304030.9905977,
@@ -29858,6 +29674,7 @@
 "45c28b0c3cc039da": 1796646651.9292219,
 "45c2babafe1f34b6": 1796672138.8031344,
 "45cb77e67074546b": 1796886072.7461412,
+"45cb93e87b6c9d5c": 1796976065.459909,
 "45d6c3dc9b80b58b": 1796229631.7374933,
 "45d8d0934f0fcd7e": 1796547653.4844947,
 "45de9db6402b44c4": 1796934034.140579,
@@ -30746,7 +30563,6 @@
 "512ac06c774e5603": 1796061664.9199946,
 "512f8047fe14ffda": 1796631632.202681,
 "5138e77dcc00fd75": 1796115029.2247293,
-"513d5c57004fbcc8": 1795766455.9619803,
 "513de60902925cd5": 1795794031.067091,
 "513e4bfa86d671af": 1796314234.3650923,
 "513e8593112135f8": 1795816235.321944,
@@ -33185,6 +33001,7 @@
 "700ae93f78046735": 1796558452.4414856,
 "700d3e730c02fdf0": 1796159440.7672877,
 "700dd24e24fc4626": 1796392857.379361,
+"7010522492b23169": 1796976065.459909,
 "7019b6ce857d9a54": 1796626858.493912,
 "701be4b0bbe58ca5": 1796244032.8587868,
 "701fd8940c6ce07e": 1796222433.1407588,
@@ -37404,7 +37221,6 @@
 "a5d8779f857f152f": 1796317830.7244911,
 "a5db3c50f2901131": 1796822432.222263,
 "a5de9a02209a3a8a": 1796799662.9077368,
-"a5e1fb3f0b0f30aa": 1795766455.9619803,
 "a5e35aa6e297e7c5": 1796209264.1348398,
 "a5e4c16bd5d4fc0a": 1796281261.102969,
 "a5e5622485c2e3b9": 1796772045.055089,
@@ -37521,7 +37337,6 @@
 "a73654775d966cfc": 1796576370.4475696,
 "a736f20bcb08db50": 1796144461.78664,
 "a7377ff7249b36c1": 1796340029.930722,
-"a73d4b0efdc00bd5": 1795766455.9619803,
 "a740e00ce6b93cd2": 1796830832.6285217,
 "a7429987779bb717": 1796125233.270197,
 "a74d227263b434f2": 1796281261.102969,
@@ -38432,6 +38247,7 @@
 "b2c4388f2f562884": 1796058631.074054,
 "b2cb6130a343bb40": 1796972462.1041586,
 "b2cbd9ea9432cdc3": 1796799662.9077368,
+"b2cbfb3b042f318f": 1796976065.459909,
 "b2cc7068990e08c3": 1795789242.0497243,
 "b2cc79f56182ce64": 1796232033.610292,
 "b2d05ab43c1d11c9": 1796381432.2218044,
@@ -38723,6 +38539,7 @@
 "b67e9631e74dd886": 1796736032.124118,
 "b67f79f86939ba7b": 1795863655.5016735,
 "b68302e17c903681": 1796479256.5335433,
+"b686dc871d6e4747": 1796976065.459909,
 "b689b1933ce08426": 1796390431.1791706,
 "b689c1f69cbd73bb": 1796840435.0594296,
 "b68a17835920fae3": 1796942436.97587,
@@ -39899,6 +39716,7 @@
 "c502488951b399f1": 1796082629.4660003,
 "c506e3fe95f050cd": 1796281261.102969,
 "c5097b4d6655792f": 1796110832.0087135,
+"c509c90d14c26c36": 1796976065.459909,
 "c50b08ad2577dcda": 1796050232.407744,
 "c50c33d1e16da722": 1796146833.689096,
 "c51318c07061df5f": 1796022067.383491,
@@ -40770,7 +40588,6 @@
 "d025c55b8d68d22a": 1796194856.4897861,
 "d0284c657268e990": 1796331036.893728,
 "d029e92bd5c098e4": 1796332831.9753115,
-"d02c2d794173069a": 1795766455.9619803,
 "d0350ae5a6c79064": 1796766031.7703936,
 "d03ae144c974ec6e": 1796143831.4046452,
 "d043b34c381fb4ca": 1796133032.0328157,
@@ -41376,7 +41193,6 @@
 "d74f47cdc766ee66": 1796454056.57357,
 "d7520dbba9b7aab1": 1796034645.7572062,
 "d7554c52142dcd6d": 1796724056.7642586,
-"d75769c9a72c59c6": 1795766455.9619803,
 "d758a1ad954ed021": 1796226640.128481,
 "d75ceda11ab6040d": 1796886072.7461412,
 "d760726e8f1c44b9": 1796421029.215068,
@@ -41532,7 +41348,6 @@
 "d95ae71a69048bfb": 1796763658.3138742,
 "d95b72b37376ec7b": 1796074827.6404657,
 "d95eff247ac7bd90": 1796394599.282221,
-"d961b303d180392b": 1795766455.9619803,
 "d9636b04a6626dda": 1796652056.3147197,
 "d96a1e99cd35c0e0": 1796108466.1928072,
 "d96dbe56dfff636b": 1796205032.8277638,
