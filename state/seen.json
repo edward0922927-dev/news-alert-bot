@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797018055.6101632,
+"ai_last_review": 1797019271.794474,
 "ai_log": [
-{
-"err": "\u8d85\u6642\uff08[gemma-4-31b-it] ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=35)\uff09",
-"kept": 10,
-"missing": 0,
-"model": "",
-"n": 19,
-"ok": false,
-"t": "12-10 17:03"
-},
 {
 "err": "",
 "kept": 6,
@@ -540,129 +531,18 @@
 "n": 15,
 "ok": true,
 "t": "12-11 19:40"
+},
+{
+"err": "",
+"kept": 2,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 21,
+"ok": true,
+"t": "12-11 20:01"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts - Reuters",
-"ts": 1797003216,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbF96S0dUSVhoTTJkQWlPc1ZSb1JkRllsMTlMc0x1ZWJ1NlZjOWhUOWxWNXdfb3V6ZjJwWW5lcTZCa2NiaHlwSE43MkRsM1JLeW1iNm9qMmlIamlURjJlQ1ZIRVVnZXBkQ3QzTWg0ekZCcXpHakpMWXNFbVl5d05hLTZQeHR6cV95bWNPYkhiR0x6Zw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "1FEY2.MI &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "1FEY2.MI - Reuters",
-"ts": 1797010201,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681794-nio-climbs-7-as-chinese-ev-stocks-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "NIO climbs 7% as Chinese EV stocks rise",
-"ts": 1797017814,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681807-aterian-climbs-16-to-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Aterian climbs 16% to new 52-week high",
-"ts": 1797017891,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681802-ai-cited-as-top-risk-to-financial-stability-feds-lisa-cook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "AI cited as top risk to financial stability: Fed's Lisa Cook",
-"ts": 1797017924,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/an-experiment-with-claude-reveals-why-giving-ai-agents-more-freedom-may-backfire/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "Anydevice\u2019s benchmark put LingBot-VA at 1.31 seconds per cycle with engineer-written checks, down from 2.98 seconds without feedback. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [],
-"title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
-"ts": 1797018012,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681810-agility-robotics-gains-14-as-recent-upswing-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Agility Robotics gains 14% as recent upswing continues",
-"ts": 1797018109,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4681811-trex-bio-slumps-16-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "TRex Bio slumps 16% as recent gains cool",
-"ts": 1797018207,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/gpt-6-3-astra-trails-fable-at-23-of-benchmark-cost",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "OpenAI is rolling out its new flagship to eligible users in ChatGPT Work and Codex. Direct analysis of audio and video recordings is also rolling out in both products.",
-"tags": [
-"OpenAI"
-],
-"title": "GPT-6.3 Astra Trails Fable at 23% of Benchmark Cost",
-"ts": 1797018230,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -672,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-11T17:00"
+"last_date": "2026-12-11T19:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -685,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-11T17:00"
+"last_date": "2026-12-11T19:00"
 },
 "FNG": {
 "cool": {
@@ -715,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-11T17:00"
+"last_date": "2026-12-11T19:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-11T17:00"
+"last_date": "2026-12-11T19:00"
 },
 "UST10Y": {
 "cool": {
@@ -752,9 +632,9 @@
 },
 "last_date": "2026-12-10"
 },
-"_last_check": 1797015045.9368403
+"_last_check": 1797019266.3629215
 },
-"last_run": 1797018643.1419399,
+"last_run": 1797019278.3700056,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1319,6 +1199,7 @@
 "05c64d57fc7cf0bd": 1796428243.6582756,
 "05c6ca57497cb35c": 1796424630.4841099,
 "05c8c063274fcd8f": 1797005428.7634008,
+"05d048c630f54bad": 1797019254.7492251,
 "05d969d7f2586882": 1796799662.9077368,
 "05d98e0bdea653a0": 1796055031.7103379,
 "05da135500d4ee3c": 1796416251.3911817,
@@ -1682,7 +1563,6 @@
 "09890ec39741aa5a": 1796626858.493912,
 "09896523bc8b18fd": 1796647831.8185995,
 "098a9c8891c2a77a": 1796886072.7461412,
-"0991914d920c4b30": 1795809655.8493023,
 "099f7c45c54c0f35": 1796424630.4841099,
 "09a02030aba01190": 1796367664.8511019,
 "09a10b6471b6f707": 1796212868.5116642,
@@ -3174,6 +3054,7 @@
 "196247e46c025c74": 1796725850.7813911,
 "19626946a67b3425": 1796508052.2744913,
 "1969fa936f132dd1": 1796047259.1882281,
+"196d2976495b4b9d": 1797019254.7492251,
 "196d70b7af5920e1": 1796628029.7719364,
 "197fb69478993806": 1796425833.560123,
 "1982258db2fb98ab": 1796637030.9139652,
@@ -3848,7 +3729,6 @@
 "213a7c1848ad981d": 1796731259.1731744,
 "213d6c642ed25401": 1796283043.9615424,
 "21459c54a86ed03d": 1796325629.9116979,
-"2148e8c50e2f6a30": 1795809655.8493023,
 "214d15af24625f54": 1795867253.8856418,
 "2152c8988a91aa30": 1796169030.153898,
 "2156deba1154f808": 1796976631.4200075,
@@ -4164,6 +4044,7 @@
 "2494b0e4d9bf383a": 1796389839.61595,
 "2499653112b1f76a": 1795874453.39606,
 "2499c6541e9c45bb": 1796664645.7829726,
+"2499ed273a2c3205": 1797019254.7492251,
 "249d66fa541381a9": 1796282429.400004,
 "249e902ee89fa75c": 1796745032.348922,
 "24a011f2a2df8dec": 1796454056.57357,
@@ -4182,7 +4063,6 @@
 "24c9a5fcc4b2f8d0": 1795812632.2632992,
 "24c9d9c8bbb658a1": 1796248860.6484604,
 "24e006396a1e96bc": 1796026233.0683048,
-"24e7e88780b10ceb": 1795809655.8493023,
 "24e848fa44bc4d8c": 1796367664.8511019,
 "24ece0231fd2e2f8": 1796367664.8511019,
 "24edf731a57a30b7": 1796547653.4844947,
@@ -4879,6 +4759,7 @@
 "2cc3f11f728ffd8c": 1795935654.222812,
 "2cc5bcb07ec59778": 1795885259.7673328,
 "2cc8c25b2ecc0d2a": 1796313658.9156818,
+"2cc90c0817abc5d9": 1797019254.7492251,
 "2ccab367becc7b06": 1796155833.3891125,
 "2ccce3b9a7ba6027": 1796338228.2591507,
 "2ccee784188c0ecf": 1796023233.3800838,
@@ -5598,6 +5479,7 @@
 "3464dd76ca00615a": 1796286039.0077057,
 "3465b10c4154f65b": 1796631632.202681,
 "3466169c7454309d": 1796652056.3147197,
+"3466dcf002d18629": 1797019254.7492251,
 "346b1b7bb928abd3": 1796046031.8381042,
 "346b9433892cddbb": 1796646651.9292219,
 "346e43cfa29798b1": 1796713255.862079,
@@ -8067,6 +7949,7 @@
 "5126e6c81427ecdc": 1795818642.4214654,
 "512b834e8b1a7fb9": 1796908835.9719417,
 "512e4553c0ebb6cc": 1796914862.139123,
+"512fc918801c5323": 1797019254.7492251,
 "5132bd692f5d2879": 1796149848.2795749,
 "51351c3202f1802c": 1796824862.6973069,
 "513937de960f0142": 1796208030.4200149,
@@ -9143,6 +9026,7 @@
 "5cf334e8f591789d": 1796893257.484078,
 "5cf55c89ff8209b6": 1795892452.4024525,
 "5cf586093d56ac8b": 1796281261.102969,
+"5cf889f0df7466a4": 1797019254.7492251,
 "5cf9656330258584": 1796424630.4841099,
 "5cf9fbb824ea7c83": 1796293846.2515397,
 "5cfc5f8b416a2209": 1796194856.4897861,
@@ -11697,6 +11581,7 @@
 "790e3521706dd7cf": 1796246431.886873,
 "7910bb630203d315": 1796923233.5963316,
 "7917021a1e2f254a": 1796148062.4968376,
+"791725ee2e8c88dd": 1797019254.7492251,
 "7917a654294003cc": 1796205032.8277638,
 "7917d2e57c09f0c2": 1795942852.1130178,
 "791c733140ddf093": 1796230231.0462976,
@@ -16368,6 +16253,7 @@
 "ab0fc0ea5ef9067e": 1796322034.904743,
 "ab0fee33db6facb2": 1796902831.1985817,
 "ab16703cc33f3843": 1796026840.5249012,
+"ab18ddfec6661615": 1797019254.7492251,
 "ab1edb31dc2d0e04": 1796714429.728288,
 "ab1ede88564a8aa3": 1796050232.407744,
 "ab20e18f0a68457f": 1796319050.320696,
@@ -20507,6 +20393,7 @@
 "d85d03390cc4867b": 1796338228.2591507,
 "d85deb660665642e": 1796424630.4841099,
 "d85e5d3609348b27": 1796482858.666222,
+"d86b72b714d2519b": 1797019254.7492251,
 "d86e3955bb02e5fe": 1796631030.996809,
 "d8780722a38f3654": 1796991043.5633054,
 "d87c1ae27f3b8e72": 1796228432.0002453,
@@ -20525,6 +20412,7 @@
 "d8ab9dba3f493198": 1796672138.8031344,
 "d8ac9a6aeaba783f": 1796409631.7628834,
 "d8adebec362f6c98": 1796899230.674782,
+"d8aff0e9a643bfea": 1797019254.7492251,
 "d8aff6e4c636804f": 1796302862.3972292,
 "d8b448bbfdd7de93": 1795903251.9242687,
 "d8b48185277aa9b4": 1797003047.9775264,
@@ -21361,6 +21249,7 @@
 "e1c7340ddd08a114": 1795888855.2436125,
 "e1c75446a0a32f96": 1796427631.7329867,
 "e1ccf6ff06781575": 1796031044.7974584,
+"e1ce8018d7c6b2ce": 1797019254.7492251,
 "e1cef2a5678ab08d": 1796194856.4897861,
 "e1cf18958ea7e6f2": 1796905243.3716645,
 "e1d01ae3abd46247": 1796053235.1051362,
@@ -21412,6 +21301,7 @@
 "e249e70b3c5f6b83": 1796070042.0028381,
 "e2534e29c17bcb88": 1796920251.9251606,
 "e2564660ea3a902e": 1796110832.0087135,
+"e256a7f70a454a67": 1797019254.7492251,
 "e2597e7d69a5f9e8": 1796930434.191454,
 "e25b60c671dd501e": 1796846458.2443924,
 "e25e261c7a5371c7": 1796799662.9077368,
@@ -25524,6 +25414,7 @@
 "110368b1f3e07e03": 1796640631.6784065,
 "1108aeb8a8638d2d": 1796109634.2875712,
 "1109ecef7afecd7d": 1796137262.6500401,
+"110d7f0aa8e3c598": 1797019254.7492251,
 "1110ac8e7eb5e069": 1796827834.594965,
 "111442ba2e6138e9": 1796998233.241159,
 "111836f5c6feb74a": 1796819453.861111,
@@ -28097,6 +27988,7 @@
 "304087cc60610dda": 1797010245.0667095,
 "304133563ac43502": 1795957252.8668442,
 "3049a312dbcfb737": 1796400903.1168458,
+"304a257d9992a5d6": 1797019254.7492251,
 "304a5923724d8b46": 1795852853.819705,
 "304c237a178c4f08": 1796672138.8031344,
 "3051071f582874dd": 1796587250.677234,
@@ -28322,6 +28214,7 @@
 "32a11b690ae95863": 1796910630.131996,
 "32a21ecd218eb30c": 1796074827.6404657,
 "32a2503f5487c7d5": 1796168434.926381,
+"32a2d6163f1ebdcf": 1797019254.7492251,
 "32a4f85aeb93346c": 1796853037.3820114,
 "32af99d45e158f03": 1796224830.216233,
 "32b206d3f26cde88": 1796742064.8691218,
@@ -33658,7 +33551,6 @@
 "75e6ff899fc0f61e": 1796799662.9077368,
 "75e966afa2361423": 1796766630.8727303,
 "75ec7740d797ab1a": 1796760638.3253856,
-"75f088bd0cf85b06": 1795809655.8493023,
 "75f142770079ce30": 1796840435.0594296,
 "75f56364b26574c2": 1795849256.7349327,
 "75f8e8e84858e5ff": 1796804437.899242,
@@ -34690,6 +34582,7 @@
 "82c8518830a4d82f": 1796282429.400004,
 "82c8bccd401b6bc2": 1796672138.8031344,
 "82cb0a128cda59ad": 1796886072.7461412,
+"82d2bd5e525c9261": 1797019254.7492251,
 "82d3424402ec54f2": 1796815846.6542816,
 "82d8e3fef0c502be": 1796679633.014539,
 "82da32f3482445d8": 1795953657.4464734,
@@ -34925,7 +34818,6 @@
 "85967d4587be0a70": 1796598058.0249772,
 "8596b58a89c11e5d": 1796322656.7026563,
 "8599acd8ea475d6b": 1796854233.7760499,
-"8599d932797f871a": 1795809655.8493023,
 "859effb88a5d6a60": 1796766031.7703936,
 "85ae2a9784e85d93": 1795975829.7551348,
 "85b432f5f450507c": 1796661045.5038059,
@@ -35832,6 +35724,7 @@
 "90d18d35ac62ffb4": 1796313658.9156818,
 "90d7e94665cc8802": 1796678431.8324146,
 "90dc0d4d1e363d38": 1796998233.241159,
+"90de6d6f2864a114": 1797019254.7492251,
 "90e1956308f51191": 1796108466.1928072,
 "90e674a2fee81cb4": 1796059845.1842825,
 "90e76ccf159688d8": 1796674228.4368353,
@@ -35922,6 +35815,7 @@
 "91ffcc0ba0273924": 1796660435.5502052,
 "9206743ff7af2af2": 1796230231.0462976,
 "92132d70b05a014a": 1796236833.4025404,
+"92136f99080c5326": 1797019254.7492251,
 "921515f9614c1a96": 1796547653.4844947,
 "921ab16f1a60da7e": 1796074247.927058,
 "921c1931bf71da92": 1796023233.3800838,
@@ -37250,6 +37144,7 @@
 "a3ac826ec1d76488": 1796759429.1183875,
 "a3accf9f1e8a19a8": 1796112639.3519819,
 "a3ae7a63badf3607": 1796109634.2875712,
+"a3b410115bc6b674": 1797019254.7492251,
 "a3b457434380756d": 1795946454.1897938,
 "a3b5554d7cb4b348": 1796406034.5127451,
 "a3b73da12268561a": 1796203847.5801282,
@@ -37360,6 +37255,7 @@
 "a4f49c22bfdeb2f5": 1796626858.493912,
 "a4f64c2244650432": 1796312431.1120925,
 "a4f6ad644cf5b3f6": 1796668835.4481843,
+"a500f1d9cb7aaa8f": 1797019254.7492251,
 "a500fd104f672c7e": 1796168434.926381,
 "a501c1b7a643ab81": 1796374232.9625723,
 "a50633919f2edf21": 1796721640.4615564,
@@ -37884,6 +37780,7 @@
 "aba9397c48cc3962": 1796799662.9077368,
 "abaf9603410aeebb": 1796326247.344183,
 "abafbcae6449f949": 1796230231.0462976,
+"abb05a6b0446ff96": 1797019254.7492251,
 "abb08ca09de2040f": 1796340646.2355838,
 "abb2e0d98445a6ef": 1796194856.4897861,
 "abb8ca0f6b86fd35": 1796376652.617477,
@@ -38305,6 +38202,7 @@
 "b0cce4fab83f6d56": 1796547653.4844947,
 "b0d817de93ddaa09": 1796399430.3759124,
 "b0d9376a1ba04a09": 1796283043.9615424,
+"b0d9db1e82e0b575": 1797019254.7492251,
 "b0db9cef030646de": 1796663731.4127445,
 "b0dcb3e31e6425df": 1796892629.5656414,
 "b0e0104d3b0d2f52": 1796425257.9964213,
@@ -43341,6 +43239,7 @@
 "ef33196ac7542471": 1796236833.4025404,
 "ef366135ac9a5927": 1796390431.1791706,
 "ef3f1025d6aa2595": 1796162454.5682402,
+"ef3f572e0e72bae6": 1797019254.7492251,
 "ef46b30c8a8e2d5e": 1796855455.4526944,
 "ef4c1c69aad2e0fb": 1796214656.190859,
 "ef4ec24db8412d1f": 1795818642.4214654,
@@ -43712,6 +43611,7 @@
 "f3dee9b8b59bd7d1": 1796626858.493912,
 "f3e56716c3f02fc2": 1796023233.3800838,
 "f3e852f2f3faeecd": 1796108466.1928072,
+"f3e98bb7fb8f1bb4": 1797019254.7492251,
 "f3edf71b4848589f": 1796493662.7478492,
 "f3f0aae8e634ffaf": 1796058058.3306608,
 "f3f567dcd4c8f2da": 1796855455.4526944,
@@ -44034,6 +43934,7 @@
 "f7c0d56d1491958c": 1796972462.1041586,
 "f7c3e69a7cbf293c": 1796407257.9111152,
 "f7ca4d898264ad06": 1796544049.0400372,
+"f7cae6533206aaee": 1797019254.7492251,
 "f7cd1304b62f1a79": 1796886072.7461412,
 "f7cd75e9d2800dbc": 1796718030.7471461,
 "f7ce253f147120f3": 1796629836.468801,
