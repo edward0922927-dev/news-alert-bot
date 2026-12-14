@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797286250.4608934,
+"ai_last_review": 1797287465.7636561,
 "ai_log": [
-{
-"err": "",
-"kept": 1,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 5,
-"ok": true,
-"t": "12-13 09:01"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,244 +531,18 @@
 "n": 26,
 "ok": true,
 "t": "12-14 22:10"
+},
+{
+"err": "",
+"kept": 3,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 21,
+"ok": true,
+"t": "12-14 22:31"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFJOYUdiQVUwOW5yeDBJSURMc29uVGRSZnBYU2JNVmV4X3VEV1NJdHpuODhPb19xTTNINEdBenplYlNmeTdwUDNhdjBXd0FZdmJBOEMybndFWjBtQ0ZMSWlaTU04S0puLXhjYk9QSEE2eGdqV2JTWmoweEdfdUxBUlBuMG8xNzNuczJERnhRQ0sxNTlBQ3JfNnFvUVg1UHNlRFVJVzQyam5Za1kwWEhaQg?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Law firm Kirkland says some files accessed in cyber breach &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Law firm Kirkland says some files accessed in cyber breach - Reuters",
-"ts": 1797269683,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement - Reuters",
-"ts": 1797276405,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg.com",
-"ts": 1797281907,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "Oracle announces early completion of OpenAI data centre &nbsp;&nbsp; Financial Times",
-"tags": [
-"ORCL",
-"OpenAI"
-],
-"title": "Oracle announces early completion of OpenAI data centre - Financial Times",
-"ts": 1797283762,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bitcoin Magazine",
-"summary": "&#9654; Bitcoin Magazine Bitcoin: Crashing Upward Bitcoin's lowest closes have climbed every cycle, from $176 in 2015 to about $42,000 this month. This post Bitcoin: Crashing Upward first appeared on Bitcoin Magazine and is written by Patrick Green .",
-"tags": [
-"BTC"
-],
-"title": "Bitcoin: Crashing Upward",
-"ts": 1797283802,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/afterhours-movers-orcl-net-rlay-play-432SI-5085979",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"ORCL"
-],
-"title": "After-Hours Movers: ORCL, NET, RLAY, PLAY",
-"ts": 1797285482,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-erasca-stock-sliding-today-93CH-5085981",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Erasca stock sliding today?",
-"ts": 1797285583,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1B1UWRGQ3VWRWw2dG53QzVOODVQRDZsOXQxWnkxMFRWZEtqTElsckpkQjE5b2NTa1ZYYjc0LXVmNk9scDFlNGZqbzdrX1JFbEpzbDl0Z1VueHRDN1JsX1N5U0FjYzZFQTFUN01vZnVELXRNZmo0Q05TT2Naemg5TTBUS0M2ajJXMm5NWDJLTUZsTUJRbEcxV0FYb1ZyUWVCSDZDR3ln?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "COMMENTARY: Trading Day: AI gloom thickens &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "COMMENTARY: Trading Day: AI gloom thickens - Reuters",
-"ts": 1797285993,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-relay-therapeutics-stock-surging-today-93CH-5086000",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Relay Therapeutics stock surging today?",
-"ts": 1797286133,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
-"tags": [
-"USDT",
-"GENIUS Act"
-],
-"title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-"ts": 1797286184,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4682384-beyond-oil-revises-private-placement-terms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Beyond Oil revises private placement terms",
-"ts": 1797286249,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "Sen. Jeff Merkley\u2019s proposal could extend program\u2019s solvency another 50 years, one analysis says",
-"tags": [],
-"title": "A new Social Security proposal would raise taxes \u2014 but also benefits for the \u2018most vulnerable\u2019",
-"ts": 1797286320,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Bitcoin Magazine",
-"summary": "Bitcoin Magazine Sen. Lummis Warns Bitcoiners the Government Is &#8216;Going to Be Up to No Good&#8217; Cynthia Lummis, whose Senate term ends Jan. 3, 2027, spoke to Bitcoin Magazine, saying that bitcoiners should watch Washington and that she was \"really sick\" the Clarity Act did not pass. This post Sen. Lummis Warns Bitcoiners the Government Is &#8216;Going to Be Up to No Good&#8217; first appea",
-"tags": [
-"BTC",
-"Clarity Act"
-],
-"title": "Sen. Lummis Warns Bitcoiners the Government Is \u2018Going to Be Up to No Good\u2019",
-"ts": 1797286500,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The coalition wants a federal court to delay the rule\u2019s Feb. 8 start and declare that it does not override state sports gambling laws.",
-"tags": [],
-"title": "24 States Sue to Block CFTC Prediction Market Rule",
-"ts": 1797286557,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxaFhYaHVJOGpvVFVHRllsdlhxVk1UNkJLUVByOG8wamRlSmlScS1BWjBVdzRXTERjYXc0dHNfX0hXLTdEQ2lEdGV6aVVUcUpoZTcyVHNqcWNpS2VXRi14ZVh3SlZUNDJ0VEZYVUp3b2JlWUg4SFdVT0xR?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Why Anthropic's lockup expiration is a key test of investor confidence &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Why Anthropic's lockup expiration is a key test of investor confidence - Reuters",
-"ts": 1797286584,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.",
-"tags": [],
-"title": "Polymarket Switches DeFi Trading to New NEX Engine",
-"ts": 1797286644,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The overnight service runs with no one in the cab on a 219-mile stretch between Dallas and Houston, not the full delivery route.",
-"tags": [],
-"title": "Kodiak Starts Driverless IKEA Freight Runs in Texas",
-"ts": 1797286679,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -787,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-14T20:00"
+"last_date": "2026-12-14T21:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -800,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-14T20:00"
+"last_date": "2026-12-14T21:00"
 },
 "FNG": {
 "cool": {
@@ -830,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-14T20:00"
+"last_date": "2026-12-14T21:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-14T20:00"
+"last_date": "2026-12-14T21:00"
 },
 "UST10Y": {
 "cool": {
@@ -867,9 +632,9 @@
 },
 "last_date": "2026-12-11"
 },
-"_last_check": 1797283855.0357118
+"_last_check": 1797287459.7838879
 },
-"last_run": 1797286843.6424818,
+"last_run": 1797287472.3331501,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1139,6 +904,7 @@
 "025ed3cb5469a217": 1796248231.0263944,
 "025ef7633f885e04": 1796497254.168871,
 "0260eba4626490b0": 1796286039.0077057,
+"02635ce4b906d2c6": 1797287447.9524736,
 "02682fa8f6fd97a2": 1796995240.01251,
 "0269159432e88494": 1796203847.5801282,
 "0269cf0eaf7a22f0": 1796972462.1041586,
@@ -1850,6 +1616,7 @@
 "0a060eabeee42459": 1796713255.862079,
 "0a0aa1db86ba526a": 1796295666.6907947,
 "0a0adc16264262dd": 1796632244.3537798,
+"0a0c991c1b691e0f": 1797287447.9524736,
 "0a10e9ec2fa61bb9": 1796823631.1157234,
 "0a147b6513b43cab": 1796816428.9899576,
 "0a171c699ea0f1f9": 1796907668.2000628,
@@ -2542,7 +2309,6 @@
 "11c1f8ad81de4994": 1796856629.5118923,
 "11c44c6e3a52fb50": 1796799662.9077368,
 "11c5e3eabc2c32f4": 1796108466.1928072,
-"11c6fef38b4b9b5f": 1796077843.3545609,
 "11dbdaa3f9ed6adb": 1796734230.3981884,
 "11dc07957a513a73": 1796311849.8263152,
 "11e273b4aa3e21da": 1797234032.6924095,
@@ -3526,7 +3292,6 @@
 "1c608539494ddc62": 1796716231.7937217,
 "1c62952e18b1da45": 1796634631.138243,
 "1c63271143fa0e94": 1796208030.4200149,
-"1c6bcc63259148a3": 1796077843.3545609,
 "1c6d8b590c26ab14": 1796815846.6542816,
 "1c73dbf588fb66ca": 1796110832.0087135,
 "1c778882d9a46e02": 1796298631.1458719,
@@ -3762,6 +3527,7 @@
 "1eebdd18ead48005": 1796387445.6234381,
 "1eeef106b7ad5684": 1797000638.286647,
 "1ef00732e4477ca0": 1796632244.3537798,
+"1ef5ef8987143bef": 1797287447.9524736,
 "1ef6a210eef10f8f": 1797166854.7196004,
 "1ef74cbbc84021f3": 1796418630.6063235,
 "1ef96a5a59b7d580": 1796821258.3348906,
@@ -5201,7 +4967,6 @@
 "2efc7d1d0af5e494": 1796799662.9077368,
 "2efd31b9283481f6": 1796913049.155563,
 "2f07369ff89721a1": 1796151031.6667492,
-"2f0739facc8c6982": 1796077843.3545609,
 "2f07fd49f20b404d": 1797283233.6616132,
 "2f0ae019b175749c": 1797263431.1479814,
 "2f146ba2fc0ff17f": 1796767830.6530764,
@@ -5883,7 +5648,6 @@
 "368d9430a815793a": 1796897432.2825518,
 "368e82a6026f4aa3": 1796644858.4917536,
 "36905e4d614fe3af": 1797098458.9488103,
-"36930c34c6c780bd": 1796077843.3545609,
 "36951a12cb855037": 1796738457.5056973,
 "3695ae8caf015d97": 1796508052.2744913,
 "36964c793f1492a1": 1796316031.3576255,
@@ -6174,6 +5938,7 @@
 "39f1abb7efa4eef5": 1796827834.594965,
 "39f2291ac9ca3373": 1796167844.6746724,
 "39f2dedf63494210": 1796124032.8413236,
+"39f4d40c5042e643": 1797287447.9524736,
 "39f4e9619ea66c97": 1796983258.025056,
 "39ff0b680bd0b652": 1796799662.9077368,
 "3a056462abddd9cf": 1796409631.7628834,
@@ -8271,6 +8036,7 @@
 "523ee97e10b76992": 1796254244.0006018,
 "524238ae5c5f044b": 1796108466.1928072,
 "5242ec73b0a92004": 1796806856.009292,
+"5244cdaebe51a1eb": 1797287447.9524736,
 "5246b2fac946ba15": 1796204441.7584126,
 "524d8881e48df53b": 1796910630.131996,
 "52516eda334d0413": 1796995240.01251,
@@ -9560,7 +9326,6 @@
 "60a1825163e008c2": 1796943659.4587543,
 "60a3d1ea28b11551": 1796936457.4922035,
 "60a6498ba4fad8b8": 1796991043.5633054,
-"60aae36593d5064f": 1796077843.3545609,
 "60af511d50cf75bb": 1797234032.6924095,
 "60b0460e5250e91f": 1797091256.5604959,
 "60b26a1dcf99afc0": 1796124032.8413236,
@@ -10355,7 +10120,6 @@
 "68c39de4168b46f9": 1796415031.0714545,
 "68c61667cdd7da98": 1796418630.6063235,
 "68c6b960b02fd4e2": 1796769044.6440463,
-"68c6f8181a9f874d": 1796077843.3545609,
 "68caf791f5ad4bed": 1796647831.8185995,
 "68cfce0b4cfc84d9": 1796934034.140579,
 "68d4bde13179d5c0": 1796209264.1348398,
@@ -12691,6 +12455,7 @@
 "81ccc086b147ab5e": 1796830832.6285217,
 "81cf28407a09ad93": 1796544049.0400372,
 "81d54c5ed18f00e0": 1796135446.8972273,
+"81d6ac38367b0cce": 1797287447.9524736,
 "81d8dd67415ebfbe": 1796916034.3927987,
 "81dacab6825e36ca": 1796133032.0328157,
 "81db5812fd623c8a": 1796129429.0985959,
@@ -13213,7 +12978,6 @@
 "8788b1d93aaf3e39": 1796931640.4958167,
 "8789f1fdbfcae8c1": 1796285432.6042202,
 "878aa45283c9d1b0": 1797252638.0411878,
-"878aa8d4327c07dc": 1796077843.3545609,
 "878bba38872b1d0f": 1796986864.55977,
 "878dd46c44336e43": 1796770231.4374585,
 "878fccacf20857da": 1796739030.3915818,
@@ -13511,6 +13275,8 @@
 "8aea685962c7e3e1": 1796196034.6350765,
 "8aeea8b9f2646e95": 1796197831.3239388,
 "8aef1f4785ada7f9": 1796973632.0120947,
+"8af07d7c669d6cc2": 1797287447.9524736,
+"8af15803cb569036": 1797287447.9524736,
 "8af19aa9cd5b5ff4": 1797166854.7196004,
 "8af4de93f1c52535": 1797258033.5668242,
 "8af7f948428c9b5b": 1796208633.4749036,
@@ -16271,6 +16037,7 @@
 "a82cda8f5681700e": 1796426430.32826,
 "a82f193d063dc6a0": 1797258650.1456053,
 "a8316770ded91c39": 1797003047.9775264,
+"a831c995c2a206c8": 1797287447.9524736,
 "a833220774d97c8d": 1796824862.6973069,
 "a8338b3a8c1927e7": 1796752244.7656927,
 "a834e99145d79fb9": 1796911263.238418,
@@ -18127,7 +17894,6 @@
 "bcc09215043472e3": 1796719230.7205625,
 "bcc10cbbdb0d085f": 1796713255.862079,
 "bcc566860b1ba45d": 1796250649.6550062,
-"bcc925d0b4feec09": 1796077843.3545609,
 "bcc92d8691a62745": 1796750430.8079708,
 "bcca49873dc8e302": 1796209264.1348398,
 "bcca9e550e53b1d6": 1796108466.1928072,
@@ -19852,7 +19618,6 @@
 "cefa29431f835573": 1796770858.0206938,
 "cf03ece1aa376e9e": 1796914862.139123,
 "cf04e365f5339474": 1796306458.4164913,
-"cf05b75751ac04a7": 1796077843.3545609,
 "cf08b65d4e0cb44b": 1797145256.1147046,
 "cf14cec7237b4d7e": 1796989233.4848695,
 "cf18fcc160a67c26": 1797280831.0465956,
@@ -21653,6 +21418,7 @@
 "e2b0d9b2176018bb": 1796632244.3537798,
 "e2b1664265f54877": 1797076853.186268,
 "e2b219542c81a805": 1796626858.493912,
+"e2ba052042b6d310": 1797287447.9524736,
 "e2baf2d6f8990059": 1797156054.3064167,
 "e2bb108c55a6a335": 1796742064.8691218,
 "e2bb736136cfec74": 1796200831.1232076,
@@ -27083,7 +26849,6 @@
 "21adaa10f3febad8": 1796734864.2159958,
 "21adba9d8b46caa7": 1796399430.3759124,
 "21b05aa2fd6b7597": 1796306458.4164913,
-"21b3932331941ed0": 1796077843.3545609,
 "21b52bd709e566f5": 1797112850.9266095,
 "21bd3b97a4ca045a": 1797243029.3069773,
 "21c2773c881539e2": 1796396462.1082866,
@@ -27192,6 +26957,7 @@
 "22c975bf2d2a875a": 1797062457.4810948,
 "22ce9e33de6d944c": 1796302862.3972292,
 "22d074e514af38fd": 1796415031.0714545,
+"22d0fad1358c8809": 1797287447.9524736,
 "22d5dd5a65da8c3a": 1796511654.0693831,
 "22d6e775e02c054e": 1796393431.742841,
 "22d9f746ed77d0a3": 1796380835.5904388,
@@ -30641,7 +30407,6 @@
 "4c78d39a193574e5": 1796411431.8534663,
 "4c78eeeba9d02a82": 1796158856.3599498,
 "4c7df25d64ce680b": 1796886072.7461412,
-"4c7e6386f0ff3a85": 1796077843.3545609,
 "4c80827679830eed": 1797021632.1763015,
 "4c81f8e31f1f74e9": 1796729446.9031377,
 "4c83e8dfdf5b8b56": 1796658631.843537,
@@ -32195,6 +31960,7 @@
 "605851d94f480ad5": 1796980231.6711977,
 "605e99ba2798f491": 1796745032.348922,
 "605f51dd2619d40b": 1796143240.7973475,
+"606a3363c064efa6": 1797287447.9524736,
 "606e1ec094160eba": 1796713255.862079,
 "6070e8a576a3cd66": 1796769044.6440463,
 "607383a1ea3ab948": 1796475654.239119,
@@ -33085,7 +32851,6 @@
 "6b142efdca1342b7": 1796886072.7461412,
 "6b1446c82a96972e": 1797238856.5303636,
 "6b15e25191dd1fdb": 1796416830.995714,
-"6b1c47d90fb55f62": 1796077843.3545609,
 "6b1ec48b7d8c773a": 1796194856.4897861,
 "6b1fa29ca6010683": 1796919632.2289941,
 "6b2ddfe9273867c3": 1796154633.8073728,
@@ -34937,7 +34702,6 @@
 "82571abe3e3f6095": 1796973632.0120947,
 "825830868a4bfb07": 1797273630.3394926,
 "825a4c49bf168f4f": 1796367664.8511019,
-"82602877f24825e2": 1796077843.3545609,
 "826daa294cdf21f7": 1797283844.4653552,
 "826debdf3481370b": 1796925031.5816746,
 "826df9a3ee24ce15": 1796158856.3599498,
@@ -36321,6 +36085,7 @@
 "9337fb3315b2c4f6": 1796935231.9025624,
 "93391d289ac3c1fe": 1796169030.153898,
 "9348e9b4839794d7": 1796662859.0728633,
+"934955fa35cfddb6": 1797287447.9524736,
 "934c9b284966e43b": 1796367664.8511019,
 "93504e23f93ad12d": 1796254244.0006018,
 "93516033fdd48610": 1796858431.760923,
@@ -37039,7 +36804,6 @@
 "9c18054ce1fa9893": 1796199032.848738,
 "9c185f25fc685a93": 1796206231.2126756,
 "9c199fadd7c30602": 1796923233.5963316,
-"9c1d4693ff40ce7c": 1796077843.3545609,
 "9c20f7bca88de51f": 1796194856.4897861,
 "9c22f53ffddc6711": 1796317830.7244911,
 "9c24c101f250ec5d": 1796394599.282221,
@@ -39914,6 +39678,7 @@
 "c00001f4673f7425": 1796758833.5766191,
 "c00927cafec9abc2": 1797231656.547925,
 "c009fd2edaa2dc91": 1796987432.667038,
+"c00caf14113ccf8d": 1797287447.9524736,
 "c0101da6c9df7480": 1797066061.9795835,
 "c011deb9efe6a775": 1796390431.1791706,
 "c012c6cc9fc3d9e2": 1796854838.2210631,
@@ -40127,7 +39892,6 @@
 "c256fbb009e10994": 1796225445.9049764,
 "c259942034734cb5": 1796626858.493912,
 "c25a00c335374215": 1796565652.481403,
-"c25a3ea605713028": 1796077843.3545609,
 "c25dc3fe8ae71e9b": 1797262247.6645103,
 "c25dd8f744c7e0d2": 1796203847.5801282,
 "c2616a53d5bf484c": 1797007834.298522,
@@ -40978,7 +40742,6 @@
 "cd0a2445f7de01dd": 1797235831.5279634,
 "cd0c585e7d42461d": 1796828463.7471297,
 "cd0c603064abd839": 1796565652.481403,
-"cd0d9fc530b263a5": 1796077843.3545609,
 "cd0eecf765431328": 1797231656.547925,
 "cd13a4c74866653a": 1796677827.2311852,
 "cd1810e4d3aa363e": 1796687430.5006015,
@@ -41042,6 +40805,7 @@
 "cdc1e572ccdeff41": 1796717429.7173486,
 "cdc3ba4cdc8016fb": 1797098458.9488103,
 "cdc645847c6f3acf": 1796719230.7205625,
+"cdcfcb75df2eb36c": 1797287447.9524736,
 "cdd055023ee34c6c": 1796308249.838974,
 "cdd5919f2a4591b5": 1796914231.1190665,
 "cdd7142a1cfc55fe": 1796661644.1977453,
@@ -41277,6 +41041,7 @@
 "d0cb433954a1272a": 1796289631.0305922,
 "d0cb4748b1a650b6": 1796457654.6194618,
 "d0ce88ce55573b38": 1796158228.4640117,
+"d0cf18a08d25f6ea": 1797287447.9524736,
 "d0d0a5dee23617de": 1796148062.4968376,
 "d0d222c17c485077": 1796767253.9548116,
 "d0d43f631c25e36e": 1796371258.33506,
@@ -41341,6 +41106,7 @@
 "d184b62292e52c8c": 1796217039.2231705,
 "d18679a5deb4be85": 1796135446.8972273,
 "d18b165dbb9e1621": 1796680852.806044,
+"d18c8e745811d3f7": 1797287447.9524736,
 "d18d4895048507bd": 1796133032.0328157,
 "d190bb42810f752e": 1796222433.1407588,
 "d1911f7f85c56270": 1796890234.405454,
@@ -41549,7 +41315,6 @@
 "d3edb4a2337b827b": 1796924434.765166,
 "d3f4a0b256523636": 1797199252.5196927,
 "d3f78bf733c10d85": 1796223030.5314841,
-"d3fe6587811c1965": 1796077843.3545609,
 "d4001ceff8d5111a": 1796672138.8031344,
 "d401158d67ae59f3": 1797080457.5625696,
 "d40325c94787c46a": 1796745032.348922,
@@ -42253,6 +42018,7 @@
 "dcb0f0536a000881": 1796903438.541023,
 "dcb1ce6a3fe28dff": 1796824862.6973069,
 "dcb4102aff7a2e74": 1796804437.899242,
+"dcb8964b5eeadedc": 1797287447.9524736,
 "dcb9e98d90b12eb1": 1796826031.0033545,
 "dcbbf4a781adae70": 1796910630.131996,
 "dcbcc6a6f413b2d0": 1796823631.1157234,
