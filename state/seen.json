@@ -542,7 +542,138 @@
 "t": "12-15 17:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3k4WjNXY2xPWGNwNjNmMzVYVXJhbGt2RXMzRXlfaEM2dDZVZ3A2dFYyYmNMVkpoMVpNN3ExdkRKM3kzVEFSMVFYNktoU1lJdDlkY3dKdEFLaGtlcHg5SV9tSUItajNzYVVhdjZmV0lNNEEzeF9YZ1lvb082Rnl3em03aWM0WlM5dGsza2Z5ZXNEMUwxakxiSkt5ZkVSQms2Q2NIU1BZSlF2OHJNdk52aQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "Kazakhstan, Uzbekistan Pledge Funds to Trade Route, Trump Says &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Kazakhstan, Uzbekistan Pledge Funds to Trade Route, Trump Says - Bloomberg.com",
+"ts": 1797349638,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "MarketWatch",
+"summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is \u201cgoing to be huge.\u201d",
+"tags": [],
+"title": "Trump talks up nuclear fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger",
+"ts": 1797357120,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682873-ishares-genomics-immunology-and-healthcare-etf-declares-semi-annual-distribution-of-00039?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares Genomics Immunology and Healthcare ETF declares semi-annual distribution of $0.0039",
+"ts": 1797357293,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682848-slb-onesubsea-wins-umbilical-contract-for-exxons-latest-guyana-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "SLB OneSubsea wins umbilical contract for Exxon's latest Guyana project",
+"ts": 1797357320,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682875-ishares-mortgage-real-estate-etf-declares-quarterly-distribution-of-07631?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares Mortgage Real Estate ETF declares quarterly distribution of $0.7631",
+"ts": 1797357327,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682876-ishares-self-driving-ev-and-tech-etf-declares-semi-annual-distribution-of-06272?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares Self-Driving EV and Tech ETF declares semi-annual distribution of $0.6272",
+"ts": 1797357360,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682877-ishares-residential-and-multisector-real-estate-etf-declares-quarterly-distribution-of-04692?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares Residential and Multisector Real Estate ETF declares quarterly distribution of $0.4692",
+"ts": 1797357423,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682878-ishares-international-equity-factor-rotation-active-etf-declares-semi-annual-distribution-of-02310?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares International Equity Factor Rotation Active ETF declares semi-annual distribution of $0.2310",
+"ts": 1797357440,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682879-ishares-msci-usa-size-factor-etf-declares-quarterly-distribution-of-10602?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "iShares MSCI USA Size Factor ETF declares quarterly distribution of $1.0602",
+"ts": 1797357501,
+"unmatched": true
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1A2RlU0cjBBYUQyWmZ4UkltRWVlSUtyZUdIdVNOaHptTWYxckV5dm13dEJzTnhiNE5VRjA2ck5NLW9Memd2ZFJkeEk0b2I0RlEyeWgzWFVzVjJuRGxlanFnVFNmdE5LMnVoWWs1ZVBnWWtLT1hHMEhNeEdvWnJrNVNFc3lhaGxyYnJZUXQ3eUFXcFh5cHdTNFp3QmFjdUh6NExPUzNid2V3TWMyV3c?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "AI Risks Take Center Stage at G20 as Chip Tensions Mount &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "AI Risks Take Center Stage at G20 as Chip Tensions Mount - Bloomberg.com",
+"ts": 1797357528,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +683,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-15T16:00"
+"last_date": "2026-12-15T17:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +696,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-15T16:00"
+"last_date": "2026-12-15T17:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +726,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-15T16:00"
+"last_date": "2026-12-15T17:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-15T16:00"
+"last_date": "2026-12-15T17:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +763,9 @@
 },
 "last_date": "2026-12-14"
 },
-"_last_check": 1797354053.653113
+"_last_check": 1797357659.001112
 },
-"last_run": 1797357050.7346683,
+"last_run": 1797357662.1236434,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1142,6 +1273,7 @@
 "04e76f690500516d": 1796894430.679745,
 "04e96665567f4496": 1796640033.6344504,
 "04ec86490c7a3031": 1796886072.7461412,
+"04ed68a9062688fd": 1797357649.3914852,
 "04ef26cf62893248": 1796978431.4258304,
 "04ef63514f8fbb31": 1796816428.9899576,
 "04f0e0d4cdc23c61": 1796915435.8159528,
@@ -2265,6 +2397,7 @@
 "113311388f753bea": 1796727659.8328114,
 "113341a8cd9cc749": 1796558452.4414856,
 "1136a10541aefa6b": 1797259832.326258,
+"1138d2cfb5f47dff": 1797357649.3914852,
 "1138fbe5381e4c48": 1796544049.0400372,
 "113bae8bb7d084c6": 1797231656.547925,
 "113cc2f5ab796ab7": 1796374856.792921,
@@ -3245,6 +3378,7 @@
 "1c0f20b3c0a6b140": 1796547653.4844947,
 "1c0f59b3f6138ef6": 1796281261.102969,
 "1c0f64cd2dbaa0de": 1796890842.3549745,
+"1c10bf07a30f0389": 1797357649.3914852,
 "1c135e6737ad8545": 1796759429.1183875,
 "1c153461cb3eade0": 1796594453.2765288,
 "1c17ca20e3855506": 1796217633.6654148,
@@ -10209,6 +10343,7 @@
 "6aadc1fbb8453228": 1796367664.8511019,
 "6aafa8eb6953b7ec": 1796405449.2368517,
 "6ab0293a7ea6469b": 1797318064.3532126,
+"6ab4aeea3b1306b7": 1797357649.3914852,
 "6ab8705dacf2d029": 1796972462.1041586,
 "6abaf52db7920916": 1796547653.4844947,
 "6ac2a3b1075a4ebb": 1796824232.685682,
@@ -14343,6 +14478,7 @@
 "97a0c2ebd3b659f0": 1796886072.7461412,
 "97a3336111358089": 1797022856.4847367,
 "97a799bc353b96d0": 1796732434.1582532,
+"97aa90b91f77608f": 1797357649.3914852,
 "97aba7f0f636ab19": 1796851234.790667,
 "97b568fafb580f9c": 1796236833.4025404,
 "97b6bf1060cfc816": 1796386229.290027,
@@ -14829,6 +14965,7 @@
 "9ce65ff9a123cd0e": 1796717429.7173486,
 "9ce664b644f1f2ed": 1796215830.8816946,
 "9ce7a6b921cfcfd0": 1796426430.32826,
+"9ceafdd7efc4d6c1": 1797357649.3914852,
 "9ceee59d10b289c2": 1796422229.376794,
 "9cf636604c90ea19": 1796764231.5937428,
 "9cf7823d3b397274": 1796287230.8209639,
@@ -16270,6 +16407,7 @@
 "ac757a8fcb1521b4": 1797284435.3064122,
 "ac78269efe03dbe4": 1796210431.1245158,
 "ac7ae00eb6b338b9": 1796713255.862079,
+"ac7b027ff3da18fe": 1797357649.3914852,
 "ac7b41e0d541dd7d": 1796544049.0400372,
 "ac84e770ac095dba": 1796558452.4414856,
 "ac86b51b45bb78c9": 1796673030.094136,
@@ -19960,6 +20098,7 @@
 "d5560b0ebf8e73bd": 1796281261.102969,
 "d55874a0e4fdc756": 1797318064.3532126,
 "d55bad2b3e7feba6": 1796886072.7461412,
+"d55d2dcea88e4465": 1797357649.3914852,
 "d5633cb7da0ccbb5": 1797188453.1410098,
 "d56ce84349d6c67d": 1796154032.1802135,
 "d56d4877296e443d": 1796903438.541023,
@@ -20066,6 +20205,7 @@
 "d66deab974795690": 1796631632.202681,
 "d6745b6aa1aa7365": 1796658631.843537,
 "d67ddbf742bb759b": 1796148644.7752624,
+"d68f84c6a9a72c44": 1797357649.3914852,
 "d69021285c94da29": 1797237046.8118408,
 "d690999d00ffa0f9": 1796413830.3739576,
 "d696279838f09ad9": 1797318064.3532126,
@@ -21694,6 +21834,7 @@
 "e86081403a65ca41": 1797261631.055566,
 "e8612d3038a22e6b": 1796379032.421414,
 "e8628a458e34aac5": 1796972462.1041586,
+"e864716a8a987d32": 1797357649.3914852,
 "e86983f53e1823b9": 1797098458.9488103,
 "e86c54fc7d472671": 1796652630.8214538,
 "e86c7a7bfd78b234": 1796676036.0232148,
@@ -22414,6 +22555,7 @@
 "f09ce17301086654": 1796422229.376794,
 "f09e891a86de3d4a": 1796486454.3064194,
 "f0a0020a1b010ae2": 1796754648.8752034,
+"f0a3c1a7ba6957dd": 1797357649.3914852,
 "f0a78abe191616e8": 1796334633.9231603,
 "f0a7d4e194bfe2a3": 1796311233.5458186,
 "f0c748c0fc6896d4": 1796896869.1467233,
@@ -23290,6 +23432,7 @@
 "fa2cae9275c0a32c": 1797234627.7980254,
 "fa2ed4a3c0eb0a8b": 1796316031.3576255,
 "fa2f66a91b161246": 1796683832.2784445,
+"fa31f5dd56b1a8a3": 1797357649.3914852,
 "fa35374546799abe": 1796377839.8646872,
 "fa443d720caf4735": 1797336628.889786,
 "fa463456b3d8d471": 1796713255.862079,
@@ -23921,6 +24064,7 @@
 "0184f0fc40280f5a": 1797268830.1429148,
 "01875e73abfacd6f": 1796416251.3911817,
 "018892761ccc125e": 1796196034.6350765,
+"01889bc382df3261": 1797357649.3914852,
 "0188ced89347d2cd": 1797333028.4211457,
 "018af7a7f53aa31f": 1796194856.4897861,
 "018b06ee6d70189c": 1796281261.102969,
@@ -30527,6 +30671,7 @@
 "52b917e88ac79054": 1796767830.6530764,
 "52c31a447970861e": 1796580050.3378165,
 "52c7ea1aeef28f62": 1796475654.239119,
+"52cb898f8e1c4093": 1797357649.3914852,
 "52ced58250abc931": 1797352231.5000377,
 "52d2fb7192e1babb": 1796454056.57357,
 "52d33e30ae4738bf": 1797080457.5625696,
@@ -30917,6 +31062,7 @@
 "57d74fc071155441": 1796677256.9618618,
 "57e41b896feeaba5": 1796163038.0045626,
 "57e5f7b441579529": 1796397645.4261007,
+"57e85da192300758": 1797357649.3914852,
 "57e893637cf19bfe": 1796252458.0936038,
 "57f0c2d358947472": 1796486454.3064194,
 "57f286c588857ca7": 1796544049.0400372,
@@ -31118,6 +31264,7 @@
 "5a5b98f39af4ec75": 1796855455.4526944,
 "5a5e4764cc635b02": 1796972462.1041586,
 "5a5f5fb6855c35ba": 1796504452.1751518,
+"5a635490cb2573b8": 1797357649.3914852,
 "5a6421f1da0c3823": 1797008457.4442065,
 "5a646ce16490ab7f": 1796427046.045319,
 "5a66901bc8865981": 1796739030.3915818,
@@ -32210,6 +32357,7 @@
 "68141ccdfa0c5b08": 1796373628.220706,
 "6816b27631d6027b": 1796936457.4922035,
 "681a219dcd676cca": 1796244632.6863928,
+"681a9d09cf190b29": 1797357649.3914852,
 "681ed600b348df9d": 1796925031.5816746,
 "6820c12f18765ac5": 1796395836.8060164,
 "6822a5fa1d548037": 1796211631.4968033,
@@ -34409,6 +34557,7 @@
 "83ea3a783759b07b": 1797246632.0392272,
 "83eb3bcd6e279d88": 1796674836.890548,
 "83ee25fa11662e83": 1796997656.2247477,
+"83f2c29dfbf02140": 1797357649.3914852,
 "83f3d6a091b59226": 1797087660.8538976,
 "83f49eea54697439": 1797181256.5119708,
 "83f67c721ec81ff4": 1796283043.9615424,
@@ -38292,6 +38441,7 @@
 "b44bca2a2b597eab": 1796225445.9049764,
 "b44c1533ce08548e": 1796799662.9077368,
 "b45174db4e51420c": 1796854838.2210631,
+"b4551c73fc69479b": 1797357649.3914852,
 "b456ecc3f20681ec": 1796990459.659942,
 "b4577cbe21018d8b": 1796741433.727883,
 "b45e44da80ff9313": 1796395836.8060164,
@@ -39182,6 +39332,7 @@
 "bf8f84490a04896d": 1796745032.348922,
 "bf9136f726010079": 1796834428.608342,
 "bf930afaaf02cce5": 1796194856.4897861,
+"bf9546de848b6870": 1797357649.3914852,
 "bf9abda19007a91c": 1796399430.3759124,
 "bfa3a9a528d87676": 1796755244.011198,
 "bfa4a9fd1b90438d": 1796547653.4844947,
@@ -41862,6 +42013,7 @@
 "e08ef1631293f1f2": 1797231656.547925,
 "e0907f14dc7f2eb0": 1796886072.7461412,
 "e0922aab610f6e78": 1797326424.6822777,
+"e092b51bfcdf8bd2": 1797357649.3914852,
 "e09a6fdb897305e3": 1796281261.102969,
 "e0a110db0fa4120a": 1796299832.1296833,
 "e0a3ddb3e9654b9c": 1796982033.62144,
@@ -42050,6 +42202,7 @@
 "e31e122c02cc190a": 1796212868.5116642,
 "e326666502063ba4": 1796493662.7478492,
 "e32a368b5e519069": 1796194856.4897861,
+"e32c7ed73168acb5": 1797357649.3914852,
 "e32efd085b8f3621": 1797318064.3532126,
 "e3316e7c32107b9f": 1796216459.3372242,
 "e332718f629742b8": 1796400056.8904638,
@@ -43198,6 +43351,7 @@
 "f1600f8d920a5d6c": 1796305230.870545,
 "f161742be60a19d1": 1796290841.0083408,
 "f16314c70c0afa6a": 1796317263.0774882,
+"f169d25eca89850f": 1797357649.3914852,
 "f16ab605a7cf8b83": 1797292236.3463042,
 "f16ac23007e8ac76": 1796713255.862079,
 "f171358419ec4f55": 1796153451.6290472,
