@@ -542,7 +542,78 @@
 "t": "12-15 20:10"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3gzVFhZbTlrMGtWTVVldDJ1SlIzNkY2QnZYNklEYk1qWm56anF5VHItZ085T0kyelZ2dHRDMTRvMXFHRXJCQnBBZllrdmxjSkRjakh0VGNUaDJEMGFqVzFzcmpTUzRnV3RnUi1rMW85UHAtWUMxakgwLXgySmFKSXY0RTUwTldKT1pCamFBRFJRSzhpQnlwN043Ymw4ZWlxTG9rOVUyUWg4NnpyLXZPUTROUFRQZmx1WUN5VHpGbTg?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Major broadcasters urge appeals court to revisit NFL 'Sunday Ticket' ruling &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Major broadcasters urge appeals court to revisit NFL 'Sunday Ticket' ruling - Reuters",
+"ts": 1797361064,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bitcoin Magazine",
+"summary": "&#9654; Bitcoin Magazine Lyn Alden on Bitcoin &amp; AI Hacking\u2019s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin &amp; AI Hacking\u2019s Threat to Markets first appeared on Bitcoin Magazine and is written by Patrick Green .",
+"tags": [
+"MSFT",
+"BTC"
+],
+"title": "Lyn Alden on Bitcoin & AI Hacking\u2019s Threat to Markets",
+"ts": 1797364853,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682970-1-800-flowerscom-and-social-media-influencers-are-a-natural-fit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "1-800-Flowers.com and social media influencers are a natural fit",
+"ts": 1797365416,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682953-lakers-challenge-charter-over-200m-broadcast-rights-dispute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Lakers challenge Charter over $200M broadcast rights dispute",
+"ts": 1797365440,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4682971-oracle-delivering-strong-execution-offering-investors-better-cash-flow-visibility-bnp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"ORCL"
+],
+"title": "Oracle delivering 'strong execution,' offering investors better cash flow visibility: BNP",
+"ts": 1797365576,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +623,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-15T18:00"
+"last_date": "2026-12-15T19:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +636,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-15T18:00"
+"last_date": "2026-12-15T19:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +666,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-15T18:00"
+"last_date": "2026-12-15T19:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-15T18:00"
+"last_date": "2026-12-15T19:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +703,9 @@
 },
 "last_date": "2026-12-14"
 },
-"_last_check": 1797361837.764708
+"_last_check": 1797366033.1473951
 },
-"last_run": 1797365443.5162933,
+"last_run": 1797366034.927424,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -5824,6 +5895,7 @@
 "38fff0d8ebbb7cf2": 1797192051.0513616,
 "3903e2dac791a33c": 1796308249.838974,
 "390749d2069555fd": 1797098458.9488103,
+"39078c708cd028a4": 1797366022.2211306,
 "390bdec2a0e53ac4": 1797015033.9238756,
 "3913df75f8999776": 1796325034.3817234,
 "3915b5a4f4c53d83": 1796647831.8185995,
@@ -6494,6 +6566,7 @@
 "4128a052261997b2": 1796385037.0139518,
 "412a637f517708c6": 1796988645.9205043,
 "412b2acdf4d2e74c": 1796454056.57357,
+"412d73aa702395fd": 1797366022.2211306,
 "41334424e8c9b19b": 1796398845.2116363,
 "413d3ad5e657c57d": 1796713255.862079,
 "413e99f0130a762d": 1797362430.8993044,
@@ -13765,6 +13838,7 @@
 "915a6e19c13e5b91": 1796675458.7834446,
 "915c43092204ce4e": 1796197831.3239388,
 "915ca6efb8ffbae7": 1796682029.4590185,
+"915cb75b4740e902": 1797366022.2211306,
 "9160f6b953fe1585": 1796497254.168871,
 "91616096b6a60493": 1797094854.793751,
 "91625988a12f6bad": 1797116455.854911,
@@ -14551,6 +14625,7 @@
 "99ed1285e2102be7": 1796399430.3759124,
 "99ee353e96bbc39e": 1796980231.6711977,
 "99f4ab6df8b4cc08": 1796200831.1232076,
+"99f526c78d27150c": 1797366022.2211306,
 "99f57eec905d218e": 1796893831.7462683,
 "99f74235b203d50e": 1797001270.159968,
 "99f86b322465d861": 1797318064.3532126,
@@ -20722,6 +20797,7 @@
 "de0d645c156f3830": 1796806242.9663723,
 "de13f0697e68dac7": 1796991043.5633054,
 "de14a4d128e69af4": 1796194856.4897861,
+"de15f5cf534febb8": 1797366022.2211306,
 "de161207e04ee69a": 1797328849.0512257,
 "de1d18ed037b6c3a": 1796388631.0110922,
 "de1f94b7e0419888": 1796332831.9753115,
@@ -21502,6 +21578,7 @@
 "e62b7168c9e80c04": 1797017443.5290544,
 "e62de9bc868f219b": 1796843430.9384356,
 "e62e04597f2f5c82": 1796215232.5066512,
+"e62f34189438d75c": 1797366022.2211306,
 "e6311c1dde88f30a": 1797361238.2786562,
 "e63160eeb214de84": 1796943659.4587543,
 "e633b75c609892e6": 1797148854.257163,
@@ -23104,6 +23181,7 @@
 "f85a4ef1fbbb31f7": 1796649633.743797,
 "f85eeb791a82a8db": 1796628644.7878635,
 "f860b54a682449eb": 1796454056.57357,
+"f86289bebe00ce1c": 1797366022.2211306,
 "f862f9fe97781bf2": 1796367664.8511019,
 "f86354180c658e26": 1796403029.5589218,
 "f8635979bfc1de32": 1796424028.5639522,
@@ -23326,6 +23404,7 @@
 "fac855e01de2bca0": 1796415640.2583494,
 "fac8e5e94a910696": 1796890234.405454,
 "fac905561b4f78e6": 1796338228.2591507,
+"fad345356f6d0de3": 1797366022.2211306,
 "fad6f449d88341ef": 1797145256.1147046,
 "fad7e07534a70116": 1796454056.57357,
 "fae82389ce04a07d": 1796913631.1435137,
@@ -26639,6 +26718,7 @@
 "234b1f83165a0e30": 1797174053.8154266,
 "234c42b0b4b65296": 1796598058.0249772,
 "234cb140fd202e95": 1797254433.7928224,
+"234e96bc67d172e4": 1797366022.2211306,
 "235523f3656c7ed4": 1796161829.9565237,
 "2356ee5e94b2721b": 1796849435.387262,
 "2357699a68310cbe": 1797231656.547925,
@@ -26829,6 +26909,7 @@
 "25b86fb3980f532d": 1797323445.7122698,
 "25bd0995ca1c225f": 1796212868.5116642,
 "25bf33e0774d1720": 1796914862.139123,
+"25c453219fd21b58": 1797366022.2211306,
 "25c571ef8ce02eb7": 1797325240.8352323,
 "25c71e875df9c14d": 1796628029.7719364,
 "25caba78512f8bf9": 1796721640.4615564,
@@ -31188,6 +31269,7 @@
 "5b8d792fe34b3121": 1796426430.32826,
 "5b9550dd02ee733c": 1796220056.3125882,
 "5b96a60b05a8a643": 1796290841.0083408,
+"5b96b3e8d8fba79c": 1797366022.2211306,
 "5b98db8fd405ee4d": 1797252032.5234568,
 "5b994ed386e72490": 1796972462.1041586,
 "5b999c9caeeb61a6": 1796631030.996809,
@@ -31890,6 +31972,7 @@
 "64c01b3bd32a4280": 1796454056.57357,
 "64c3a608d83df57e": 1796303438.217885,
 "64c4523dd5255ef9": 1796497254.168871,
+"64caf92112c35ae4": 1797366022.2211306,
 "64cec689427a6c0f": 1796799662.9077368,
 "64d917ca58238b18": 1796647831.8185995,
 "64d95f2c54fa1286": 1796241031.2700725,
@@ -34473,6 +34556,7 @@
 "84f31fc4c3cf02cd": 1797336628.889786,
 "84f33caf6c31d417": 1796161234.2758532,
 "84f4b6596922a569": 1797188453.1410098,
+"84fb0918a6daa883": 1797366022.2211306,
 "84fe5c85b624f5cf": 1797331223.3114696,
 "8505833d1f2df70a": 1796972462.1041586,
 "8506b2666561173a": 1796302244.713181,
@@ -36615,6 +36699,7 @@
 "a00a85b681f21b63": 1796197240.282003,
 "a0130480cafa50a5": 1796844651.255237,
 "a0156a3c7adb4529": 1796196034.6350765,
+"a01642642bbc0935": 1797366022.2211306,
 "a01af038d9854a6a": 1797354042.7860122,
 "a01b778b9bf4761b": 1796745657.1558943,
 "a0237dd9cb42dd4a": 1796229631.7374933,
@@ -41085,6 +41170,7 @@
 "d760726e8f1c44b9": 1796421029.215068,
 "d761141c7de8872d": 1796208030.4200149,
 "d76a104f356d94e0": 1796810456.1017706,
+"d76fde245e87988a": 1797366022.2211306,
 "d7739eaa9d06aa78": 1796330434.304432,
 "d774c11048538c87": 1797330024.3120594,
 "d775126c947ad5d0": 1796799662.9077368,
@@ -41982,6 +42068,7 @@
 "e286c5c4ddc71d43": 1796245836.4510546,
 "e28e0668cb4f681c": 1796664645.7829726,
 "e28e2d66cfbfbdfd": 1797004857.042681,
+"e293bac2df13384a": 1797366022.2211306,
 "e294e5690caa46dc": 1796682643.1435459,
 "e294ea3c5ad0c2f6": 1796982632.0093768,
 "e2979a9f03b071fa": 1796368831.3594801,
