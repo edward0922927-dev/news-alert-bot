@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797415251.341466,
+"ai_last_review": 1797416439.0456295,
 "ai_log": [
-{
-"err": "",
-"kept": 15,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 44,
-"ok": true,
-"t": "12-15 07:20"
-},
 {
 "err": "",
 "kept": 0,
@@ -540,122 +531,18 @@
 "n": 14,
 "ok": true,
 "t": "12-16 10:00"
+},
+{
+"err": "",
+"kept": 4,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 10,
+"ok": true,
+"t": "12-16 10:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcVM2a2Rrb1lOTlA1N1RBd1RRNFVkOVo2eHNFZGx0S0xQNzhGN2M0YXNPelEwaFQ2eEF6bEFEaE9lOXBGRDB6dl8zdW5na2xXX0VYUHp1dmtyNkNxN01tZUVveExHMlEtUWVWMlROMnd2czBaazdrQ0RwVHV3U0pBaVlFRUNadzhHdVM0ajhEaHZsS1gz?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
-"summary": "What Trump's defense of Jensen signals for Lutnick, chip industry &nbsp;&nbsp; digitimes",
-"tags": [],
-"title": "What Trump's defense of Jensen signals for Lutnick, chip industry - digitimes",
-"ts": 1797412563,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-rallying-today-93CH-5089341",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Imperial Brands stock rallying today?",
-"ts": 1797414462,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb21iLU1FazNxMzBfQ1JTSjNCbWhwLWJXMS1Ic3lONjVOVHFkY2NaVnJYUlM2dU43ZktkSmJoQURYdWZhWHRxSHA0QXE3ME5WODFyRk5FaWprNTk5YmFqZ0toRk1lei1UbjhBQmpNU0xQbkFZUDlkLVllU040Q0NFX0NvdFJ4cmtobTR0ZWtVaFBGcnhTeFJNM3JIWGZDdjZ2TVdVUw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
-"summary": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles &nbsp;&nbsp; digitimes",
-"tags": [
-"TSLA"
-],
-"title": "Tesla's assisted driving breakthrough in EU opens new competitive front in software-defined vehicles - digitimes",
-"ts": 1797414885,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "Bitcoin recovered before the US producer-price report, and stronger spot buying plus recurring ETF inflows would make a sustained rebound more convincing. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-"tags": [
-"BTC",
-"ETF inflows",
-"Treasury yields"
-],
-"title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-"ts": 1797415209,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-"tags": [
-"BTC"
-],
-"title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-"ts": 1797415534,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "U.S. stock futures rise as tech finds footing after bruising losses",
-"ts": 1797415560,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1NKUU5ERnVIM1AwdnkzeTYzWWl3Y0E2OEJ5TDZrYVFMTkJxWTdXMXFzSGtRVmNLMXBVUzlBeEpsWTA1OTV4ZGRRc3R2NFhVdEhUNGlKSElHbDBqZkpwU09BOVJCbkNIcU9NNW83UTFlWHNiVXR4RUxiSl9JazRBNnF2NmtlNzdYT0ZpbUE0NmNHSXBZSWx4VkhkaVNvN09Q?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Stock Movers: Vestas, STMicro, Imperial Brands &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Stock Movers: Vestas, STMicro, Imperial Brands - Bloomberg.com",
-"ts": 1797415594,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/converge/tradfi-and-fintech/lloyds-brings-bank-deposits-onchain-to-settle-fund-trades",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The UK bank\u2019s Dec. 7 rollout lets selected companies and institutions trade money market fund units, with payment and delivery happening together.",
-"tags": [],
-"title": "Lloyds Brings Bank Deposits Onchain to Settle Fund Trades",
-"ts": 1797415783,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -665,7 +552,7 @@
 "pct24+": "2026-12-09T15:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-16T08:00"
+"last_date": "2026-12-16T09:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -678,7 +565,7 @@
 "pct24+": "2026-12-06T20:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-16T08:00"
+"last_date": "2026-12-16T09:00"
 },
 "FNG": {
 "cool": {
@@ -708,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-16T08:00"
+"last_date": "2026-12-16T09:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-16T08:00"
+"last_date": "2026-12-16T09:00"
 },
 "UST10Y": {
 "cool": {
@@ -745,9 +632,9 @@
 },
 "last_date": "2026-12-15"
 },
-"_last_check": 1797412256.4140685
+"_last_check": 1797416434.9316556
 },
-"last_run": 1797415838.911787,
+"last_run": 1797416447.4025877,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2121,7 +2008,6 @@
 "0e4d215d1afe4ae7": 1796412644.686027,
 "0e4e459b6deae1e6": 1797331223.3114696,
 "0e4e7293b47c7421": 1797166854.7196004,
-"0e4ef5bac035cab6": 1796206831.537364,
 "0e4fdd33c05f5d9e": 1797259234.3937664,
 "0e5158f871515fb4": 1796312431.1120925,
 "0e51b0f8588598df": 1796544049.0400372,
@@ -2909,7 +2795,6 @@
 "1720fd05b1e5e1e3": 1797349224.3303127,
 "1722c06f8aa5c43b": 1796923233.5963316,
 "1724b2350dad9e5e": 1796320234.2108343,
-"172951deadd5e02a": 1796206831.537364,
 "172b85d32572b8ba": 1797156054.3064167,
 "17379c2743cb9a6c": 1796372438.8854556,
 "173ce8f3d305e3a1": 1796626858.493912,
@@ -7838,6 +7723,7 @@
 "4fb92a0e6857cf28": 1796214656.190859,
 "4fba884d663a1a2d": 1796676631.6865063,
 "4fbbc8c69a2828d4": 1796282429.400004,
+"4fbd1b486702e3e5": 1797416424.9130907,
 "4fbd249975bc2342": 1796312431.1120925,
 "4fc143a87d9363df": 1796892029.2329621,
 "4fc242bad5d5c11f": 1797000638.286647,
@@ -8539,7 +8425,6 @@
 "581d029b69dca944": 1797248431.9406834,
 "58259398fa18dac8": 1796569251.3090682,
 "582782d2d8cad208": 1796976631.4200075,
-"582e3dd0840a77fb": 1796206831.537364,
 "58338b20dd793ec8": 1796375433.1054566,
 "5833ef9b2fc707dc": 1796652056.3147197,
 "58356af276e1ae03": 1796799662.9077368,
@@ -10664,7 +10549,6 @@
 "6f5b42d99acd76e2": 1796670639.1654165,
 "6f5d499bf8920778": 1797256233.9722557,
 "6f5f34edb4cd89a3": 1796412029.4152203,
-"6f5f3d217de48221": 1796206831.537364,
 "6f5fa86b28e0d722": 1797174053.8154266,
 "6f70322b292b6301": 1797338423.4596775,
 "6f7063f8c5586f63": 1796804437.899242,
@@ -14609,7 +14493,6 @@
 "9adb826bfb61e116": 1796767253.9548116,
 "9add3664b754ca7b": 1796978431.4258304,
 "9adde99f57a52e54": 1796741433.727883,
-"9adf6982bae1eb62": 1796206831.537364,
 "9ae17ed2b82ab390": 1796667029.8010159,
 "9ae4beb2d2ee7252": 1796493662.7478492,
 "9aefcbb04f24cc07": 1797192051.0513616,
@@ -14908,6 +14791,7 @@
 "9e46024aaa36dbf8": 1797337225.046996,
 "9e47f1f460012f61": 1797267658.3830252,
 "9e49429d781fb99b": 1796768429.34423,
+"9e4a1dcad5655783": 1797416424.9130907,
 "9e4b2d8e9cbb6b85": 1796895629.3860557,
 "9e4b6654d1223ed3": 1797318064.3532126,
 "9e4dd799e9537877": 1797367828.0510757,
@@ -16467,7 +16351,6 @@
 "af334c52438fc3cc": 1796572851.0698535,
 "af348345ee4ec5e5": 1796425257.9964213,
 "af3c631074f4ba04": 1796853037.3820114,
-"af43df2435af5a9e": 1796206831.537364,
 "af445932bb23f44b": 1796912437.0169272,
 "af45416a290d49f1": 1797318064.3532126,
 "af46ea9d76d17cee": 1797342624.5702758,
@@ -18492,7 +18375,6 @@
 "c608ce947fe696da": 1796902831.1985817,
 "c60c0ef4bf0df931": 1796222433.1407588,
 "c60fc49f806526f9": 1796282429.400004,
-"c611bc95af20f9f8": 1796206831.537364,
 "c611c676ca9cb9cc": 1796504452.1751518,
 "c61218b50fd51925": 1796590825.3649244,
 "c616c42cfc1a5e59": 1797353424.8229883,
@@ -20194,6 +20076,7 @@
 "d8c8857599ffdd2c": 1796677256.9618618,
 "d8c9adf140c19926": 1796367664.8511019,
 "d8cd03f7aac9a862": 1796766031.7703936,
+"d8d03721f636aa92": 1797416424.9130907,
 "d8d250161db1a80a": 1797231656.547925,
 "d8d5a301a7e830d3": 1797369023.2096183,
 "d8d5ef8a92f2a4a9": 1796282429.400004,
@@ -21166,6 +21049,7 @@
 "e3318687c73c615b": 1796454056.57357,
 "e3384a59e08073e4": 1796897432.2825518,
 "e33885e5fd18a0e9": 1797080457.5625696,
+"e33e9d33731a5ae4": 1797416424.9130907,
 "e34b41544979a931": 1796281261.102969,
 "e34c9fd64892218e": 1796217633.6654148,
 "e35347015e47cb03": 1796367664.8511019,
@@ -22084,7 +21968,6 @@
 "edb10f6faa1a8424": 1796773233.7974255,
 "edb3582e7b8b65f1": 1796928634.081204,
 "edbb2e3d6c8670ee": 1796225445.9049764,
-"edbc44f3ab4a30dd": 1796206831.537364,
 "edbcc3e3f6edcff1": 1796403029.5589218,
 "edc06cea105dc281": 1796282429.400004,
 "edc3d17fe77aa994": 1796281261.102969,
@@ -22191,7 +22074,6 @@
 "eee64ac038bb86fd": 1796224232.030638,
 "eeeaf9d05da9d808": 1796213434.2985344,
 "eeec1d4c0f89bfbd": 1796416830.995714,
-"eeeee044da972d27": 1796206831.537364,
 "eef107bcbdf81224": 1796802032.216685,
 "eef1b90be1c7d1e9": 1796917833.5414839,
 "eef3420dc328769f": 1796804437.899242,
@@ -24352,6 +24234,7 @@
 "07cbd079b4bcbf79": 1796317830.7244911,
 "07cedf3035650aca": 1796395233.403288,
 "07d6944f096df165": 1796413231.363525,
+"07dabb0a7a4737d5": 1797416424.9130907,
 "07dca33b6e674eeb": 1796886072.7461412,
 "07de4287ba34f24a": 1796761844.406348,
 "07e17f4a060f6d86": 1796824862.6973069,
@@ -25749,7 +25632,6 @@
 "19dabf57546f1248": 1796482858.666222,
 "19dc23ffe467686e": 1796763031.9221895,
 "19dcc020dbc91bf9": 1796511654.0693831,
-"19e003d81e5ff715": 1796206831.537364,
 "19e14cc46aeee090": 1796770231.4374585,
 "19f0a45950dea31e": 1797282055.6963222,
 "19fc131220383631": 1796889656.2265651,
@@ -31296,7 +31178,6 @@
 "5e73e5ea27d82dcb": 1796895629.3860557,
 "5e74595cdddff941": 1796922061.9521658,
 "5e793ed41423d60c": 1796943659.4587543,
-"5e7a1d622ff612d6": 1796206831.537364,
 "5e7fd1982db08967": 1796814630.9929504,
 "5e8207f63d824ba0": 1796743231.4916673,
 "5e8e3f8bb1950fff": 1797195661.594816,
@@ -32976,7 +32857,6 @@
 "738aa246700da6fb": 1796992840.408135,
 "73902069165b8cf4": 1796728829.4262283,
 "73984ec9b7d81800": 1796500855.1256194,
-"7398c677d11b9226": 1796206831.537364,
 "73a476de59ad433f": 1796394045.8503473,
 "73a52dfba29a0ca2": 1796281261.102969,
 "73ac52aa8c9163b3": 1796220647.206334,
@@ -33554,6 +33434,7 @@
 "7b03a1baeb85a5a2": 1797148854.257163,
 "7b03ef6c4ac8e8c5": 1796886072.7461412,
 "7b05b406f4517bcc": 1796281261.102969,
+"7b05fe6218d7e25f": 1797416424.9130907,
 "7b0a6a5369a301f4": 1796486454.3064194,
 "7b0cc408020f27b7": 1796752244.7656927,
 "7b0e0fe747ab7a9b": 1796898030.0955212,
@@ -35524,7 +35405,6 @@
 "9366cd521a42e9e8": 1796805633.9056873,
 "936d27c97ea3944e": 1796983258.025056,
 "9370649ecdf2c173": 1797404439.781835,
-"93707ad7fa09d7e0": 1796206831.537364,
 "9374da33bec9e640": 1796732434.1582532,
 "937d81227aa682e3": 1796230231.0462976,
 "9381354740c1c8b4": 1796719230.7205625,
@@ -36579,6 +36459,7 @@
 "a1379cd9e9331e67": 1796315449.3075714,
 "a137ebfbf6c935f9": 1796399430.3759124,
 "a1394d042a6ed440": 1797163254.311167,
+"a13c2bb2a505e30a": 1797416424.9130907,
 "a14083e6f72a89a2": 1797109254.3340447,
 "a143dea8d798796d": 1796405449.2368517,
 "a149915f4c40e462": 1797251446.996358,
@@ -40562,6 +40443,7 @@
 "d3577faffb82fcf8": 1796475654.239119,
 "d357a5529302a54e": 1796497254.168871,
 "d3588e8bb3097846": 1796218249.009919,
+"d35962bee7d24801": 1797416424.9130907,
 "d35ab5735818a2f5": 1796760638.3253856,
 "d3654dab6f93afb4": 1796375433.1054566,
 "d36a773b383991eb": 1796743231.4916673,
@@ -41263,7 +41145,6 @@
 "dbea4aa13779f32b": 1796544049.0400372,
 "dbf1d9ddebdb99a0": 1796908233.860179,
 "dbfbb7772a44cd29": 1797331223.3114696,
-"dbfc2e5923fc7fef": 1796206831.537364,
 "dc09e146e3edf0c7": 1796860231.6103776,
 "dc141f1d2da19191": 1796938247.2121308,
 "dc20a4e50631da4b": 1796551251.9791055,
