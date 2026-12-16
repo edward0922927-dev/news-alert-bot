@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797442845.215214,
+"ai_last_review": 1797444053.3497496,
 "ai_log": [
-{
-"err": "",
-"kept": 3,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 17,
-"ok": true,
-"t": "12-15 14:50"
-},
 {
 "err": "",
 "kept": 5,
@@ -540,203 +531,18 @@
 "n": 30,
 "ok": true,
 "t": "12-16 17:40"
+},
+{
+"err": "",
+"kept": 4,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 19,
+"ok": true,
+"t": "12-16 18:00"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUJjdXc2YnphU2ZYeTZKWGI4OG1KaTNwSloyaEstQV85cVhlMThHY2NwUGk5U3cyZXFEU3I1elQwYVFaYVNLdVpNbFJtT1dvNlFGNkZiN2ZFLVpCR00xTzRfVDJuOEl6ZW1oa0w2WjdINGktMWJlSjJWZDF6TFkwaEtjaEdoT0RaOHJETXhHU3JnNDBZakdCV1BYRy1BSDdUM3NjNm9ld0M0cmpaMmloWHF1Y252dnpUa0E?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Mexico Got Rid of Relegation, Now Politicians Want It Back &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Mexico Got Rid of Relegation, Now Politicians Want It Back - Bloomberg.com",
-"ts": 1797422400,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTU5ySHkwbmV2WEs2TVRuSU1YaDZfeFZTT1VCbGFrQVh5MkROSFBEUjI4S3JjV3BJTGRRSTc0TjNTclpLWUxzaXZWa01oek1HbV94T09ianZhcmtobVEzejdtd2JxV3NsNTZodzZJQzVCQnFLNm1rZ1JJRzZsX2o1ZTY2eVNqWklEM2o4ZVRvNzdyM3RQaDVsNEFRMXJHaEZxVlFUcnZSYWxsWUlOVlIwVnZwQ1Q?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "City of London Lord Mayor: UK pension funds must invest more in the UK &nbsp;&nbsp; CNBC",
-"tags": [],
-"title": "City of London Lord Mayor: UK pension funds must invest more in the UK - CNBC",
-"ts": 1797432121,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnRVREZseGtiakhiOExiSE03VEtXaXFaOG9hUGN2MS0zTzJ4OUxtc2FZempHR2hiOFRpVm92QjJnNHRuVDFOOF9TTW5GR2VXUVpMNUtaUkZnRG5xM3Rzb19YSDFmVmQwQm0zSnIyRXZyTWtybjlIOUZseTE2d0pUc19HSGNPcC1OU29lYzRPUVY3LWtkNkRKV3VMdmI?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Google debuts Gemini Titanium model for cybersecurity &nbsp;&nbsp; CNBC",
-"tags": [
-"GOOGL"
-],
-"title": "Google debuts Gemini Titanium model for cybersecurity - CNBC",
-"ts": 1797435744,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGdZT21tMWVGYzdWTEdqYzdOSXB4X3MwY0dnVFF6SzR4c0xxQTB2Nk1zRUdUaXdlcHRITHRQYUJzR2dhUjJpUkhZZmVma01VM2huX2JEbm5zemVZYzltY2FSc2ttRFhJVktnVHdJSWlHc0JLSXoxWlpfakh4RjVpb0t4YlJKbzlxd1k2NlhyaENTVFRTenhYSnZNcUw3emRJUDdaczl6TWZqYW42dkJEX3k5bw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Lutnick \u2018LFG\u2019 Hearing to Amplify Calls for Tougher US Chip Curbs &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Lutnick \u2018LFG\u2019 Hearing to Amplify Calls for Tougher US Chip Curbs - Bloomberg.com",
-"ts": 1797436800,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports &nbsp;&nbsp; Reuters",
-"tags": [
-"NVDA"
-],
-"title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports - Reuters",
-"ts": 1797440571,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTNobGtiRE1TZ0tXZFVQTGZSX3c2aVdDZks3SzV0ODBLSmNqaG0weFZwdklLWXNfZU5TLWU2TlFXTmktWlNOQTRsRzVDa2RlT01DbEhqQ1hUay04OTZhZnM3c0Uxb1pDM2JidGpodlY5RXJhWTBCcVRSLTZfRlpNUEt5NTNYcXZGV1RFUA?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "The Late Morning Rundown: December 16, 2026 &nbsp;&nbsp; CNBC",
-"tags": [],
-"title": "The Late Morning Rundown: December 16, 2026 - CNBC",
-"ts": 1797442104,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1dEbHp0OW5rUVUwUFpSam02ZWVScnlaZW9jRXBkQW9KMmJucXFnck9ZRGozSmNRZ2d6R2ZoOVVQYzVyMEhTXy1OUzAydXFpZUhHX0QtX3l6QUN5bHp4d2NtNGUxbUdWLWhHM1Bmc0hsOTdkZFpYRGJYV1Y2R2c5eEtHNFVpdXN6RXFUVHV4N2dSZjBMemhDajRhMlZnQnI3dTFVLThR?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "The state of the sell-off: The Investment Committee weighs in &nbsp;&nbsp; CNBC",
-"tags": [],
-"title": "The state of the sell-off: The Investment Committee weighs in - CNBC",
-"ts": 1797442344,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "OpenAI executives have discussed public IPO filing as early as February, The Information reports &nbsp;&nbsp; CNBC",
-"tags": [
-"OpenAI"
-],
-"title": "OpenAI executives have discussed public IPO filing as early as February, The Information reports - CNBC",
-"ts": 1797442524,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683469-market-trends-are-still-bearish-says-renaissance-macro-s-jeff-degraaf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Market trends are still bearish, says Renaissance Macro\u2019s Jeff deGraaf",
-"ts": 1797442645,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683337-nvidia-and-oracle-among-large-cap-tech-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [
-"NVDA",
-"ORCL"
-],
-"title": "Nvidia and Oracle among large-cap tech stocks with weakest momentum grades",
-"ts": 1797442842,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/article/4978363-nvidia-the-cuda-moat-leaks-the-price-assumes-a-rupture?source=feed_symbol_NVDA",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA NVDA",
-"summary": "",
-"tags": [
-"NVDA"
-],
-"title": "Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture",
-"ts": 1797442915,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683466-energy-fuels-signs-mou-seeking-to-double-rare-earth-magnet-production-in-germany?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Energy Fuels signs MoU seeking to double rare earth magnet production in Germany",
-"ts": 1797443054,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/regulation/jeffries-ai-bill-of-rights-calls-for-prelaunch-review",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The House Democrats\u2019 framework also calls for giving people notice and the right to request a human decision-maker when AI shapes consequential decisions about jobs, credit or health care.",
-"tags": [],
-"title": "Jeffries\u2019 AI \u2018Bill of Rights\u2019 Calls for Prelaunch Review",
-"ts": 1797443142,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683472-caterpillar-upgraded-at-barclays-as-mining-recovery-broadens-growth-prospects-beyond-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Caterpillar upgraded at Barclays as mining recovery broadens growth prospects beyond AI",
-"ts": 1797443173,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -828,7 +634,7 @@
 },
 "_last_check": 1797443437.4920144
 },
-"last_run": 1797443439.6908839,
+"last_run": 1797444062.1144602,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3600,6 +3406,7 @@
 "1ecf80d1b0b3bf17": 1796886072.7461412,
 "1ed1ae32f2c15d46": 1796672138.8031344,
 "1ed612d56c8a953e": 1797318064.3532126,
+"1ed9ddb1860af3a1": 1797444038.9216678,
 "1eda19796a37c5a9": 1797360640.9584775,
 "1edee58a5172e1a9": 1797341430.2345593,
 "1ee053671648ad9f": 1797006646.578615,
@@ -8499,6 +8306,7 @@
 "586f03b48df3541e": 1796990459.659942,
 "586f096969de1705": 1797058862.6832778,
 "5871a879dcfb288d": 1796296831.6480513,
+"58723ab04980dd9a": 1797444038.9216678,
 "5876f19373d26072": 1796426430.32826,
 "58790ea259940548": 1796626858.493912,
 "58792c689627b714": 1797362430.8993044,
@@ -8514,6 +8322,7 @@
 "58864b92155f1b0d": 1797261631.055566,
 "58868e8444c98f84": 1796329229.50229,
 "58884fd00ebad9c5": 1796981448.7249098,
+"588899610651062d": 1797444038.9216678,
 "588c1114327e163a": 1797265230.7000594,
 "588cfc0554e9e917": 1796887855.4034462,
 "588f389d505a5d6a": 1796713255.862079,
@@ -9509,6 +9318,7 @@
 "63db8c5da81808c8": 1797404439.781835,
 "63dd89699edb3576": 1797425422.135078,
 "63decd6ae6cf5458": 1796896869.1467233,
+"63e0583fd6cce705": 1797444038.9216678,
 "63e4769355f58b63": 1796771427.2771947,
 "63e56a88b7ad2689": 1796307641.0214498,
 "63e61b3bc71d63bf": 1796929841.601726,
@@ -14003,6 +13813,7 @@
 "95bd87fe12a6f08f": 1796644228.5277903,
 "95bdf3295abbeacd": 1796425833.560123,
 "95c3140c998a8ad0": 1796380835.5904388,
+"95c4999c2e0f6a78": 1797444038.9216678,
 "95c49cef78cbdde6": 1796626858.493912,
 "95c4af57f4b5a62d": 1796653845.4244473,
 "95c5407221ae55cf": 1796935231.9025624,
@@ -16592,6 +16403,7 @@
 "b2b31648ed546928": 1796497254.168871,
 "b2b5b259b756188f": 1796982033.62144,
 "b2c0a20abbdda71d": 1796299260.1680694,
+"b2c57d525ba41d7e": 1797444038.9216678,
 "b2c5d9d1a8469e40": 1796859045.9005773,
 "b2c7c693b3cdb993": 1797273047.7109437,
 "b2cad77fe575d20e": 1796391640.006358,
@@ -19683,6 +19495,7 @@
 "d575764bb7c1bb87": 1796472055.6476793,
 "d57d194a74a2b245": 1796235038.5653982,
 "d582fbca8d00d57a": 1796750430.8079708,
+"d5893bad02a98ca9": 1797444038.9216678,
 "d5941d727d309f47": 1796818242.6152136,
 "d5944ef26b895ebe": 1796373045.688098,
 "d595693332d06648": 1797357029.0128322,
@@ -29318,6 +29131,7 @@
 "496e9ded437bfb11": 1796820041.9806714,
 "496eb55f454e45ce": 1796635845.2529104,
 "49710b79eee90eba": 1796302244.713181,
+"4971b307724fd59e": 1797444038.9216678,
 "4976275621e91697": 1796303438.217885,
 "497a68472ffc56ea": 1796626858.493912,
 "497d014b330d4c5b": 1796923233.5963316,
@@ -34107,6 +33921,7 @@
 "873921bfdf09337b": 1796392857.379361,
 "8741a9a4dbf48509": 1796293846.2515397,
 "874857040b5fa971": 1796715629.2745686,
+"87565dbd2f3586ca": 1797444038.9216678,
 "8758e6a80dea7806": 1796713255.862079,
 "8759079897b98d64": 1797352231.5000377,
 "875c087f1c3af5d3": 1796291433.953529,
@@ -34192,6 +34007,7 @@
 "8874d0ef5b8376cc": 1796984430.329708,
 "8875e4e8bcf14fc1": 1797343834.2773228,
 "8876b95cce6f2b74": 1797376230.6241221,
+"887a03b82dcfeb6d": 1797444038.9216678,
 "887d041015b21b94": 1797404439.781835,
 "887d09f8097271f3": 1796296831.6480513,
 "887d5bee6d7047f3": 1796846458.2443924,
@@ -37113,6 +36929,7 @@
 "adbc0c967ab8d39a": 1796626858.493912,
 "adbc7073c3ee6b67": 1796598058.0249772,
 "adbe9fcb09a90488": 1797257429.9901893,
+"adbfa13c569051bd": 1797444038.9216678,
 "adc5bfdc54ce3d81": 1796835664.828179,
 "adcb39b59059465f": 1797319845.1178088,
 "add0bf0d65a0e68b": 1796310063.7792642,
@@ -41883,6 +41700,7 @@
 "ea318cbc429c6cfe": 1797430222.4112494,
 "ea35bf0f2bc58eb8": 1796648458.115647,
 "ea36312bcaf9b1cd": 1796944230.5761619,
+"ea389dc736dbfcf5": 1797444038.9216678,
 "ea3caddc75c2e55f": 1796679633.014539,
 "ea3ff38e1221a97f": 1796816428.9899576,
 "ea4805d3ba9b85b2": 1796836230.5397227,
@@ -42781,6 +42599,7 @@
 "f5cb2df1eab5eda5": 1797246069.5711234,
 "f5cde9c0bfb3690e": 1796715629.2745686,
 "f5ce08053d7457d6": 1796907033.462242,
+"f5d1c5e4069ec4a7": 1797444038.9216678,
 "f5d39b5ddad64a97": 1797148854.257163,
 "f5da2d2a97e178ec": 1796894430.679745,
 "f5e04451ba5c5a61": 1796390431.1791706,
