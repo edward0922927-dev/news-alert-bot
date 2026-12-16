@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797421240.1241276,
+"ai_last_review": 1797422463.3914783,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 10,
-"ok": true,
-"t": "12-15 09:00"
-},
 {
 "err": "",
 "kept": 2,
@@ -540,211 +531,18 @@
 "n": 16,
 "ok": true,
 "t": "12-16 11:40"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 19,
+"ok": true,
+"t": "12-16 12:01"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkdG5rSVd0dDFUMDVmOXAwUUNJRkNIYUpRRE4wd2diSnRtSWNISVR2MkgtdnY3YXJaNVpiQ2ZWQjBIcUR2b1RCdXY2eU00OUhzdTl0UlhYanJWYTZ6RGVENW1zdmtVVmxvd0E?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "ELIb.TQ &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "ELIb.TQ - Reuters",
-"ts": 1797408303,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkdLOWZ4QmloOW5HYWdONjJuQm11SE1GZllOZnFleUNyak9sSkphNGQyUHBZYkprVGpGMHptakI4bGhFUVlwdm10cXJLc3RydVRrZ3BxbFJXYUxmVURJMHZUX2FHSmdGaXppdm5mVzRPS3VaN0JlV19qWkduM0RtUGVyUmxxOUZRMk50YmZDWjVHemY3WHpwMURrUW1TWHlVZlphVDVPb29mYmE2eWE3S25TUQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Turkey Seeking \u2018Made in Europe\u2019 Inclusion to Defend Auto Exports &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Turkey Seeking \u2018Made in Europe\u2019 Inclusion to Defend Auto Exports - Bloomberg.com",
-"ts": 1797410610,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "UK inflation sticks at 3.6% ahead of expected BoE rate hike &nbsp;&nbsp; Reuters",
-"tags": [
-"rate hike"
-],
-"title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
-"ts": 1797413938,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQy1aN29wYVJ0Z3Fvd0NNejhUU2o2YkNaZVREcjVfd3FhXzlVMnVWVzdaSjVwZEJpZ1drUzBYdGhMQ3dnSV9sVmJyazAwVWJuRkpES0E5RWdGTTExa2VocFc2TEZsbE56VzA5NlRKZjBSbmt4Z1BPemFZQm9Ra1JCT0k5ajRrR0ZnZG9MNDhxWGxuZUVqMmlJcm9SdUxBeHNMbnpUWGJETzk?oc=5",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs - Bloomberg.com",
-"ts": 1797414460,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report",
-"ts": 1797420974,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [
-"NVDA"
-],
-"title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
-"ts": 1797421069,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/why-is-caterpillar-stock-climbing-today-93CH-5089601",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Why is Caterpillar stock climbing today?",
-"ts": 1797421101,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683190-kodiak-ai-has-big-plans-after-launching-autonomous-trucks-in-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Kodiak AI has big plans after launching autonomous trucks in Texas",
-"ts": 1797421127,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/flagstar-bank-stock-gains-after-liberty-77-capital-boosts-stake-93CH-5089604",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Flagstar Bank stock gains after Liberty 77 Capital boosts stake",
-"ts": 1797421139,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/6-software-stocks-to-buy-for-2027-mizuho-5089597",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "6 software stocks to buy for 2027: Mizuho",
-"ts": 1797421237,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683189-target-practice-wall-streets-bulls-missed-big-in-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Target practice: Wall Street's bulls missed big in 2000",
-"ts": 1797421248,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683188-ingevity-to-sell-advanced-polymer-technologies-business-for-up-to-200m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Ingevity to sell Advanced Polymer Technologies business for up to $200M",
-"ts": 1797421273,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/unitedhealth-to-restructure-pharmacy-benefit-manager-as-standalone-unit-5089605",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "UnitedHealth to restructure pharmacy benefit manager as standalone unit",
-"ts": 1797421344,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4683187-xti-aerospace-exercises-98m-pre-funded-warrants-held-by-unusual-machines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "XTI Aerospace exercises 9.8M pre-funded warrants held by Unusual Machines",
-"ts": 1797421400,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGSWxCZFRmSk80dklpTHE2eGRJU2xCTm9wZUpoeDlaUlY1eHhHdUc1bXlhS25fNFlJYWtWYVkzYzhLdlRPZHFsN0oxVHVUSk9SbklZMVFRaE8wWEVQTEN5UzZBc0tNNEdNcmpiaTlXMmt3QllpcnVSdll3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Nvidia stocks slide as CEO Huang reportedly admits more affairs &nbsp;&nbsp; Reuters",
-"tags": [
-"NVDA"
-],
-"title": "Nvidia stocks slide as CEO Huang reportedly admits more affairs - Reuters",
-"ts": 1797421477,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -836,7 +634,7 @@
 },
 "_last_check": 1797420038.78137
 },
-"last_run": 1797421835.964133,
+"last_run": 1797422465.591097,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -881,6 +679,7 @@
 "00156c72f1e5348e": 1796551251.9791055,
 "001762cef93eb765": 1796250649.6550062,
 "0018f46cd109f8eb": 1796475654.239119,
+"001b235d8bdda8c3": 1797422440.041631,
 "001e2a91c22b6b90": 1796374232.9625723,
 "0028b05121c50086": 1796304650.5366569,
 "0029e063261211be": 1796886072.7461412,
@@ -1845,6 +1644,7 @@
 "0a7848c940389b39": 1796761844.406348,
 "0a81c6ece0a9fd05": 1796975438.2537131,
 "0a8271fae004b8d6": 1797028827.857741,
+"0a87b90328fe0e44": 1797422440.041631,
 "0a8aafa736075d24": 1796673653.3712137,
 "0a8b2f17fce556af": 1796475654.239119,
 "0a8b4873680fa3cc": 1796314832.0089068,
@@ -8562,6 +8362,7 @@
 "5803a3f1fa4f413b": 1796214656.190859,
 "5809e8cf86c6940f": 1796317830.7244911,
 "58118b753d879f7d": 1797254433.7928224,
+"58158c90e177498d": 1797422440.041631,
 "5818729ea0526ffe": 1797420630.7891433,
 "581d029b69dca944": 1797248431.9406834,
 "58259398fa18dac8": 1796569251.3090682,
@@ -14433,6 +14234,7 @@
 "98efabadb05f0b3b": 1796771427.2771947,
 "98f0a902b5b8c0d3": 1796419845.1196434,
 "98f19d053c55c713": 1796904633.802186,
+"98f1f1f6c9c1b7f9": 1797422440.041631,
 "98f2863acf19fb10": 1796322034.904743,
 "98f4bc3dda5e58a8": 1796482858.666222,
 "98f8250dc0d73744": 1796972462.1041586,
@@ -17872,6 +17674,7 @@
 "bf53d901f43e20fb": 1796988030.635487,
 "bf57d9bdb09c05c4": 1796372438.8854556,
 "bf5d1089a4415fad": 1796475654.239119,
+"bf5d1e76285e8979": 1797422440.041631,
 "bf5d9680941e8f3d": 1797231656.547925,
 "bf5e29ee68262a5c": 1796335834.3174589,
 "bf60841f2a63d945": 1796834428.608342,
@@ -24070,6 +23873,7 @@
 "05149ac3f262d357": 1796686831.9726183,
 "0516d3948a17d8db": 1796457654.6194618,
 "051e45471f6fa1fc": 1796713255.862079,
+"051f294b21280c03": 1797422440.041631,
 "05250dd5d2217c98": 1797163254.311167,
 "052951f40ad15a57": 1796281261.102969,
 "052a65942ae0cc8a": 1796738457.5056973,
@@ -27060,6 +26864,7 @@
 "2a36b7f5a465587e": 1797318064.3532126,
 "2a3c08f364bff593": 1796638229.6946473,
 "2a40ca84a134bfd4": 1796943659.4587543,
+"2a417622d5ed6921": 1797422440.041631,
 "2a429dfc98d16c5f": 1796220647.206334,
 "2a430b715bb5c39d": 1796972462.1041586,
 "2a4502387591de66": 1796714429.728288,
@@ -29574,6 +29379,7 @@
 "48ea50b0fed65d75": 1796572851.0698535,
 "48ef317d564e3076": 1796421661.1842308,
 "48f18d736c667b05": 1796544049.0400372,
+"48f4771d845e6c00": 1797422440.041631,
 "48f543fec60752f6": 1797318064.3532126,
 "48fb97e36c95b798": 1796405449.2368517,
 "48fca008bd24f545": 1796580050.3378165,
@@ -32855,6 +32661,7 @@
 "72efef859c7e18b1": 1796998834.5418005,
 "72f59d1a7f7495ac": 1797174053.8154266,
 "7300b3320d1c5d1a": 1796306458.4164913,
+"730d39ae3669e1d7": 1797422440.041631,
 "730f0c92761ca44b": 1796402433.6452858,
 "7310308c70e4e3f0": 1796641260.30411,
 "7311790bf245e8c2": 1796290841.0083408,
@@ -39337,6 +39144,7 @@
 "c55c8013a45cba22": 1796899834.8601847,
 "c5604ed50be585d3": 1796281261.102969,
 "c565651c5a257bb3": 1796305829.1986892,
+"c56d1cfba5d2476f": 1797422440.041631,
 "c56d685fc5165ef9": 1796369985.053508,
 "c56fd2f4bc83ea77": 1796376031.3077211,
 "c56feebaf474500d": 1796799662.9077368,
