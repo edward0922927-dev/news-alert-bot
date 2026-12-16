@@ -542,7 +542,47 @@
 "t": "12-16 10:20"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUJ2ZmxHcVNuenZsNVpiTVZva2RMQ05ueWdhR3RYSmJGYlhwbmptY29qTS1MOS1sdlhTWHdQejlrNFQ5TXVUTXFCd3JOMFRwRnpCQ0cwaGV1cXF3dk51bXBPeGpZZW9JSE15SEZ1QlE2OXhsYUxvaXNuZk95Qm1QZGsxd203YUZxSGM0LUFTajdQaURkcTVZYkR5T1BFWm40T2ZvVDgxRHBMX1dDTEVrY25qYmo0UQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers - Bloomberg.com",
+"ts": 1797412823,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/why-is-franz-colruyt-stock-sliding-today-93CH-5089377",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "Why is Franz Colruyt stock sliding today?",
+"ts": 1797416315,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "MarketWatch",
+"summary": "Traders\u2019 worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+"tags": [],
+"title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+"ts": 1797416880,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +674,7 @@
 },
 "_last_check": 1797416434.9316556
 },
-"last_run": 1797416447.4025877,
+"last_run": 1797417044.9378238,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -14083,6 +14123,7 @@
 "9654cebe4ce33ae2": 1796644228.5277903,
 "9655feb96db6c65f": 1797145256.1147046,
 "9658387dd2da85a2": 1796367664.8511019,
+"965aaa5eb70eea07": 1797417032.6660278,
 "9661ccb9afef42da": 1796841632.7665217,
 "96640d237223b1df": 1796886072.7461412,
 "966860ddc3ca7c64": 1796852428.3491244,
@@ -14761,6 +14802,7 @@
 "9de047af66f1142c": 1797373829.8264883,
 "9de66027babca530": 1797091256.5604959,
 "9dea702f23fba559": 1796973632.0120947,
+"9df1857425434f71": 1797417032.6660278,
 "9df8a13e86ce31ef": 1797252032.5234568,
 "9dfdfadff74b7598": 1797058862.6832778,
 "9e013f5be96cb8b9": 1796393431.742841,
@@ -16725,6 +16767,7 @@
 "b3b13da10083de85": 1796472055.6476793,
 "b3b1d2fb7775202d": 1796626858.493912,
 "b3b1d6f2342d692a": 1796464854.8536944,
+"b3b4898d8d8f01f4": 1797417032.6660278,
 "b3b49012f31eb5c9": 1796418630.6063235,
 "b3b6bc6fdeaff367": 1796887232.8663511,
 "b3b8407b7d17794c": 1796220056.3125882,
@@ -27836,6 +27879,7 @@
 "345ed2e5bcab68f2": 1796649633.743797,
 "345f067f2c50a373": 1796632244.3537798,
 "346028867db6254d": 1797333028.4211457,
+"34656c9ea7b5779f": 1797417032.6660278,
 "3467833242a58e33": 1797378622.0652246,
 "346807de950f3d51": 1797024029.126461,
 "346a539572898f35": 1797404439.781835,
@@ -35942,6 +35986,7 @@
 "9a3a524d41586f23": 1796928634.081204,
 "9a3a70ca0ca1aa50": 1796367664.8511019,
 "9a3b78a381b349c1": 1796763031.9221895,
+"9a3e6aa3754bd5e1": 1797417032.6660278,
 "9a3ebff5394ce595": 1796457654.6194618,
 "9a3f408a7deacb9e": 1796493662.7478492,
 "9a3f50d31b63b82b": 1796236833.4025404,
@@ -39333,6 +39378,7 @@
 "c56feebaf474500d": 1796799662.9077368,
 "c57780ea345fcca8": 1797276645.680849,
 "c577d10f8bf44f75": 1796319642.6746159,
+"c57b2d66bbc08141": 1797417032.6660278,
 "c57e9d91b05121c1": 1797318064.3532126,
 "c58a10a6d49e55d4": 1796636429.9581718,
 "c58a2e91fa014a52": 1796972462.1041586,
