@@ -542,7 +542,63 @@
 "t": "12-17 17:32"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSjlvdXQ5YUFlbFVDRjBBbEJ3U21sLWVYbXNOOGh4SkhLZ0J1NEx2Nk81LXQwclFFblozU2p1dUNzM1Z3N0REYWVJeFpxMHMxSlp4S1NxRk4zR3V0UElVc0t5Z1NES3NJMXBscUl2TU9fME0zdFhnNFNSYWVwcTlHc29EXzExZnZXc2E5M2lqSEFNN2JLY3lEWHRlank4TVZBWkp2OUhyNHlZbjFxUlJTZzBQZkU3Vl9NSTNrUDIzRQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027 &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Rwanda says it will be ready to receive first group of EU deportees by mid-2027 - Reuters",
+"ts": 1797517759,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "JPMorgan's list of top growth stock picks for 2027 looks well beyond AI",
+"ts": 1797528693,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4683999-blue-origin-s-30b-launch-backlog-sets-stage-for-challenge-to-spacex-deutsche-bank?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Blue Origin\u2019s $30B launch backlog sets stage for challenge to SpaceX: Deutsche Bank",
+"ts": 1797528910,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Cointelegraph",
+"summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+"tags": [
+"BTC",
+"ETF outflows"
+],
+"title": "Bitcoin reclaims $45K as tech stocks rally, ECB raises rates",
+"ts": 1797528938,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +690,7 @@
 },
 "_last_check": 1797526849.836376
 },
-"last_run": 1797528745.207603,
+"last_run": 1797529239.7181096,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -6157,6 +6213,7 @@
 "3fcdff1a8d66e2c8": 1797264632.551232,
 "3fce145cd776d598": 1796401847.0257866,
 "3fcf4a1910537fa2": 1797318064.3532126,
+"3fd76c9e9ae1db43": 1797529228.979369,
 "3fdb25e3299d6aae": 1797366633.4216838,
 "3fed4a25bb24a4ab": 1797440441.8392768,
 "3ff0370986e3a715": 1796367664.8511019,
@@ -10365,6 +10422,7 @@
 "70f60f7f8d94c3f4": 1796713255.862079,
 "70ffa236bd768bee": 1796853654.7734559,
 "71017fb8d473f10e": 1797404439.781835,
+"710277f36f8db073": 1797529228.979369,
 "710bfcdf912511ed": 1796668245.4425557,
 "71108131dfc18c12": 1796640631.6784065,
 "71129d98b1810693": 1796713255.862079,
@@ -10848,6 +10906,7 @@
 "7698636fc4ce99d3": 1796799662.9077368,
 "769d12e0993bcc4f": 1796736032.124118,
 "769d500f338c5ec7": 1796425833.560123,
+"76a1b9cf0c30054f": 1797529228.979369,
 "76a5ccdf18280092": 1796511654.0693831,
 "76a6a493c3e4134f": 1796799662.9077368,
 "76a70d844584893b": 1797084065.2690916,
@@ -14148,6 +14207,7 @@
 "9c9ab27b4e0b4f41": 1796631030.996809,
 "9c9ca2daf89c0436": 1797252638.0411878,
 "9ca6c7f6b5b2dc52": 1797367828.0510757,
+"9ca715b9faf9abcc": 1797529228.979369,
 "9cae69325c21cb89": 1796913049.155563,
 "9cb15402c8c5f5fe": 1796925657.8133643,
 "9cb2431e615c90cb": 1797337833.1913486,
@@ -18900,6 +18960,7 @@
 "d3065e30d42f61cf": 1797429024.1667366,
 "d30bd80f3a1bae2a": 1796544049.0400372,
 "d30e9fe8861c7458": 1797285663.2683806,
+"d3182fd4d41cc662": 1797529228.979369,
 "d319652735e8fdec": 1796412029.4152203,
 "d32028f22e55719e": 1796667637.4767227,
 "d322376a301c0426": 1796454056.57357,
@@ -20113,6 +20174,7 @@
 "e16d4e7bd85d6cec": 1797372622.1586823,
 "e16e09ccf0975117": 1796508052.2744913,
 "e1729e5b11d23a97": 1796644228.5277903,
+"e1737c2759878e7b": 1797529228.979369,
 "e1744622a87edf63": 1796976631.4200075,
 "e17613505a7e57c5": 1796844033.992735,
 "e17747e246add5b2": 1797502826.0752504,
@@ -24435,6 +24497,7 @@
 "15c793f0261abea2": 1796919632.2289941,
 "15ca0ed936f40dee": 1796725232.9443989,
 "15cc9b8a58418f0d": 1796725850.7813911,
+"15d320710f2d35f5": 1797529228.979369,
 "15db39a41b221e35": 1796821258.3348906,
 "15dd20cc260831a9": 1796972462.1041586,
 "15dd548cd0d83b6b": 1796558452.4414856,
@@ -25220,6 +25283,7 @@
 "1fe45c9ea7046748": 1796373045.688098,
 "1fe7a9da1046538b": 1796972462.1041586,
 "1fe8eb70bcf84872": 1796544049.0400372,
+"1fea87501fb54a39": 1797529228.979369,
 "1feb5ce9a680a393": 1796490023.633545,
 "1feb9c4413f689dd": 1796493662.7478492,
 "1fec4b1cdcfcbe35": 1797355229.3121717,
@@ -28899,6 +28963,7 @@
 "4dc250d34b360f82": 1797145256.1147046,
 "4dc37d29dc8a44fc": 1796490023.633545,
 "4dc5b48be5882c2b": 1796408431.0545902,
+"4dc64e11e29c9678": 1797529228.979369,
 "4dc690390b0d316b": 1796972462.1041586,
 "4dcb9eca8f2716f8": 1796628029.7719364,
 "4dce28c92f30aa94": 1796809831.240491,
@@ -29862,6 +29927,7 @@
 "5a5e4764cc635b02": 1796972462.1041586,
 "5a5f5fb6855c35ba": 1796504452.1751518,
 "5a635490cb2573b8": 1797357649.3914852,
+"5a635990bcf25d6c": 1797529228.979369,
 "5a6421f1da0c3823": 1797008457.4442065,
 "5a646ce16490ab7f": 1796427046.045319,
 "5a66901bc8865981": 1796739030.3915818,
@@ -30517,6 +30583,7 @@
 "6347cac9ab34656e": 1797413436.0547647,
 "6347dfcf1c3e913a": 1797524422.6749778,
 "634a3a8d6963b9ed": 1796800832.8358448,
+"634cc859eab5c60d": 1797529228.979369,
 "63519a896615679c": 1796974248.256358,
 "6357ca7d7f39462e": 1796729446.9031377,
 "635efbc8ebe6e1b1": 1797405029.1902199,
