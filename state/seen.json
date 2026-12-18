@@ -542,7 +542,112 @@
 "t": "12-18 18:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire &nbsp;&nbsp; Bloomberg",
+"tags": [],
+"title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire - Bloomberg",
+"ts": 1797605566,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcm9KTU5MSkt0WjJLMS00ZlBtVklSUVFCNTBZYXdHZEpVNEozTHNTLWo0R0M0T2hvd2RBUkE4VU9wR2tGQkZYX011bmdtYVhnaGc0U29rMkJ5LVlvV1RZQm1VaUs0N2pMNk43bUgyWE1MZlpqWHdpZnlieGFNTTducW1wRmhIa2xjWlFWOExBdW56bkpYNnp3cjAyWWxhSTZWVWV0QXh0VEgtRHVTOGdwSA?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg \u5b8f\u89c0",
+"summary": "Newsom Says Time Is Running Out to Decide On White House Bid &nbsp;&nbsp; Bloomberg",
+"tags": [],
+"title": "Newsom Says Time Is Running Out to Decide On White House Bid - Bloomberg",
+"ts": 1797614089,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/pfizerbacked-oncology-firm-artios-pharma-files-for-us-ipo-under-symbol-ddr-5095461",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "Pfizer-backed oncology firm Artios Pharma files for U.S. IPO under symbol DDR",
+"ts": 1797619412,
+"unmatched": true
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNck9Nc3lLSFR4ZXFzWS1rbDc4TkdWTmhtT0NrSVZHUFpodWpVZXdhRWxNalB5QmhvbUhpOWdDQ2lzUkI2WmxheTFjZGE4anA5WjEyY1hWNlJVbjZoNWZuZ24tdDNqMTJSRGVQdE5jemJaWk9QOURiQ2NOZlZ6S1JiQmtTc3JGVjZuYU84MlRDVUpqcU5KeE1XNGpRYURMUVdYekx6cTlFOTg0R1ZLYTBnYXNFZGFWOVNa?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Most of the Fed speak this week pointed to higher rates, says Steve Liesman &nbsp;&nbsp; CNBC",
+"tags": [],
+"title": "Most of the Fed speak this week pointed to higher rates, says Steve Liesman - CNBC",
+"ts": 1797619607,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4684633-kyndryl-extends-winning-streak-jumps-5?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\ud83d\udcc8",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Kyndryl extends winning streak; jumps 5%",
+"ts": 1797619863,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4684640-fidelity-fundamental-large-cap-growth-etf-declares-0007-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Fidelity\u00ae Fundamental Large Cap Growth ETF declares $0.007 dividend",
+"ts": 1797619988,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4684638-dea-judge-rejects-rescheduling-non-medical-marijuana?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Cannabis stocks fall as DEA judge rejects proposed rescheduling of non-medical marijuana",
+"ts": 1797620039,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4684639-cdw-climbs-5-as-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "CDW climbs 5% as broad-market gains",
+"ts": 1797620136,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +657,7 @@
 "pct24+": "2026-12-17T17:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-18T17:00"
+"last_date": "2026-12-18T18:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +670,7 @@
 "pct24+": "2026-12-17T21:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-18T17:00"
+"last_date": "2026-12-18T18:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +700,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-18T17:00"
+"last_date": "2026-12-18T18:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-18T17:00"
+"last_date": "2026-12-18T18:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +737,9 @@
 },
 "last_date": "2026-12-17"
 },
-"_last_check": 1797616849.169142
+"_last_check": 1797620455.3712513
 },
-"last_run": 1797619854.0547104,
+"last_run": 1797620458.490888,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2020,6 +2125,7 @@
 "0f4f558f41632125": 1797528631.3600206,
 "0f5012205c712f6d": 1797404439.781835,
 "0f50803584f32626": 1797076853.186268,
+"0f56fe97de84fe3a": 1797620442.6676157,
 "0f59a7203c20e915": 1796976631.4200075,
 "0f5bbb11b549d1ad": 1797080457.5625696,
 "0f6623660eb2a080": 1797112850.9266095,
@@ -3656,6 +3762,7 @@
 "22830ccd0f70c868": 1797076853.186268,
 "228861e572f753fc": 1797493234.914059,
 "2288cbd02e94623c": 1796633428.7951975,
+"2289b795de9b03a8": 1797620442.6676157,
 "228b94f4e3d1c40d": 1797453623.257304,
 "228d4ac1dd3e7901": 1796743846.5456865,
 "2295d452c7433c8f": 1797456628.334187,
@@ -9439,6 +9546,7 @@
 "66687efd54b9b7fe": 1796945444.274564,
 "666c12b7ddc84362": 1796801448.2508798,
 "6670a854e9c270ef": 1796818830.234012,
+"6671a63b8951098f": 1797620442.6676157,
 "667293a83f394fab": 1797027635.490494,
 "667605eb53cadd3b": 1796425833.560123,
 "667a4100d4c2addb": 1796817042.5852299,
@@ -11944,6 +12052,7 @@
 "837bc8d9358ada86": 1796896869.1467233,
 "83824cdcd3e5178b": 1796980829.3287902,
 "838657e7666d3eb7": 1796854233.7760499,
+"838ce9cfa2af1637": 1797620442.6676157,
 "838d8fa1473d4bc5": 1796799662.9077368,
 "838df4bd79984781": 1797177563.8077297,
 "8391a0933763f0b0": 1796677256.9618618,
@@ -12033,6 +12142,7 @@
 "84b3f29f4a962e9b": 1796860231.6103776,
 "84b55cc80258ec2c": 1797177563.8077297,
 "84b9021ac6a6b8e8": 1797020427.7773404,
+"84c3bf176577af28": 1797620442.6676157,
 "84c591039d224274": 1796713255.862079,
 "84ce346055912775": 1797184851.481682,
 "84ce4ecb8953554d": 1797231656.547925,
@@ -12399,6 +12509,7 @@
 "894cd41dae29dda7": 1797375021.3589141,
 "894d150512709ea1": 1796835664.828179,
 "894d897f90626893": 1796799662.9077368,
+"894db57caa6423e8": 1797620442.6676157,
 "8950a962ae07885f": 1796886072.7461412,
 "89549508b1090316": 1796713255.862079,
 "8955a0f62c9bd9bb": 1797535228.1213489,
@@ -13005,6 +13116,7 @@
 "8fe5e15806715f2b": 1796995240.01251,
 "8fe8dcd5b3ec5755": 1797011428.7847598,
 "8fea2538a9493544": 1796482858.666222,
+"8fede15bbf2328c6": 1797620442.6676157,
 "8ff4175afd1d9ee7": 1796998233.241159,
 "8ff43ce7ae543cdc": 1796673030.094136,
 "8ffd80a43cea7b34": 1796482858.666222,
@@ -14053,6 +14165,7 @@
 "9b8c7b7123575421": 1796647831.8185995,
 "9b8cd2f07593973f": 1796902831.1985817,
 "9b8f9878830e81c0": 1796932235.6832857,
+"9b8fc6ce75b9d334": 1797620442.6676157,
 "9b905e08a68e2455": 1797532231.523828,
 "9b9500f06b65d5e5": 1797519043.637708,
 "9b9a5805bb4c58e5": 1797251446.996358,
@@ -20285,6 +20398,7 @@
 "e3986d6151c13b8e": 1796454056.57357,
 "e39afafcf860f42f": 1797378028.028065,
 "e39de36e8b369b8e": 1796665232.808884,
+"e39e2c720581974c": 1797620442.6676157,
 "e39fb6d5e3520c06": 1797550844.9226322,
 "e3a10995f9aa4f79": 1796719230.7205625,
 "e3a5c1aade8b0866": 1796736645.1475976,
@@ -23526,6 +23640,7 @@
 "09f369b6e9c1a51f": 1797008457.4442065,
 "09f503839f8e0346": 1796736032.124118,
 "09f736b700f0630c": 1796809231.838372,
+"09f97bb3949c4a51": 1797620442.6676157,
 "09fe4998013d08e9": 1796738457.5056973,
 "0a01f5f55a16f9ea": 1797490837.9723356,
 "0a0815e0a4751042": 1797618025.765994,
@@ -24087,6 +24202,7 @@
 "11af2b4f837a1225": 1797495625.3967826,
 "11b561a100ecf8cd": 1796472055.6476793,
 "11b6a72ea17d97b3": 1796930434.191454,
+"11bc7ab263488372": 1797620442.6676157,
 "11c063343e4f1d9f": 1796644858.4917536,
 "11c19e8ab546eac3": 1796626858.493912,
 "11c34e9c058cece1": 1796767830.6530764,
@@ -25537,6 +25653,7 @@
 "2462d66a9e2c354e": 1797616838.9400475,
 "24637343c31d630a": 1797231656.547925,
 "246577307c2792b9": 1796893831.7462683,
+"2466509ba97ef3d1": 1797620442.6676157,
 "246c5dc02ca17be4": 1797348022.724216,
 "2472323f2ca1fdbd": 1797550844.9226322,
 "2473f4c57e814835": 1796896869.1467233,
@@ -27076,6 +27193,7 @@
 "36fe19507ac61a84": 1796992249.4723787,
 "37025a4cb397c9a7": 1796982632.0093768,
 "3705c1bfca3a83c8": 1796421661.1842308,
+"37144379a97b3d23": 1797620442.6676157,
 "37154465e7c4aad4": 1797006031.3366559,
 "3721d1e610ac4c7d": 1796827834.594965,
 "3725d158c3d2b668": 1796511654.0693831,
@@ -27713,6 +27831,7 @@
 "3f32018150ea4951": 1797577239.231285,
 "3f34ca475e49ed65": 1797261631.055566,
 "3f35cb2e81988559": 1796810456.1017706,
+"3f35e7865867ef51": 1797620442.6676157,
 "3f38c6d3b06c5bfc": 1797009630.8036969,
 "3f3ab22478ec6780": 1797577239.231285,
 "3f3ec5ebc1aab2f4": 1796912437.0169272,
@@ -30760,6 +30879,7 @@
 "6626a4e043317987": 1797290434.510848,
 "6628ee8c77c0a59d": 1796413231.363525,
 "66299dbd24337162": 1797435032.811137,
+"662eef6e682b4eb2": 1797620442.6676157,
 "662f6bd2c14649e1": 1796663731.4127445,
 "663005ca2fc512f9": 1796497254.168871,
 "663bc363eb61b40d": 1797346226.7178462,
@@ -32066,6 +32186,7 @@
 "77917bb5872ee48f": 1796656233.7543423,
 "7797f534f7847346": 1796687430.5006015,
 "77992bdc0dcec475": 1797618634.139219,
+"77a0d9debb449420": 1797620442.6676157,
 "77a7d16f3a29a156": 1796551251.9791055,
 "77b49d284742f402": 1796741433.727883,
 "77b6f4da272f0c61": 1796799662.9077368,
@@ -33575,6 +33696,7 @@
 "8a6d0809f204687d": 1797267028.5382547,
 "8a6ecbd0d001a519": 1797548435.281667,
 "8a6f682a08bb3cdc": 1796830832.6285217,
+"8a70380c599fff76": 1797620442.6676157,
 "8a74e7231763b7a3": 1797442232.5292063,
 "8a7502a8542f6e1e": 1797318064.3532126,
 "8a7a54bc4ca27876": 1797269443.3746488,
@@ -39151,6 +39273,7 @@
 "d2e7173886e0debf": 1797408628.2218575,
 "d2e756e88c8a023a": 1796497254.168871,
 "d2e8668045691d60": 1796497254.168871,
+"d2ed037bf0788ef0": 1797620442.6676157,
 "d2f0e64b831afdfc": 1796716231.7937217,
 "d2f1b5e78f287bbe": 1797192051.0513616,
 "d2f5f45a881373d6": 1797231656.547925,
