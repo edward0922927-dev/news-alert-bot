@@ -542,7 +542,175 @@
 "t": "12-21 13:30"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Decrypt",
+"summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+"tags": [
+"BTC",
+"MSTR"
+],
+"title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+"ts": 1797859668,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Cointelegraph",
+"summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+"tags": [
+"BTC"
+],
+"title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+"ts": 1797859687,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA NVDA",
+"summary": "",
+"tags": [
+"data centers"
+],
+"title": "AI giants recruit energy specialists as data centers strain power supply",
+"ts": 1797859927,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Decrypt",
+"summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+"tags": [
+"BTC"
+],
+"title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
+"ts": 1797860136,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685043-large-banks-defy-iran-war-concerns-with-expansion-in-uae---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Large banks defy Iran war concerns with expansion in UAE - report",
+"ts": 1797860189,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685063-virtus-infracap-us-preferred-stock-etf-declares-monthly-distribution-of-01700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Virtus InfraCap U.S. Preferred Stock ETF declares monthly distribution of $0.1700",
+"ts": 1797860203,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685064-virtus-seix-senior-loan-etf-declares-monthly-distribution-of-01990?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Virtus Seix Senior Loan ETF declares monthly distribution of $0.1990",
+"ts": 1797860209,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685065-virtus-newfleet-absmbs-etf-declares-monthly-distribution-of-01468?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Virtus Newfleet ABS/MBS ETF declares monthly distribution of $0.1468",
+"ts": 1797860228,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685067-virtus-stone-harbor-emerging-markets-high-yield-bond-etf-declares-monthly-distribution-of-04944?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Virtus Stone Harbor Emerging Markets High Yield Bond ETF declares monthly distribution of $0.4944",
+"ts": 1797860266,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685068-virtus-newfleet-short-duration-core-plus-bond-etf-declares-monthly-distribution-of-01595?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Virtus Newfleet Short Duration Core Plus Bond ETF declares monthly distribution of $0.1595",
+"ts": 1797860276,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685059-4-stocks-to-watch-on-monday-ant-mo-nvda-and-dd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"NVDA"
+],
+"title": "4 stocks to watch on Monday: ANT, MO, NVDA, and DD",
+"ts": 1797860330,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
+"sent": "\ud83d\udcc9",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"tags": [],
+"title": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
+"ts": 1797860450,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +720,7 @@
 "pct24+": "2026-12-17T17:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-21T11:00"
+"last_date": "2026-12-21T12:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +733,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-21T11:00"
+"last_date": "2026-12-21T12:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +763,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-21T11:00"
+"last_date": "2026-12-21T12:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-21T11:00"
+"last_date": "2026-12-21T12:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +800,9 @@
 },
 "last_date": "2026-12-18"
 },
-"_last_check": 1797856248.272574
+"_last_check": 1797860518.8727946
 },
-"last_run": 1797859859.8295414,
+"last_run": 1797860521.3572812,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2034,6 +2202,7 @@
 "0feab1d125f18393": 1797692442.920455,
 "0fecd1e6ca7b8cf1": 1797280245.5474994,
 "0fede3bada400af6": 1796944830.5969148,
+"0ff0972bc2b666dc": 1797860450.2655928,
 "0ff0daf78967ccef": 1796736032.124118,
 "0ff0f6484c902153": 1797856236.870207,
 "0ff25d8c8fea9d9a": 1797411647.4737997,
@@ -2545,6 +2714,7 @@
 "1630b0db23db33a3": 1797836441.7791197,
 "16327799c18e2f69": 1796833861.000358,
 "163468575d18c5ca": 1796893257.484078,
+"1634dff12ffd242d": 1797860450.2655928,
 "16364fa14e065f48": 1797498039.6981819,
 "1636ad82a4aca31d": 1797492629.657225,
 "1637bba490edbe3f": 1796799662.9077368,
@@ -6220,6 +6390,7 @@
 "428b071def385b42": 1797577239.231285,
 "428c68c694967623": 1796714429.728288,
 "428ef4f27bc5f71a": 1797177563.8077297,
+"429556d25375c1c3": 1797860450.2655928,
 "4295785aff35b907": 1797526836.0740097,
 "429d4677206c92e5": 1797520222.3949249,
 "42a3f6de304d78b2": 1797341430.2345593,
@@ -9239,6 +9410,7 @@
 "663bb595a9397b33": 1796848244.7112982,
 "663c8f2f21445a3c": 1797022856.4847367,
 "663fb64214b4b391": 1797525623.7661653,
+"6640414f47b53dba": 1797860450.2655928,
 "66410ccdffb28cc0": 1796758243.5103483,
 "664592dd03bbbbc6": 1797674440.5826724,
 "6647156380bc555a": 1797358221.6718276,
@@ -9693,6 +9865,7 @@
 "6b7c7c230d79402d": 1796826657.351464,
 "6b7e7150525545ab": 1797025231.6357794,
 "6b7f1aae51352e44": 1797841233.185377,
+"6b7f3713e34835ba": 1797860450.2655928,
 "6b7f517af048d666": 1796726433.680981,
 "6b80abeeda58fe2a": 1796905860.76304,
 "6b81cceedeec4377": 1797445830.5099556,
@@ -9954,6 +10127,7 @@
 "6e92256ca2bcf8aa": 1796836834.508265,
 "6e92900c94ec8532": 1797337225.046996,
 "6e9831962d114e66": 1797536429.7994514,
+"6e9f4a22ee07e281": 1797860450.2655928,
 "6ea24599c4a1a2ae": 1797710434.0065837,
 "6eaa0bb5be633650": 1797453028.9415462,
 "6eaa8b451c25126f": 1797699639.8935878,
@@ -10761,6 +10935,7 @@
 "77c31450313ea5ee": 1796979032.423206,
 "77c617d7efda8507": 1797844241.8646233,
 "77c7330cf0030e56": 1796759429.1183875,
+"77c9d61b5d8116af": 1797860450.2655928,
 "77d06c2093fe1d98": 1797837626.289037,
 "77d7e5d39ef02e05": 1797587430.5385444,
 "77dd0f12d64603dd": 1797255046.7391245,
@@ -11475,6 +11650,7 @@
 "805b62b6540f9a7d": 1797456628.334187,
 "805bfd665ea1b642": 1796983837.1906836,
 "805f87ce22d82469": 1797577239.231285,
+"8060626f539f31f3": 1797860450.2655928,
 "80621643ec683a6a": 1796844651.255237,
 "80655f9bb5bd8ea7": 1796925657.8133643,
 "8069658a397e0142": 1797253260.3234549,
@@ -13350,6 +13526,7 @@
 "969fb157ae8e1cc2": 1797145256.1147046,
 "96a01e9ec5411286": 1797412226.4593287,
 "96a070155d0abfdc": 1796725850.7813911,
+"96a218b4c91921ac": 1797860450.2655928,
 "96a653b579ccbd44": 1797579047.6008303,
 "96b033c8441ea0d8": 1796668835.4481843,
 "96b5f3e95680a8b6": 1796979659.5025032,
@@ -13858,6 +14035,7 @@
 "9c8f6d4b48ccfb46": 1797613241.4924636,
 "9c9268b7209bb04c": 1796715051.0454924,
 "9c9570cd2aebe16b": 1797525033.3737833,
+"9c9a76ab693cb4b4": 1797860450.2655928,
 "9c9ca2daf89c0436": 1797252638.0411878,
 "9ca025e564039742": 1797850225.2378056,
 "9ca6c7f6b5b2dc52": 1797367828.0510757,
@@ -14067,6 +14245,7 @@
 "9f2b152bf30e1815": 1797771638.0635345,
 "9f2e721014be49a0": 1797540623.582529,
 "9f3731d2b2ad44c9": 1796860231.6103776,
+"9f38d455504238da": 1797860450.2655928,
 "9f3e0f36d817cac9": 1797256233.9722557,
 "9f432369ed118fd2": 1796850632.701705,
 "9f45a9103b2339d0": 1796799662.9077368,
@@ -14724,6 +14903,7 @@
 "a6a76762697fd937": 1797404439.781835,
 "a6b158043d27648f": 1796824862.6973069,
 "a6b3936a2a5c4eb1": 1797145256.1147046,
+"a6b6573cd4c3cdc8": 1797860450.2655928,
 "a6b8dc6919a3455a": 1797170453.3075738,
 "a6b96517685c57d9": 1797247232.3027864,
 "a6bb3ac38b71e84b": 1796860231.6103776,
@@ -26023,6 +26203,7 @@
 "31f4eda583967cfc": 1797094854.793751,
 "31fb60be1d6ace95": 1796751044.0708826,
 "31fc160b4c5fe849": 1796922061.9521658,
+"31fc17ff787b517b": 1797860450.2655928,
 "3202d9b6b92097af": 1796895629.3860557,
 "320372bc7d535330": 1796847633.5676205,
 "3204fb2972a285b4": 1797750043.3847342,
@@ -26925,6 +27106,7 @@
 "3d1875ec5e0c3ea5": 1796925657.8133643,
 "3d19096e27201a9e": 1796767253.9548116,
 "3d1a48f3d71e1378": 1797598843.6872163,
+"3d1ce7b4a9aa3450": 1797860450.2655928,
 "3d1d68915c5bdb15": 1796937630.8361838,
 "3d228c285e45173c": 1797836441.7791197,
 "3d24cec10a6d1ac1": 1797404439.781835,
@@ -26946,6 +27128,7 @@
 "3d4e1d4baedc4c7d": 1797843045.7852283,
 "3d4f75efceae6052": 1797577239.231285,
 "3d4fae29fee32912": 1796742064.8691218,
+"3d51090cbc1e266c": 1797860450.2655928,
 "3d518ee8fd2ca90a": 1796744432.9223623,
 "3d551ffbf79beed3": 1797346842.2109365,
 "3d56af671dceb909": 1797548435.281667,
@@ -30963,6 +31146,7 @@
 "72efef859c7e18b1": 1796998834.5418005,
 "72f533f8a59b9fa7": 1797858038.662297,
 "72f59d1a7f7495ac": 1797174053.8154266,
+"72f8c2f6fb30c542": 1797860450.2655928,
 "72fbe122add882df": 1797771638.0635345,
 "73033bbe391928ef": 1797542445.2116714,
 "730d39ae3669e1d7": 1797422440.041631,
@@ -30980,6 +31164,7 @@
 "733767603486e5e1": 1797345029.8813186,
 "7337e090eb40e7db": 1797853827.5208967,
 "7338da965af204ae": 1797588057.2845361,
+"733b82d458c6c1dd": 1797860450.2655928,
 "733bd747eb2b4637": 1797586828.2294497,
 "7340c075cfefa109": 1797277829.6347058,
 "73425e7f848b437b": 1797438021.2730253,
@@ -31644,6 +31829,7 @@
 "7bb0dafd3355acc9": 1797492629.657225,
 "7bb1227494ecc217": 1796855455.4526944,
 "7bb35f9a2eb7bdd1": 1797349224.3303127,
+"7bb38b8dd851272b": 1797860450.2655928,
 "7bb4e2b555d3198f": 1796677256.9618618,
 "7bb696080cf0de4b": 1797504022.5964918,
 "7bb7a48565b21e57": 1797357029.0128322,
@@ -33156,6 +33342,7 @@
 "8f5ec25628b4ca30": 1796972462.1041586,
 "8f63376536bdf212": 1797663647.1868145,
 "8f63c85bd0a77e33": 1796888430.311827,
+"8f66cc4d93e095c7": 1797860450.2655928,
 "8f71825f2cd7c9cc": 1797076853.186268,
 "8f823de5284cbb0a": 1797587430.5385444,
 "8f848474ea31d9ee": 1797599448.2854507,
@@ -35410,6 +35597,7 @@
 "ad537e6112300178": 1796656233.7543423,
 "ad53d87340f1f09d": 1797152453.2822027,
 "ad56d970db1c4ba2": 1797419435.5386927,
+"ad57587e4b03f39a": 1797860450.2655928,
 "ad5b89c1de20fdb7": 1797265230.7000594,
 "ad5c04b3b79f3812": 1797538227.2629626,
 "ad5ebde7df5f99b8": 1797366633.4216838,
@@ -36957,6 +37145,7 @@
 "c18fa7208fe80706": 1796661644.1977453,
 "c190744548cba3e7": 1796895629.3860557,
 "c194eef87d9388a5": 1797593436.0349333,
+"c19c865cfe71a6f6": 1797860450.2655928,
 "c1a460f0d72f7b40": 1796755244.011198,
 "c1a8473fba23d5dd": 1796751044.0708826,
 "c1aa83efb0213485": 1797286832.6924362,
@@ -37519,6 +37708,7 @@
 "c890f0223691da7d": 1796833231.9068263,
 "c892839a3dd64489": 1797231656.547925,
 "c8937073290d0a56": 1797493826.8178804,
+"c899c7c583f3f017": 1797860450.2655928,
 "c89a1c0d955d0485": 1796817042.5852299,
 "c89ec019c4f0fff0": 1797594027.4281414,
 "c8a0adfc3caadf00": 1796843430.9384356,
@@ -38585,6 +38775,7 @@
 "d6f6b3eb3151b537": 1797263431.1479814,
 "d6f8c705b74f0c0d": 1797858628.067161,
 "d6fd1806739b1b42": 1797757240.5014458,
+"d700c0633c925536": 1797860450.2655928,
 "d707375e70e90d01": 1797286832.6924362,
 "d7085585f428f0dc": 1796944230.5761619,
 "d70b4553b5b2136a": 1797717641.8910635,
@@ -41074,6 +41265,7 @@
 "f6cfbcdab4261a5e": 1797241234.8359292,
 "f6d2e42a94260a2f": 1796769632.1176436,
 "f6d3a8906d2d6529": 1796761844.406348,
+"f6df9294f757105b": 1797860450.2655928,
 "f6e129287234ae64": 1797710434.0065837,
 "f6e224d1114c357f": 1796815846.6542816,
 "f6e2cb1d24227dd8": 1796937035.9115314,
