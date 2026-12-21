@@ -542,7 +542,179 @@
 "t": "12-21 15:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Poland works to secure NATO's border with Russian exclave &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Poland works to secure NATO's border with Russian exclave - Reuters",
+"ts": 1797855566,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc094SXlRQjBBTGE2dF92LUNPNUhDRzRPRFJrdXJ5WFFLZzM4M3ZYNm1yRkJNa2FheHNsRFRJbGdDT0hYUU51UnlJMkwyT1YzeFBhOFNiVUc0WnBWQmZFdERRME5IbVlFd2xQRWktcEw3UFNyNFUxNzBzVzBER3E5VzFTdVFMUzZfVGFNMUI4NU5GdXZ5QXR5WVpTeG90VndSc1hSb0YwRDkzeGg5SjVMejd2al9VTWdY?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "'Emily in Paris' star Lily Collins credits show for her move to Europe &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "'Emily in Paris' star Lily Collins credits show for her move to Europe - Reuters",
+"ts": 1797860549,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnA4T1h0Y05kRmVQVG81Y3VnRzFtUWZGWnhVSVUya0d4R2QwQi15UXVkYW5YZFM2bHFsR1lQTk9WUUZ6c3h2c2wtSXRLM2pxOENGcFBEQ3NFd0lUdFdKWXZKMnhWTWR3eXExSDRnWHlHb1hCWVQweDdDVEtZWXRzQkRabFlncm5ETmdIazNGRWJTdGVyYUdwMlZNRVZrRGw4MTVmVFZ2NWVVcnhhcXc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "COMMENTARY: From online betting to AI, legal battles could reshape the rules in 2027 &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "COMMENTARY: From online betting to AI, legal battles could reshape the rules in 2027 - Reuters",
+"ts": 1797862157,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "In Kharkiv's streets, residents feel hunted by Russian drones &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "In Kharkiv's streets, residents feel hunted by Russian drones - Reuters",
+"ts": 1797864396,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+"ts": 1797867052,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685260-roundhill-coin-weeklypay-etf-declares-0_066-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"COIN"
+],
+"title": "Roundhill COIN WeeklyPay ETF declares $0.066 dividend",
+"ts": 1797868446,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685261-roundhill-googl-weeklypay-etf-declares-0_2182-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"GOOGL"
+],
+"title": "Roundhill GOOGL WeeklyPay ETF declares $0.2182 dividend",
+"ts": 1797868461,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685262-roundhill-meta-weeklypay-etf-declares-0_2942-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"META"
+],
+"title": "Roundhill META WeeklyPay ETF declares $0.2942 dividend",
+"ts": 1797868478,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685263-roundhill-msft-weeklypay-etf-declares-0_1624-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"MSFT"
+],
+"title": "Roundhill MSFT WeeklyPay ETF declares $0.1624 dividend",
+"ts": 1797868494,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685264-roundhill-mstr-weeklypay-etf-declares-0_0212-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"MSTR"
+],
+"title": "Roundhill MSTR WeeklyPay ETF declares $0.0212 dividend",
+"ts": 1797868513,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4685265-roundhill-nvda-weeklypay-etf-declares-0_1237-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"NVDA"
+],
+"title": "Roundhill NVDA WeeklyPay ETF declares $0.1237 dividend",
+"ts": 1797868542,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Block",
+"summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year\u2019s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold [\u2026]",
+"tags": [
+"BTC",
+"MSTR"
+],
+"title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+"ts": 1797868655,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +724,7 @@
 "pct24+": "2026-12-17T17:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-21T13:00"
+"last_date": "2026-12-21T15:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +737,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-21T13:00"
+"last_date": "2026-12-21T15:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +767,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-21T13:00"
+"last_date": "2026-12-21T15:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-21T13:00"
+"last_date": "2026-12-21T15:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +804,9 @@
 },
 "last_date": "2026-12-18"
 },
-"_last_check": 1797864640.175086
+"_last_check": 1797868851.8967865
 },
-"last_run": 1797868267.8950484,
+"last_run": 1797868854.458851,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3969,6 +4141,7 @@
 "271be2eaa99ad386": 1797286832.6924362,
 "271cbce9c4e7eb45": 1796737242.3420987,
 "271e0760025ea017": 1796886072.7461412,
+"271e0c4cfbf162f7": 1797868841.9279833,
 "271fc0fe36ab5efc": 1797453623.257304,
 "27209c7b39a7cfa8": 1796990459.659942,
 "273358866d298f58": 1797580842.980525,
@@ -4213,6 +4386,7 @@
 "2a573755138a9f27": 1796754032.5264354,
 "2a5a4804c1f827dd": 1797599448.2854507,
 "2a66fdc2d502e01d": 1797448827.5494058,
+"2a6bcbd528c05ada": 1797868841.9279833,
 "2a6d9fe8ef195023": 1797492629.657225,
 "2a724a58dfb52d34": 1797619826.5318987,
 "2a78fa2d00e79fe2": 1797058862.6832778,
@@ -4740,6 +4914,7 @@
 "3070c49666959d6e": 1797112850.9266095,
 "3072fccb79b347be": 1796972462.1041586,
 "30766636fd8d25e0": 1797529829.0294137,
+"307871f047fd16c5": 1797868841.9279833,
 "307c6f14ed1086e2": 1797595241.1761203,
 "307d885413737179": 1797600638.9750464,
 "307f70f6f76f83eb": 1797448827.5494058,
@@ -6939,6 +7114,7 @@
 "4b389a2d3560848e": 1797378622.0652246,
 "4b3de413ec8a9eb0": 1797353424.8229883,
 "4b3e2adc883a6109": 1797177563.8077297,
+"4b464cab513a7801": 1797868841.9279833,
 "4b473802c2e5ce4f": 1796759429.1183875,
 "4b47dfe862c55742": 1797852025.992061,
 "4b4b8b190e889891": 1796799662.9077368,
@@ -7049,6 +7225,7 @@
 "4cb9cc9a574b8b57": 1797855028.8927352,
 "4cbdb3ed5df8b38f": 1797511223.5227401,
 "4cbecfec43fec78c": 1797012643.657461,
+"4cc15cda391ebed4": 1797868841.9279833,
 "4cc45b293ece876c": 1796887232.8663511,
 "4cc4c62a9c16ac64": 1797846626.396128,
 "4cc581a084493ea4": 1797629433.6751053,
@@ -8382,6 +8559,7 @@
 "5ca1c62d93dc3132": 1797721240.4553869,
 "5ca37ec903a5d148": 1797681640.4626672,
 "5cac065d60be548b": 1797838253.4902098,
+"5cb0c9c8baef4a32": 1797868841.9279833,
 "5cb607964ccb6485": 1797404439.781835,
 "5cb6130e8a625511": 1797020427.7773404,
 "5cb69c1b7e3b9ff4": 1797710434.0065837,
@@ -12300,6 +12478,7 @@
 "8a7309b799d031e3": 1797721240.4553869,
 "8a74dda2b9ffca9f": 1797663647.1868145,
 "8a75caa43cf7ca9a": 1797458436.7865338,
+"8a7f2579d284a067": 1797868841.9279833,
 "8a82b8ad8ae3a843": 1797084065.2690916,
 "8a8480965e4f3a1b": 1797319230.4648046,
 "8a8629f9b8f9d3a2": 1797024029.126461,
@@ -13445,6 +13624,7 @@
 "977924e72b5f1731": 1797094854.793751,
 "977a3c0d75e3f082": 1797459022.4353821,
 "977ac4e6af3b9f40": 1796814630.9929504,
+"977b39038aa95b3b": 1797868841.9279833,
 "977c1e6191a63bf9": 1796973632.0120947,
 "977c5f949506f677": 1797273630.3394926,
 "977eb828784fd66e": 1797006031.3366559,
@@ -13880,6 +14060,7 @@
 "9c8e15143169e6e1": 1796992840.408135,
 "9c8f68d9af3b359c": 1797020427.7773404,
 "9c8f6d4b48ccfb46": 1797613241.4924636,
+"9c906cca508cae6d": 1797868841.9279833,
 "9c9268b7209bb04c": 1796715051.0454924,
 "9c9570cd2aebe16b": 1797525033.3737833,
 "9c9a76ab693cb4b4": 1797860450.2655928,
@@ -14207,6 +14388,7 @@
 "a0890da5434aa881": 1797324030.0734901,
 "a08e84b1fc56603f": 1797579644.5181699,
 "a08eb8e4b205a689": 1797861030.9749062,
+"a0951837008fcd8e": 1797868841.9279833,
 "a095ad4d71835f78": 1796758833.5766191,
 "a09aef8348b44b6a": 1797502826.0752504,
 "a09b2129cf1a4aa5": 1796848830.904343,
@@ -14324,6 +14506,7 @@
 "a1da2276191b9027": 1796678431.8324146,
 "a1dc4594b37a565a": 1797373829.8264883,
 "a1dc65f9c77a83de": 1797345029.8813186,
+"a1dfb98904535453": 1797868841.9279833,
 "a1e3ff0c1aa9724b": 1796727030.1583762,
 "a1e70e933220f55b": 1797254433.7928224,
 "a1e7b15468d0af24": 1796738457.5056973,
@@ -14340,6 +14523,7 @@
 "a20d8768ec334d01": 1797513623.77941,
 "a20ef011c973a672": 1797285663.2683806,
 "a21e2a2489b56abe": 1796934034.140579,
+"a21efa4b1fe4f7e1": 1797868841.9279833,
 "a21f67f22aee2e80": 1797418840.4698148,
 "a21fee6771186ff1": 1797840036.3285897,
 "a21fee99c9fb9659": 1797463223.2590683,
@@ -14904,6 +15088,7 @@
 "a87b5cc0db88ce0d": 1797231656.547925,
 "a87c3954a501bbda": 1797521430.6552129,
 "a87de510152c4167": 1797545427.785791,
+"a8802b788391082c": 1797868841.9279833,
 "a881ae80ac78850a": 1797404439.781835,
 "a882cbe677f1c4e3": 1797582635.1186264,
 "a884aad77e4edd0f": 1796736032.124118,
@@ -14995,6 +15180,7 @@
 "a97049383ad90774": 1797371423.3063452,
 "a971626ae4736c2c": 1797286231.7467387,
 "a9777b790d823b1f": 1797246632.0392272,
+"a97a20972c292d8d": 1797868841.9279833,
 "a97c05d4c3ce3edf": 1797843045.7852283,
 "a97cbbeaf139a005": 1797318064.3532126,
 "a980999e81c5994a": 1796767830.6530764,
@@ -16434,6 +16620,7 @@
 "bac7002e1d05b67a": 1797335433.426364,
 "bace1053eb775b9f": 1796909447.373761,
 "bacf231c95ae90b9": 1797492629.657225,
+"bad55c9a50655d05": 1797868841.9279833,
 "badb590c5e335cce": 1797864628.6319125,
 "badc36e4df52ed8e": 1797174053.8154266,
 "bae6417a2edcee60": 1797012643.657461,
@@ -20035,6 +20222,7 @@
 "e65ed9741bb0b49e": 1797577239.231285,
 "e66272362c03cb49": 1796848830.904343,
 "e663d7e89abd23d7": 1796808647.9436684,
+"e66512d7c8ecbdf5": 1797868841.9279833,
 "e667532b203622f5": 1797849035.2282608,
 "e6676571b41b6eb4": 1797087660.8538976,
 "e66a09076185b70e": 1796799662.9077368,
@@ -20050,6 +20238,7 @@
 "e6838ec335f6a7eb": 1797864029.7939143,
 "e687aceb9d54b63a": 1797692442.920455,
 "e68b4a5f529af3ae": 1797265846.571701,
+"e68ba4b80d63e4a2": 1797868841.9279833,
 "e68f15bb2ef59a9d": 1797544848.1080441,
 "e690f45ebca0e04b": 1796996434.9658036,
 "e693c046250ad4db": 1797231656.547925,
@@ -21771,6 +21960,7 @@
 "faa7053cbad295d6": 1797546024.6284711,
 "faa96aa58c4fb444": 1797447663.9913003,
 "faaa1e3f3448ec39": 1796899834.8601847,
+"faaa9406f7c1bad7": 1797868841.9279833,
 "faada677fe7f0fca": 1797355829.304752,
 "faaeeed499c39993": 1796976631.4200075,
 "fab1432828b00913": 1797420630.7891433,
@@ -23027,6 +23217,7 @@
 "0a29184b308c68a7": 1796827834.594965,
 "0a2b9b7a04a9f532": 1797526221.9920628,
 "0a2bcd0d9a3a25e2": 1797404439.781835,
+"0a2e88852abaa2de": 1797868841.9279833,
 "0a2fea4cead80e5b": 1796719833.5090344,
 "0a3106c725a025c9": 1796886072.7461412,
 "0a36489a6ac6c700": 1796987432.667038,
@@ -24093,6 +24284,7 @@
 "190f69527643d2b3": 1797105654.3118606,
 "191b40b1db85a2d7": 1796720458.2791135,
 "192305d1227a0b6a": 1797490837.9723356,
+"19238f86d1863fe4": 1797868841.9279833,
 "193159736c020837": 1797760837.1496809,
 "19332f4f626d9e6c": 1797358822.434988,
 "1935dd646dd6b9c8": 1797231656.547925,
@@ -24652,6 +24844,7 @@
 "206ae6ec30b4ecab": 1796936457.4922035,
 "206ca976c429e7f9": 1797257429.9901893,
 "2071253e9f717692": 1796749258.7494385,
+"2071d1c8256d04e4": 1797868841.9279833,
 "2072659ba4051c31": 1797594647.674239,
 "2074596aa3f4e46c": 1796750430.8079708,
 "207ff3a9da90ea76": 1797854438.9397345,
@@ -25205,6 +25398,7 @@
 "2743f3da33babba5": 1797231656.547925,
 "2744e8ec4b3198b5": 1797498626.8388789,
 "274957a6c0f8bf2a": 1797024029.126461,
+"274ce8da3826bcf1": 1797868841.9279833,
 "274ddeb169052623": 1796799662.9077368,
 "2750623c6c54aab6": 1797429024.1667366,
 "27585536424aeba6": 1797613830.0540385,
@@ -28639,6 +28833,7 @@
 "535e88a9cb91aae2": 1796765461.6115704,
 "535ec94b4d065d57": 1796823631.1157234,
 "5363bbe46a48992a": 1797406230.3846087,
+"5363e4dcf93a8b49": 1797868841.9279833,
 "536417b3545f7260": 1797714041.2808807,
 "5364725d24c5f6c2": 1797318064.3532126,
 "536aba283c1e4a85": 1797426040.8756485,
@@ -29150,6 +29345,7 @@
 "5a0acc781a27bf0b": 1797288630.1703038,
 "5a0b6f21a687275a": 1797606042.6910658,
 "5a0ce0389ad4a73d": 1796920833.3004715,
+"5a0e16ab014e3424": 1797868841.9279833,
 "5a0ed770d0865674": 1797531023.455844,
 "5a0efa7d45e205e5": 1797867642.537176,
 "5a105a2213db3433": 1797281443.585453,
@@ -29801,6 +29997,7 @@
 "62f75521f7940a49": 1796738457.5056973,
 "62fa256eb76a92bc": 1796917833.5414839,
 "62fe44839d2a8912": 1796937035.9115314,
+"62fed86ee688b3a2": 1797868841.9279833,
 "62ffe0f187b68f19": 1796986864.55977,
 "6300406a1c1d268c": 1797098458.9488103,
 "63006ec24db450bc": 1797349821.4333353,
@@ -32345,6 +32542,7 @@
 "842f194a2f665f16": 1796907033.462242,
 "84315ebc7e7664c0": 1796727030.1583762,
 "84326379c675ca0a": 1797431433.4137466,
+"8437281a374ea651": 1797868841.9279833,
 "843b05f6a9349ee8": 1797854438.9397345,
 "843c3cdf84f6f062": 1797836441.7791197,
 "843d3c2b483fb277": 1797626425.916448,
@@ -32890,6 +33088,7 @@
 "8b17c534a3b7acc7": 1797339641.83242,
 "8b18ff2c69f5a01a": 1797009630.8036969,
 "8b1a04efc680b8cf": 1797513023.1929324,
+"8b1bcc13fb55a40a": 1797868841.9279833,
 "8b1ce72256006254": 1796839832.9530032,
 "8b1d36b4497b97bc": 1797319230.4648046,
 "8b1d679c3d756646": 1796799662.9077368,
@@ -34258,6 +34457,7 @@
 "9e0a3e065a8c927b": 1797548435.281667,
 "9e0e8d8d7b977ea1": 1797490837.9723356,
 "9e16e132f37e472e": 1796676036.0232148,
+"9e170a60dbc52d24": 1797868841.9279833,
 "9e17943614b2f188": 1797493234.914059,
 "9e1a7ff8868c6932": 1797549023.89711,
 "9e229c9b313df419": 1797404439.781835,
@@ -35053,6 +35253,7 @@
 "a883c6f9d061efe8": 1796738457.5056973,
 "a885e18c53548522": 1797320439.7136102,
 "a887c60175fda5ac": 1796713255.862079,
+"a889216489e143e3": 1797868841.9279833,
 "a88abb9b2b597dcb": 1797717641.8910635,
 "a88ae71621fbb45d": 1797318064.3532126,
 "a895eb46b0f1a931": 1797515426.4762836,
@@ -35189,6 +35390,7 @@
 "aa478210d1e996cc": 1797598226.1580956,
 "aa4ea0895d812f00": 1797837626.289037,
 "aa4ea5f0fffb1eb0": 1797231656.547925,
+"aa4f886d60cd1b65": 1797868841.9279833,
 "aa5051ce0b755c5a": 1797577239.231285,
 "aa543e5b89ca4014": 1796672138.8031344,
 "aa5447df8643c32c": 1797585029.3876991,
@@ -36155,6 +36357,7 @@
 "b65e99cd1d29062b": 1797577830.3808632,
 "b65fe77d5570b1a0": 1797256233.9722557,
 "b66059bdf9a3688c": 1797330630.091445,
+"b661dc556bfff555": 1797868841.9279833,
 "b6641e650553a013": 1797544247.1479797,
 "b66446c5d6ab8eee": 1797025231.6357794,
 "b66cc24b178332e8": 1797851429.8666677,
@@ -37471,6 +37674,7 @@
 "c7d012d271b03aef": 1797577239.231285,
 "c7d1aa74748a23b4": 1797760837.1496809,
 "c7d5c42f0aaf93cd": 1797345029.8813186,
+"c7d764a9cba10f75": 1797868841.9279833,
 "c7e1669425fdafb0": 1796674836.890548,
 "c7e1d57a9cb60cad": 1796828463.7471297,
 "c7e38e496fcfb7b9": 1797504022.5964918,
@@ -38771,6 +38975,7 @@
 "d8f4c120748ec156": 1796679633.014539,
 "d8f4f71057adafaa": 1796973632.0120947,
 "d8f8c0e09491ac11": 1796905243.3716645,
+"d90080d8c63e300f": 1797868841.9279833,
 "d90163d01833771d": 1796813431.3259065,
 "d90e9c6c32f0f636": 1797412226.4593287,
 "d9196177ad4d121f": 1797490837.9723356,
@@ -41683,6 +41888,7 @@
 "fdb7011f56df4ee5": 1797256233.9722557,
 "fdbbe7d2366dc76c": 1797838253.4902098,
 "fdc60a053de79f1d": 1797595241.1761203,
+"fdc7b853a31eaba4": 1797868841.9279833,
 "fdc8116dd2454aa6": 1797436840.3856533,
 "fdc8dc110d808b57": 1797174053.8154266,
 "fdcb761340e2777d": 1797435032.811137,
