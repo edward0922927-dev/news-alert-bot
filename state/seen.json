@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1797976976.645705,
+"ai_last_review": 1797978658.2118115,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 7,
-"ok": true,
-"t": "12-21 19:31"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,209 +531,18 @@
 "n": 21,
 "ok": false,
 "t": "12-22 22:02"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 18,
+"ok": true,
+"t": "12-22 22:30"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVkFpYzVyVkF1cmVXajhMTGdXTUlWU3RFZWVRT1ZUVW5IQ1ZPQVc1QzBSZloxR0VEazNuUElDbXdhaXRJQUhFeEtlc0o1QTZ3a0lFRG4tSnBKR0FrSXNvSk1GVmVYNU5DWUhiMzNyWjJDNGJIOWJRU1NIUlVNVDNIX0tFSllJUW1YWGozVy1HWFhBemg4UlFPMHQ3emd1LXZyLW9rdUNMUlpXRUFJcGpZ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "NYC\u2019s Delivery-Driver Deactivation Law Put on Hold by Judge &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "NYC\u2019s Delivery-Driver Deactivation Law Put on Hold by Judge - Bloomberg.com",
-"ts": 1797963908,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bitcoin Magazine",
-"summary": "&#9654; Bitcoin Magazine Lyn Alden &amp; Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world. This post Lyn Alden &amp; Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post",
-"tags": [
-"BTC"
-],
-"title": "Lyn Alden & Nic Carter Debate the Future of Satoshi\u2019s Coins, Bitcoin\u2019s Post-Quantum Roadmap",
-"ts": 1797973862,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Anthropic\u2019s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Anthropic\u2019s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit - Bloomberg.com",
-"ts": 1797974161,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-5101230",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
-"ts": 1797976459,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1QwcjRBSnFURUhxb29JRmNjZFgzazNENGw1VlpLaWEteWRsYW9fTl85RUROWERHV3ROX2V5clM0SzJDRlRMQ21zTERkejZ5aml3dXFySkUzNU40aElLZmdaaENiM29HbzhvSVNsTzl1ZWdLY3JrdFRrNlVzRGNBTWNKZnE3U0hCYXhkeExCVy00bDMtbmtnSk5qVEplMWNQbmQ0LTJoLXpuMFRfWnVyb20tQzdMczQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Crypto \u4e3b\u6d41\u5a92\u9ad4",
-"summary": "Brian Armstrong\u2019s \u2018Hard Truth\u2019 About Crypto Doesn\u2019t Go Down Easy &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Brian Armstrong\u2019s \u2018Hard Truth\u2019 About Crypto Doesn\u2019t Go Down Easy - Bloomberg.com",
-"ts": 1797976802,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685973-ecolab-reaches-texas-settlement-over-produce-treatment-agrees-to-nationwide-marketing-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Ecolab reaches Texas settlement over produce treatment, agrees to nationwide marketing changes",
-"ts": 1797976991,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685972-bridgewater-bancshares-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Bridgewater Bancshares sets new $30M stock buyback plan",
-"ts": 1797977034,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685974-trident-announces-massive-100-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Trident announces massive 100-for-1 share consolidation",
-"ts": 1797977205,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "Bitcoin Magazine",
-"summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic\u2019s Claude-written cryptography notes. This post Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses first appe",
-"tags": [
-"BTC"
-],
-"title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses",
-"ts": 1797977475,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685976-boeings-sikorsky-unit-wins-913m-us-special-operations-logistics-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Boeing's Sikorsky unit wins $913M U.S. special operations logistics contract",
-"ts": 1797977523,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkZ0QUZRa1AySFJaekxCVF92d0ZzTU9PLVV3Q2dXWUx4YjhCZlltU1RCTks3WWYwaUVsc2FwOUtMa1ExcWFYTlFyVGtJZE1ZNmYxOVdhNkRSSk9Za3hsajQ3TExEVHV2VGxFdlo4Q2I0dDlIaVhGc1RSVnJWd3FDWUNpT3I4QVR3bXBRdWJhWFFNWDQ4MFlIM1VhLUVBdmtiMVRVcng4RjV6dnBESW1B?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Australia's Coles sees higher first-half supermarkets earnings &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Australia's Coles sees higher first-half supermarkets earnings - Reuters",
-"ts": 1797977623,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685975-enlivex-stock-sheds-on-1-for-5-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Enlivex stock sheds on 1-for-5 reverse share split",
-"ts": 1797977635,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely",
-"sent": "\ud83d\udcc9",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low.",
-"tags": [],
-"title": "METR Warns Anthropic AI Could Misbehave More Severely",
-"ts": 1797977702,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4685978-lockheed-martin-wins-193m-contract-modification-for-f-35-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Lockheed Martin wins $193M contract modification for F-35 upgrades",
-"ts": 1797977817,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them.",
-"tags": [],
-"title": "Anthropic Brings 3D Design and Simulation to Claude",
-"ts": 1797977820,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -752,7 +552,7 @@
 "pct24+": "2026-12-17T17:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-22T20:00"
+"last_date": "2026-12-22T21:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -765,7 +565,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-22T20:00"
+"last_date": "2026-12-22T21:00"
 },
 "FNG": {
 "cool": {
@@ -795,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-22T20:00"
+"last_date": "2026-12-22T21:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-22T20:00"
+"last_date": "2026-12-22T21:00"
 },
 "UST10Y": {
 "cool": {
@@ -832,9 +632,9 @@
 },
 "last_date": "2026-12-21"
 },
-"_last_check": 1797974443.1040046
+"_last_check": 1797978651.0544763
 },
-"last_run": 1797978039.4706817,
+"last_run": 1797978660.3881817,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -5028,7 +4828,6 @@
 "3012c5ce600dcc95": 1797688837.9557574,
 "3018af5d9b915b80": 1797836441.7791197,
 "302166702a16d9a2": 1797170453.3075738,
-"302253483908bbff": 1796769044.6440463,
 "3024148cd4476db8": 1797328225.6464608,
 "302a693ba7ec7948": 1797840628.4492104,
 "302b0eed9c452da1": 1796832058.3016367,
@@ -6442,6 +6241,7 @@
 "40700798fcfdc42f": 1797721240.4553869,
 "4070978ceb2180fc": 1797847834.4797823,
 "40715c44b44fa6cc": 1797525033.3737833,
+"40716e77db42d172": 1797978638.878596,
 "4072fc699298df3b": 1797280245.5474994,
 "40750422b2024233": 1797796852.078569,
 "4075a04aed7fc8ac": 1796901644.6608243,
@@ -7755,6 +7555,7 @@
 "4f847cfcbcc9287b": 1796979659.5025032,
 "4f85fa662d007509": 1797589831.7196145,
 "4f8d4788cde0dd50": 1797424829.0323288,
+"4f9006bebb068829": 1797978638.878596,
 "4f96491c9884a8f1": 1797492027.2086651,
 "4f9944dba7ebec5c": 1796855455.4526944,
 "4f997b6b88e72178": 1797371423.3063452,
@@ -9695,7 +9496,6 @@
 "65692561b08f4588": 1797490837.9723356,
 "656dbcc6d88abe55": 1797670840.0786483,
 "656f1a96e2d7c8a9": 1796983258.025056,
-"657193a5a5d6b5d4": 1796769044.6440463,
 "6576565084f29609": 1796886072.7461412,
 "6577a2b810f54b16": 1797234032.6924095,
 "6578073e39566b1e": 1796910630.131996,
@@ -9986,7 +9786,6 @@
 "68c0b42f07a06e56": 1797621648.8602757,
 "68c0f730336f4932": 1797599448.2854507,
 "68c19fa48450a53d": 1797372035.4261818,
-"68c6b960b02fd4e2": 1796769044.6440463,
 "68c9d9ae24a4099d": 1797412836.6306734,
 "68ccdb957500636a": 1797362430.8993044,
 "68cfce0b4cfc84d9": 1796934034.140579,
@@ -10750,7 +10549,6 @@
 "71b405a549eff5c8": 1797874233.649963,
 "71b91b938f9d1db2": 1797408628.2218575,
 "71b93e6a8e09bdde": 1797268830.1429148,
-"71b9462fef0c1de2": 1796769044.6440463,
 "71bbcfb55aad7863": 1797269443.3746488,
 "71bea84c0eb7cbf8": 1797717641.8910635,
 "71bf12e26c7c6c9a": 1797331223.3114696,
@@ -10818,6 +10616,7 @@
 "72779e2777c23597": 1797231656.547925,
 "727882ba3e544b88": 1797525033.3737833,
 "727aea75b57f21c6": 1796806856.009292,
+"727c61e37500ef4b": 1797978638.878596,
 "727eedb6bef8accb": 1797609640.0372713,
 "727fd25bf737411b": 1797425422.135078,
 "7285a1b19e8873ad": 1796887232.8663511,
@@ -16817,7 +16616,6 @@
 "b6c8bd38419c962f": 1797004857.042681,
 "b6d09252a1b9b420": 1797277239.7925053,
 "b6e657dd6f314945": 1796826031.0033545,
-"b6ec1e6acc60d0ee": 1796769044.6440463,
 "b6ef67f287186f87": 1797525623.7661653,
 "b6f3c1b8b5110f6d": 1797808247.5694308,
 "b6fd2c2bc3247e33": 1797597037.858241,
@@ -16893,7 +16691,6 @@
 "b7c6451de338ea9c": 1797404439.781835,
 "b7c82e8ec6bffe58": 1797407422.114469,
 "b7ca5da79d16df54": 1796974248.256358,
-"b7cd5287692458cb": 1796769044.6440463,
 "b7ce89c6d8f99cf4": 1797882026.9335864,
 "b7d95294c0fbf4c2": 1797892232.9541721,
 "b7d990f7ca435795": 1796814630.9929504,
@@ -18520,7 +18317,6 @@
 "cad993c997e55250": 1797609037.4639475,
 "cadf01ac99c063c0": 1797585029.3876991,
 "cae0b218bdf68200": 1797577830.3808632,
-"cae1e4ffff21322b": 1796769044.6440463,
 "cae53acd622f7822": 1797460833.0087576,
 "caf0326fd60efd09": 1797885630.0653677,
 "caf0fdc5dfd294b3": 1796972462.1041586,
@@ -20238,7 +20034,6 @@
 "dfaf9cf0b32418c4": 1797502226.8887348,
 "dfba59b3d8c466c4": 1797622231.9980326,
 "dfbab15f78bad981": 1797370877.853157,
-"dfc0e1ab71c68cac": 1796769044.6440463,
 "dfc14cdcc8a77baa": 1797439824.591638,
 "dfc157a96f290a29": 1796902831.1985817,
 "dfc325d658bbf6fd": 1797924633.2191513,
@@ -22396,7 +22191,6 @@
 "f878d377d7617e69": 1797278454.8980634,
 "f87f7cc650a15733": 1797578448.6697843,
 "f87fb1cc99a36fc6": 1797520222.3949249,
-"f88512f6ab5729d4": 1796769044.6440463,
 "f8894e3a849f3811": 1797954027.1999846,
 "f88c6077e0b74c9c": 1797358221.6718276,
 "f88f3fef3e53cf26": 1796917833.5414839,
@@ -22958,7 +22752,6 @@
 "ff41aca21a256c5d": 1797352231.5000377,
 "ff47e1bd755efbf6": 1797452422.364632,
 "ff578fdf36e0319c": 1797601828.1878097,
-"ff5c918c9e7d5d40": 1796769044.6440463,
 "ff5eb63b960981e7": 1797404439.781835,
 "ff5fde4b62d27d16": 1797851429.8666677,
 "ff61d396817206d9": 1797757240.5014458,
@@ -29001,7 +28794,6 @@
 "4c06a3924588c991": 1797577239.231285,
 "4c06a601b0e1dafb": 1797630624.829034,
 "4c0faaca17189c5d": 1797076853.186268,
-"4c12727944fc2f91": 1796769044.6440463,
 "4c196a17a5baee89": 1796886072.7461412,
 "4c1b333d7cfad993": 1796835664.828179,
 "4c1b5e1952c50745": 1797069663.827186,
@@ -30086,6 +29878,7 @@
 "59fb859ead52a2d7": 1797800439.3300905,
 "59fd308df513a26c": 1797279034.2881894,
 "59fee7ecedc53063": 1796799662.9077368,
+"5a04ec341bd9327c": 1797978638.878596,
 "5a05c78aaec60fa5": 1797868228.2236671,
 "5a05d30b15d89c71": 1797009630.8036969,
 "5a0acc781a27bf0b": 1797288630.1703038,
@@ -30577,7 +30370,6 @@
 "6062864432eb856b": 1797839430.161771,
 "60691fbdbc0c88b9": 1797890452.3862152,
 "606a3363c064efa6": 1797287447.9524736,
-"6070e8a576a3cd66": 1796769044.6440463,
 "6073fddbcbec11dd": 1797534034.5364542,
 "6079e56682041322": 1796827834.594965,
 "608d1311e35e3607": 1797145256.1147046,
@@ -30962,7 +30754,6 @@
 "658e851140d55f64": 1797413436.0547647,
 "658fc1672e988596": 1797886228.9389899,
 "6593c0362eccfd7c": 1797443426.6204576,
-"6599871c04ee45bf": 1796769044.6440463,
 "659d0cfd4e99d498": 1797525033.3737833,
 "65a096c562685dab": 1797932424.693327,
 "65a7a80d85d9ff15": 1796836834.508265,
@@ -31540,7 +31331,6 @@
 "6d20a63da463c128": 1797936030.3489642,
 "6d25c9ddd290bd8e": 1797404439.781835,
 "6d2eb56f651d2358": 1797616838.9400475,
-"6d3022a34bd5d6fe": 1796769044.6440463,
 "6d34bbaa5bd24747": 1797492027.2086651,
 "6d3525212003e548": 1796840435.0594296,
 "6d380b46bd08f44f": 1797522633.901447,
@@ -32056,7 +31846,6 @@
 "73e3ae7b1fb40255": 1796852428.3491244,
 "73e541eebad85471": 1796973632.0120947,
 "73e8e1b974e1a6f2": 1797262247.6645103,
-"73e9569bbf1878cf": 1796769044.6440463,
 "73e9d8b4d93be60d": 1797942635.3346589,
 "73ea6554581e29ec": 1797922844.167686,
 "73eb1078e0ed89c2": 1797355229.3121717,
@@ -34946,7 +34735,6 @@
 "98a38d8103f8eea2": 1796911263.238418,
 "98a852876327726f": 1796844651.255237,
 "98ad7ba5b39657ca": 1796799662.9077368,
-"98ae4efbaad72cbc": 1796769044.6440463,
 "98afaae51b319310": 1797927029.58336,
 "98b625962290e6cc": 1797610839.5713212,
 "98ba874adf125d21": 1797516052.9071076,
@@ -36245,7 +36033,6 @@
 "a92ca4cf912dc1fd": 1797848449.8327298,
 "a92f9bd7cbf56275": 1797497425.787506,
 "a92fa9b5dd75bcb2": 1796886072.7461412,
-"a9304e9b77c575c9": 1796769044.6440463,
 "a935930e6e8b07fc": 1797800439.3300905,
 "a93788a7eed0f74c": 1797076853.186268,
 "a941a84c8f9c65a9": 1797404439.781835,
@@ -37090,7 +36877,6 @@
 "b39616619d7c8459": 1797447026.3477473,
 "b3961f6751afb93e": 1797022856.4847367,
 "b39b830f919a27aa": 1796895629.3860557,
-"b3a94e9c7dc94684": 1796769044.6440463,
 "b3a97166916b311c": 1797885032.8852875,
 "b3ad49b031009c27": 1797445225.234768,
 "b3ade682640a531d": 1797252638.0411878,
@@ -38356,6 +38142,7 @@
 "c426d47f3c3c1775": 1797888025.4003127,
 "c42a69f3313bceff": 1797846626.396128,
 "c42b7c86c23261d9": 1796929263.8109832,
+"c42bfe2c8142743d": 1797978638.878596,
 "c42ecb28580a189d": 1797628829.1578903,
 "c42f59c17195f2e3": 1797589831.7196145,
 "c432680f5f7b1cdb": 1796799662.9077368,
@@ -38606,6 +38393,7 @@
 "c7469252f58cf19f": 1797883833.5226905,
 "c74d29891620474d": 1797490837.9723356,
 "c7570ed5a450fde0": 1797405630.405042,
+"c757ba3ea0b869aa": 1797978638.878596,
 "c75b27b6eb0fbe73": 1796805047.524042,
 "c75cd87fcd01a9b8": 1797490837.9723356,
 "c761f14c61abf727": 1797896425.0295818,
@@ -41784,7 +41572,6 @@
 "efc63fd07dc43ca3": 1797965428.6536255,
 "efcae0c28f268c18": 1797012059.3827262,
 "efcfd6e9f0e3f71f": 1797318064.3532126,
-"efd74e7ef212b613": 1796769044.6440463,
 "efd79b9a6de9f707": 1797613241.4924636,
 "efd84455b3f40a91": 1797202854.0574136,
 "efd97eead5ac75de": 1796917833.5414839,
