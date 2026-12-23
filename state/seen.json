@@ -542,7 +542,64 @@
 "t": "12-23 22:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXFfNUE2ZlFxQUREQVR6bVJfTzlHSEhLMWhDQWJDUHRCWWo0M0pCNmV4ZEFBZlZYWF9PUjdPUzRuWUpqRUZuTm9CZGt1VXBHa3N0bnR1UGxkOTBlbnIzUE1WRjVlVFJRbnI1ZVVZX3d3QjdiUGdjS3Z2ZUk5Y0VWX1loTXpqR3dkbEwzc0M1cUVfQmV3UEJGZFBtcVBiUWpGZWZCbjQwUkhteUlXcXJhXzFzVXI?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg",
+"summary": "KKR\u2019s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "KKR\u2019s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny - Bloomberg.com",
+"ts": 1798055077,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "SK Hynix says it will invest $10 billion in AI, semiconductors &nbsp;&nbsp; Reuters",
+"tags": [
+"000660"
+],
+"title": "SK Hynix says it will invest $10 billion in AI, semiconductors - Reuters",
+"ts": 1798066217,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4686507-elon-musk-neuralink-completes-first-brain-implant-pivotal-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [
+"TSLA"
+],
+"title": "Elon Musk's Neuralink completes first brain implant in pivotal trial",
+"ts": 1798066529,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4686509-lodestar-metals-announces-1-for-5-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Lodestar Metals announces 1-for-5 reverse stock split",
+"ts": 1798066542,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +691,7 @@
 },
 "_last_check": 1798065062.8755558
 },
-"last_run": 1798066245.9113007,
+"last_run": 1798066853.2115123,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1177,6 +1234,7 @@
 "05956fd0f96959ba": 1797663647.1868145,
 "0595ad3b540e4a59": 1797145256.1147046,
 "059704754524b45f": 1797242456.397817,
+"0597eda562e1ac95": 1798066841.2846072,
 "059b4afa44c8944d": 1797688837.9557574,
 "059d77b880c732b2": 1798041648.332043,
 "05a23bf6fb960461": 1797318064.3532126,
@@ -6210,6 +6268,7 @@
 "405bac9115be5598": 1797808247.5694308,
 "40650d43c291358e": 1797800439.3300905,
 "406a2118f2cae649": 1797753641.774689,
+"406bacd54289794f": 1798066841.2846072,
 "406ed2216dabb4bd": 1797622231.9980326,
 "406f5890528386de": 1797976854.621159,
 "406f70927e3eff20": 1797084065.2690916,
@@ -10125,6 +10184,7 @@
 "6c9b268fecd66eb4": 1797950445.2632585,
 "6c9b952e8be63eac": 1797577239.231285,
 "6c9f8d792909374f": 1797232834.269056,
+"6ca11354a52a5c90": 1798066841.2846072,
 "6ca96fd5d9c2858d": 1797577239.231285,
 "6caca1ab2c697eb5": 1797003629.8684168,
 "6cb3411f204086a8": 1797080457.5625696,
@@ -11097,6 +11157,7 @@
 "77a320045429f18d": 1797231656.547925,
 "77a3a1eb00ce5794": 1797592228.352476,
 "77a6208e31ae86fb": 1797943824.2477167,
+"77a69709860628ef": 1798066841.2846072,
 "77a7656e16163c77": 1798013427.8222632,
 "77a8b4e9e3f33ab2": 1797523823.804189,
 "77aa381ad5528a30": 1797254433.7928224,
@@ -14258,6 +14319,7 @@
 "9b9cc49a40deb686": 1797717641.8910635,
 "9ba2f43a5de56d2c": 1797441622.0299997,
 "9ba31e64b30c3c94": 1797609037.4639475,
+"9ba569da7bbd3584": 1798066841.2846072,
 "9ba8ed2d0191e63d": 1797717641.8910635,
 "9bab5ab63d2ace57": 1797537644.626023,
 "9baf3be507b807c7": 1796886072.7461412,
@@ -17955,6 +18017,7 @@
 "c64c5add6b42a060": 1797528631.3600206,
 "c64c769cb4517c2c": 1797614424.6911886,
 "c64d7e3ca11939b7": 1797957033.7368064,
+"c64e196b424e8a87": 1798066841.2846072,
 "c64fee92dd633c7e": 1797522022.8058028,
 "c6517799bb04fe75": 1797255046.7391245,
 "c651a80d1f4aa3e5": 1797462625.368104,
@@ -18258,6 +18321,7 @@
 "c9a2fea142fbd281": 1797530443.4009354,
 "c9a310a2972abc75": 1797319845.1178088,
 "c9a741befaf2b8fb": 1796894430.679745,
+"c9a7957ec2c345ca": 1798066841.2846072,
 "c9aaa1999651ec96": 1796938247.2121308,
 "c9abf61f5bb77702": 1797632426.4336402,
 "c9afcbb2fa0ba583": 1797145256.1147046,
@@ -30748,6 +30812,7 @@
 "64112431cf36c5ab": 1797957033.7368064,
 "641447f564a31a75": 1798062030.3317256,
 "641adb9f00b7c64d": 1798034441.2381752,
+"641d9ead07656e83": 1798066841.2846072,
 "642041d8cba02ec3": 1797192051.0513616,
 "642178f6d5430684": 1797246069.5711234,
 "64236a43dd842b88": 1797506425.415504,
@@ -32654,6 +32719,7 @@
 "7c0b08c2b2e9ef88": 1797577239.231285,
 "7c0b4587bc52782c": 1797922844.167686,
 "7c116d5c38c5b504": 1798038629.0586634,
+"7c154ed66190adfb": 1798066841.2846072,
 "7c15bd4d511f8645": 1797934246.4352252,
 "7c1ab32129885b16": 1797838253.4902098,
 "7c1cbb2ed3ee3729": 1797696034.8693087,
@@ -34352,6 +34418,7 @@
 "918a07ecde4b44f1": 1797537644.626023,
 "918bec4bf99bb471": 1797058862.6832778,
 "918beefb61fb53cc": 1797510641.419377,
+"918e27e9f61ee15d": 1798066841.2846072,
 "9192e7fe0e1014fd": 1797593436.0349333,
 "9194ebf9ee2e19c5": 1797415828.807506,
 "91995210d5915763": 1796895629.3860557,
@@ -38471,6 +38538,7 @@
 "c670b47a52c795f1": 1797710434.0065837,
 "c67111a812f864a3": 1796911263.238418,
 "c672f06e7148f151": 1797615626.0371714,
+"c675d844b2c40d9b": 1798066841.2846072,
 "c67b279c08bd3476": 1797526221.9920628,
 "c680bdd6505c30e9": 1798010428.2761648,
 "c68661d6ffdfb7de": 1797318064.3532126,
@@ -42606,6 +42674,7 @@
 "fab5918e858527c7": 1796886072.7461412,
 "fab67d015e5c5bb2": 1796892029.2329621,
 "fab9ffa736157213": 1797507037.9204836,
+"fabad1a62f4ac951": 1798066841.2846072,
 "fabd9d70acb1976c": 1797372622.1586823,
 "fac58a4261226294": 1797340235.787315,
 "facf36bf66e28bcd": 1797352231.5000377,
