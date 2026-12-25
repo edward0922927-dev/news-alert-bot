@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798231245.8136857,
+"ai_last_review": 1798232454.2787812,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 18,
-"ok": true,
-"t": "12-24 15:50"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,23 +531,18 @@
 "n": 1,
 "ok": true,
 "t": "12-25 20:40"
-}
-],
-"ai_queue": [
+},
 {
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzVfX0R6RXlqTGdWWXJ2WkNCZ2xCUXN5anRYbzhKNnFfN2tWY3FYdGo5eVRUQVlaV3E0bzhfanExZURxd0tpMHFfSnJYQmJWbThDcWtGN3FrTGJaM2RkWWRhRzFXRE5GX2NhMWRxa0FYVEl1YUVObWgxYml5TDBQNFNLZjNIVTFBQlE?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "All Risk-regulation Insights &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "All Risk-regulation Insights - Bloomberg.com",
-"ts": 1798215399,
-"unmatched": false
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 1,
+"ok": true,
+"t": "12-25 21:00"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -648,7 +634,7 @@
 },
 "_last_check": 1798229451.8372142
 },
-"last_run": 1798231837.0186272,
+"last_run": 1798232454.278787,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2167,6 +2153,7 @@
 "10e6a697b36f0bcb": 1797939626.876208,
 "10eafe480dcce285": 1797442827.3053904,
 "10eb0cbcbdb9536c": 1797250230.9048307,
+"10f014e9cc7de5fe": 1798232438.965908,
 "10f1984b92714e6c": 1797435032.811137,
 "10f2072e25f9f130": 1798150225.245675,
 "10f2999c4a02bde0": 1797202854.0574136,
@@ -15315,6 +15302,7 @@
 "a6bfff3eb1c56379": 1798108829.7733793,
 "a6c41010bd95f507": 1797516630.8007977,
 "a6cde65008bca814": 1798131641.713085,
+"a6cfd71d2f761449": 1798232438.965908,
 "a6d2ebc14331b341": 1797076853.186268,
 "a6d4771cb6b85230": 1797318064.3532126,
 "a6d818b864f161a0": 1797837626.289037,
@@ -42814,6 +42802,7 @@
 "fdbb74559c8b4cdd": 1798026626.496379,
 "fdbbe7d2366dc76c": 1797838253.4902098,
 "fdbd5e1e4e23293d": 1798183226.141851,
+"fdbe80a007c10016": 1798232438.965908,
 "fdbe8bbe08006dad": 1797937830.777657,
 "fdc60a053de79f1d": 1797595241.1761203,
 "fdc7b853a31eaba4": 1797868841.9279833,
