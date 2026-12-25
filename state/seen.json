@@ -542,7 +542,36 @@
 "t": "12-25 12:30"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZCN1NqY3Vvd0tyX3h2UC1XN0M5aU96aW02TkdSTDhaOFVuNTZ3SHpObHlQalRFWUZQczRBcHFtMTJyaGlBMk5xRlowMjFaMUVJRl8wb0hIWmlmZ0NnSTJuZUtrUDNkZU1lcUZIdjVPd181T1FYUzRMZkNYMktKcjBiX1l6dC1lbDlR?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Chips bill, Nike and holiday 'wellness' shopping - Reuters &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Chips bill, Nike and holiday 'wellness' shopping - Reuters - Reuters",
+"ts": 1798187280,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US banking regulator must set aside enough money to cover a year&#039;s expenses.\u2026 Read the full story on CryptoSlate Understand t",
+"tags": [
+"USDT"
+],
+"title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+"ts": 1798201846,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +663,7 @@
 },
 "_last_check": 1798201847.0139751
 },
-"last_run": 1798201854.70004,
+"last_run": 1798202433.3512113,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1377,6 +1406,7 @@
 "0798f24fc95710ac": 1797837626.289037,
 "079a241787df6f12": 1797924633.2191513,
 "079ade05d119f81f": 1797663647.1868145,
+"079bae56ce9db7db": 1798202423.898445,
 "079f009a1ed0fd6d": 1797836441.7791197,
 "07a3a7fe507c1d02": 1797457821.0790431,
 "07a7c044a51ec0d6": 1797891030.7212358,
@@ -3390,6 +3420,7 @@
 "1f4784cbb78733f7": 1797378622.0652246,
 "1f489548fcaf3ab4": 1797254433.7928224,
 "1f48ff4418e95bf5": 1797259832.326258,
+"1f559c1a1b910a3a": 1798202423.898445,
 "1f5612dfe4ae5dd1": 1797597626.4294024,
 "1f5c1f0ee8668873": 1798182040.220344,
 "1f5ef3f7aa6a5fd7": 1797846626.396128,
@@ -17158,6 +17189,7 @@
 "b9258b0146d01a0b": 1797838253.4902098,
 "b92d80d06c4fe3e9": 1797867031.397663,
 "b9320557067fb8d4": 1798139424.324884,
+"b932d79ddfdb1f59": 1798202423.898445,
 "b934f3f549e2e050": 1798200048.449033,
 "b938cb44592b13d1": 1798146630.0403512,
 "b944590867ebb262": 1798050635.722444,
@@ -19119,6 +19151,7 @@
 "cfba31394db070e0": 1797499224.223172,
 "cfc0f114eafdede1": 1797614424.6911886,
 "cfc0fb77021a8650": 1797448827.5494058,
+"cfc30556f9fbdb17": 1798202423.898445,
 "cfd80324daff699c": 1797858038.662297,
 "cfdb7aa69246fa2c": 1797615626.0371714,
 "cfdfa808edf1d186": 1797928235.3544447,
@@ -22257,6 +22290,7 @@
 "f3ce2dc6d3104e41": 1797257429.9901893,
 "f3cee4c6d451041e": 1798095655.51992,
 "f3d0f0b485a1e122": 1797717641.8910635,
+"f3d1664b43c1aa3b": 1798202423.898445,
 "f3d3633ee66188f1": 1797427227.2255545,
 "f3d7d19f17be8024": 1798099242.288421,
 "f3dbf5e9c8831f5e": 1798009243.172349,
@@ -23651,6 +23685,7 @@
 "0363dd3398ef024c": 1798037429.6008859,
 "0364f5de6f0b7c2a": 1797490837.9723356,
 "03651884161bbf7d": 1797462059.1309764,
+"0366bd20c4a1381d": 1798202423.898445,
 "0367a20a3f3fae0f": 1797864628.6319125,
 "0367b70d0938f2d7": 1798033226.8218796,
 "036bcd43541427a8": 1797231656.547925,
@@ -24401,6 +24436,7 @@
 "0d1ff63ab724b426": 1797630624.829034,
 "0d243ffc5b9ec39d": 1797372035.4261818,
 "0d24c0f0dbfc38de": 1798185026.972157,
+"0d2fb343b8b10bd1": 1798202423.898445,
 "0d311714090ff4c1": 1797007235.2616415,
 "0d31655ce511a162": 1798047040.6154501,
 "0d342ed10190e90f": 1797420029.3690684,
@@ -26005,6 +26041,7 @@
 "21d11fcdcb40ab6c": 1797853827.5208967,
 "21d207de607402f2": 1798127430.3480904,
 "21d21d4a82d6f2a1": 1797342023.5619671,
+"21db8993eacf7d71": 1798202423.898445,
 "21e0c7e0b989133e": 1797548435.281667,
 "21e397e604f6d5de": 1797889826.6627955,
 "21e71708b665ecda": 1798182040.220344,
@@ -32870,6 +32907,7 @@
 "785826f71fdcdf2d": 1797681640.4626672,
 "785cda2232936736": 1797405029.1902199,
 "785fa4d42392a4f5": 1797331823.938254,
+"786093fa165a77c0": 1798202423.898445,
 "78610d53ec0779ea": 1797858628.067161,
 "78669a22f0713cc1": 1798197628.979271,
 "786d715a99645cae": 1798037429.6008859,
@@ -38474,6 +38512,7 @@
 "bf8f4faaccd579bb": 1797976854.621159,
 "bf9546de848b6870": 1797357649.3914852,
 "bf95fe32a1f390f1": 1797617425.453755,
+"bf985b809cc5c3ee": 1798202423.898445,
 "bf9a70359d8b3d04": 1797490837.9723356,
 "bfa223dc4cb5775f": 1798096828.5176032,
 "bfa74bbbdbc50d86": 1797888025.4003127,
