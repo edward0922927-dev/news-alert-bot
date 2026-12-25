@@ -542,7 +542,34 @@
 "t": "12-25 12:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u878d\u8cc7",
+"summary": "China's central bank vows to maintain financial market stability &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "China's central bank vows to maintain financial market stability - Reuters",
+"ts": 1798196780,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gdjg2dXJja2VrUUo4Z2VDM2k5QWRyT0FveUpTaGZpNkZqY2NyN0ZuN1Jwck94TVFpSGlNQ0FyUk5fU25aLVRiYXRLLTBUamxzZ2xxbzQ4Y1dqQm1zblpaU0J3Qi15ZTA?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Christmas volunteers bring cheer to children at Congo's Ebola center &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Christmas volunteers bring cheer to children at Congo's Ebola center - Reuters",
+"ts": 1798203168,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +661,7 @@
 },
 "_last_check": 1798201847.0139751
 },
-"last_run": 1798203041.3715708,
+"last_run": 1798203650.725584,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -814,6 +841,7 @@
 "0166b92a17f2016d": 1797318064.3532126,
 "016782be2eca1196": 1797757240.5014458,
 "016921694b9092d3": 1797870636.065999,
+"016a3b19cd30f52c": 1798203640.7979176,
 "016d5f17d37b487b": 1797589228.5297105,
 "017312ca0a40a153": 1797492629.657225,
 "01827ea5c8771d0c": 1797259234.3937664,
@@ -6711,6 +6739,7 @@
 "44b7b58c0832bef1": 1798150225.245675,
 "44b83f2d9f32c3d7": 1797615033.2179987,
 "44b85e8e5ba38197": 1797405029.1902199,
+"44ba26db575a8cb9": 1798203640.7979176,
 "44bb45a109b5f67f": 1797894038.359571,
 "44bd1fdd6a33e43b": 1797621026.9495656,
 "44c2d66e87f4362e": 1797531023.455844,
@@ -21715,6 +21744,7 @@
 "ed801a99e5d5a187": 1797289835.6985073,
 "ed810addbce1313f": 1797325822.0102682,
 "ed81619129e52a36": 1797577239.231285,
+"ed840d4cbd59378e": 1798203640.7979176,
 "ed866aef0ee922ac": 1797286231.7467387,
 "ed8aab5a08d5940d": 1797864628.6319125,
 "ed8d01838b4ca4f0": 1797145256.1147046,
@@ -31565,6 +31595,7 @@
 "6882f3181f98f8a6": 1797062457.4810948,
 "6882ff7e1500f655": 1797091256.5604959,
 "6883fb2caa550ee1": 1797699639.8935878,
+"68885270a5b5a76a": 1798203640.7979176,
 "688c367b8cd4278c": 1797073260.619538,
 "688ca3702178b526": 1797972646.2832813,
 "689237116e0c2fac": 1798049426.0992627,
@@ -33653,6 +33684,7 @@
 "82ac8ff23cbcc875": 1797490837.9723356,
 "82ad99c186663c7c": 1798146630.0403512,
 "82ae4fbc4b41b87c": 1797877840.5134876,
+"82af99c228fe2718": 1798203640.7979176,
 "82b1a001428cfce0": 1798132828.8422186,
 "82b42b2ecd60b39c": 1798147835.5306528,
 "82b662cec27ce913": 1797750043.3847342,
