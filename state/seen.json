@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798191638.5802999,
+"ai_last_review": 1798192851.5413926,
 "ai_log": [
-{
-"err": "",
-"kept": 3,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 8,
-"ok": true,
-"t": "12-23 23:31"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,51 +531,18 @@
 "n": 1,
 "ok": true,
 "t": "12-25 09:40"
-}
-],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FR1lKNDlrTUxzYVBrTTQzb3YtRk9YQ2JGZ3gydE40ZEVfdjYxTFYzVHc3Mm1tdzNWTmRtZzJYVnR6ci1lQUJ6a3JTOURJc0NuV25Ha3JOQXFKb2RpWF9lTEdYbEVuUEpDbDBzeV9WRQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "XSC0y.F Stock Analysis: Prediction, Earnings, Dividend &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "XSC0y.F Stock Analysis: Prediction, Earnings, Dividend - Reuters",
-"ts": 1798184100,
-"unmatched": false
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \u201cdeath cross\u201d in January could signal further weakness.",
-"tags": [
-"BTC"
-],
-"title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-"ts": 1798191745,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Pope Leo sounds alarm about AI in Christmas sermon &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Pope Leo sounds alarm about AI in Christmas sermon - Reuters",
-"ts": 1798191832,
-"unmatched": true
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 3,
+"ok": true,
+"t": "12-25 10:00"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -676,7 +634,7 @@
 },
 "_last_check": 1798189842.163854
 },
-"last_run": 1798192236.7781844,
+"last_run": 1798192853.575473,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2060,6 +2018,7 @@
 "0f3a11cf494dfba5": 1797432623.5375268,
 "0f3e2f2075de98f9": 1797595828.1396534,
 "0f455dbe3a9b381a": 1797946236.3923466,
+"0f4604df252f489b": 1798192840.6357198,
 "0f466b2cbdddbb65": 1797836441.7791197,
 "0f4f2b7d089ce67a": 1798052440.1169984,
 "0f4f558f41632125": 1797528631.3600206,
@@ -9166,6 +9125,7 @@
 "5fa0e6f7b86fbb69": 1797027029.655684,
 "5fa5b59115985a41": 1797369626.8386,
 "5fa76706ef5cc00b": 1797880825.9733489,
+"5fa95aaff0b635e0": 1798192840.6357198,
 "5fb13ed24fac8595": 1797925232.7085648,
 "5fb352db7487e8d1": 1797349821.4333353,
 "5fb3dbdafbfca4d2": 1797465030.3136535,
@@ -14534,6 +14494,7 @@
 "9a5e39a0dbfa1da7": 1797886228.9389899,
 "9a6017022441c0f4": 1798035026.8536286,
 "9a630b83312bcbca": 1797853229.2090623,
+"9a64b402b64b9c4d": 1798192840.6357198,
 "9a65637d6cda8f19": 1798126837.9375432,
 "9a6cd00228596170": 1798033226.8218796,
 "9a71d2154f72b737": 1798099242.288421,
@@ -26310,6 +26271,7 @@
 "23755d9afcac030d": 1797177563.8077297,
 "2377ae33f47d51b3": 1797750043.3847342,
 "2377e153b705abef": 1797274861.5646658,
+"2378387131b3c963": 1798192840.6357198,
 "237a7cd003e23224": 1797890452.3862152,
 "237b1c20dc6f3d16": 1798151434.1231802,
 "237fa29380c27800": 1797503435.9788566,
@@ -27325,6 +27287,7 @@
 "2ff5b75e9c297714": 1797490837.9723356,
 "2ff8e9dd8e5a44c8": 1798185637.8557434,
 "2ffacdfb50edc888": 1797069663.827186,
+"2ffd859e85026e72": 1798192840.6357198,
 "2fff59463a54cfcb": 1797877248.356561,
 "2fffb15c84f7595b": 1797449431.5940006,
 "2fffc19e0a8637d9": 1798120228.6225414,
