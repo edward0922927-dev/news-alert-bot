@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798212647.976844,
+"ai_last_review": 1798213838.9257145,
 "ai_log": [
-{
-"err": "",
-"kept": 1,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 21,
-"ok": true,
-"t": "12-24 12:10"
-},
 {
 "err": "",
 "kept": 2,
@@ -540,36 +531,18 @@
 "n": 2,
 "ok": true,
 "t": "12-25 15:30"
-}
-],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xeVU5SVA5VlJpejhDZUpGeEdhZzdHQXA0SmNfWVVlaEpzRkpUZ0luc2Q1amQ0TkFkR1U1YldkZTF2S0FSV2FlQ2xSVkJFcndGN1lKRkFVbnUzSFRad3hWRVdRR3JNSUE?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "'My house is under water': Super El Nino rains flood Paraguay's capital &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "'My house is under water': Super El Nino rains flood Paraguay's capital - Reuters",
-"ts": 1798208477,
-"unmatched": true
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-"ts": 1798212603,
-"unmatched": true
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 4,
+"ok": true,
+"t": "12-25 15:50"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -579,7 +552,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-25T13:00"
+"last_date": "2026-12-25T14:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -592,7 +565,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-25T13:00"
+"last_date": "2026-12-25T14:00"
 },
 "FNG": {
 "cool": {
@@ -622,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-25T13:00"
+"last_date": "2026-12-25T14:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-25T13:00"
+"last_date": "2026-12-25T14:00"
 },
 "UST10Y": {
 "cool": {
@@ -659,9 +632,9 @@
 },
 "last_date": "2026-12-24"
 },
-"_last_check": 1798209642.5922005
+"_last_check": 1798213835.7712555
 },
-"last_run": 1798213239.9038672,
+"last_run": 1798213838.92572,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -2909,6 +2882,7 @@
 "1a39f25b0dda4640": 1797630041.9495206,
 "1a3b9e090c50c539": 1797548435.281667,
 "1a3cbcb38dda0812": 1798146630.0403512,
+"1a3cf6d94bd81d28": 1798213826.2566948,
 "1a3d8d4e733c7189": 1798046264.1108189,
 "1a3e282f2e1ac46e": 1797895854.3570485,
 "1a42023278549490": 1797102060.0081756,
@@ -8323,6 +8297,7 @@
 "57426b3dcbab8acc": 1798182040.220344,
 "57446646265ee2ce": 1797937241.8153818,
 "5746944df6c6453f": 1797750043.3847342,
+"5749eb3a8f825d00": 1798213826.2566948,
 "574a3475523eeb9d": 1798096828.5176032,
 "574ced98f5233703": 1797793239.8849058,
 "5751e96746759490": 1797490837.9723356,
@@ -10868,6 +10843,7 @@
 "73bc79cacbc9ec7a": 1797610227.2678776,
 "73bcfc1465dd4266": 1797349821.4333353,
 "73c0bcff46fc870b": 1797242456.397817,
+"73c52a1623748e71": 1798213826.2566948,
 "73c6e0917c8a056e": 1797058862.6832778,
 "73c8d95028846339": 1797450622.368956,
 "73caefc3a6243303": 1797102060.0081756,
@@ -16334,6 +16310,7 @@
 "b11f6016d3a21785": 1797502826.0752504,
 "b121158d4d286a46": 1798009243.172349,
 "b133d4849c908f19": 1797862846.1373243,
+"b136c4ca557f66f7": 1798213826.2566948,
 "b13975f1de9a0d0a": 1797174053.8154266,
 "b13ce2ee9eb3b151": 1798104635.42433,
 "b13f286992fb4685": 1797112850.9266095,
@@ -29082,6 +29059,7 @@
 "4b977609a0789eb2": 1797605425.4900985,
 "4b97ffc97a6a1cba": 1797663647.1868145,
 "4b9d09b1a44330c8": 1797939626.876208,
+"4ba3956f09c3a0ac": 1798213826.2566948,
 "4bbbefd06ae1b0cc": 1797366633.4216838,
 "4bc07e48deea1400": 1797609037.4639475,
 "4bc4eff2b385d831": 1797327625.8480632,
@@ -36824,6 +36802,7 @@
 "ae78fc14092043ff": 1797951667.6136353,
 "ae7a1744018e94e9": 1797578448.6697843,
 "ae7e8bbc5b028191": 1797490837.9723356,
+"ae8121269354e9e1": 1798213826.2566948,
 "ae898eeff56a02b6": 1797616228.640284,
 "ae8d98aa9e0bda08": 1797234032.6924095,
 "ae8f8775a6c0daa5": 1797371423.3063452,
@@ -41183,6 +41162,7 @@
 "e66cac5ae3643c4d": 1798046264.1108189,
 "e66d89bac56863e0": 1797872440.1691208,
 "e66da395f7972a30": 1797613241.4924636,
+"e6714508d72ba4c9": 1798213826.2566948,
 "e673f62821fb3980": 1797252638.0411878,
 "e67d1c84a44eadb5": 1797490837.9723356,
 "e67d22374f8a1a74": 1797022232.3169293,
