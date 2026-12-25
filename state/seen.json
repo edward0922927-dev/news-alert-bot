@@ -542,7 +542,34 @@
 "t": "12-25 13:50"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUZTOVY1UnpXR09hNmdvNkZIZWIxQ0FYU3FEUi1OTVM5WXZLb1l2VEkza3V6UmpxSkRaX21DaTBlZDRPTjhkYVVYLXdqNVNMcm1SYUpCalhyZS1wVUQ2Zklob1p3T3lNZTJ5NEpYSTRXTHI5bG5lRWFVV0k5QkM0bnB3?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "equities Archives | Bloomberg Professional Services &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "equities Archives | Bloomberg Professional Services - Bloomberg.com",
+"ts": 1798204288,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PU3h6SHVTeTItcEx1NXZpeU9GNEpFaVFMT01YbVlzNnVwcXJBRk9QaXhKNm1qNTNwNGhzNDhVOERxNnhId2dfSElSeEhjQ1ZtQ3U2d3hZNFAzR0RqSURKQTQ1RTRQZWc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Pope Leo is so worried about AI it's even in his Christmas sermon &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Pope Leo is so worried about AI it's even in his Christmas sermon - Reuters",
+"ts": 1798206963,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +661,7 @@
 },
 "_last_check": 1798206039.7120783
 },
-"last_run": 1798206637.824948,
+"last_run": 1798207250.9244094,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1068,6 +1095,7 @@
 "0417c7fe5ad0b167": 1797239437.8510976,
 "041b3ce7bf907c36": 1797626425.916448,
 "041bfaa8067fc052": 1798095655.51992,
+"041f2c4f6d71fe70": 1798207240.7642548,
 "0420c5250000031d": 1798182040.220344,
 "04236da91b7ae000": 1798155627.5092297,
 "0425ba62b37c9f5b": 1797464426.9736218,
@@ -5470,6 +5498,7 @@
 "36fd8d74a12b8724": 1797951034.2135751,
 "36fdf6458da17afb": 1797458436.7865338,
 "3702e18495d52154": 1797837626.289037,
+"37050adc25214591": 1798207240.7642548,
 "370a17576520204f": 1797615033.2179987,
 "370b0b1069d63f70": 1797498626.8388789,
 "37111cf217a8f79d": 1797517224.9191942,
@@ -6577,6 +6606,7 @@
 "4332ed176a9b3c0e": 1797069663.827186,
 "43335b49f581422b": 1797753641.774689,
 "4337a9a489ae1951": 1797058862.6832778,
+"4337fe9e98d7f6fe": 1798207240.7642548,
 "4339f7773e6fd419": 1798114829.125335,
 "433c01554491bdd3": 1797542445.2116714,
 "433da5e357db2489": 1797601828.1878097,
@@ -12989,6 +13019,7 @@
 "8ba73a9aadd5ad86": 1797490837.9723356,
 "8bb4ff62ca551bdd": 1797855628.6543427,
 "8bbda08c7609ef75": 1797867031.397663,
+"8bbf0da072c0e793": 1798207240.7642548,
 "8bbf5f939d23bbc1": 1798111230.2283807,
 "8bc0b6f5b350090a": 1797865846.567037,
 "8bc26e1ca2a2aa63": 1797596421.0151112,
@@ -18736,6 +18767,7 @@
 "cbf8ec4aedf6d66e": 1797231656.547925,
 "cbf930bae4e5df67": 1797924024.7983644,
 "cbf995be07ef94a5": 1797678041.1534865,
+"cbfb7e08ceeb9585": 1798207240.7642548,
 "cbfcdab29e50b81f": 1797544247.1479797,
 "cbfd09c44b5e97ce": 1797550234.518364,
 "cc004c87775c4914": 1797405029.1902199,
@@ -34212,6 +34244,7 @@
 "8a9ce468f939787c": 1797874846.5829258,
 "8a9da1f87a11107a": 1797286832.6924362,
 "8aa1e6041d44e21a": 1797257429.9901893,
+"8aa27c1e05abb8e7": 1798207240.7642548,
 "8aa3f7c119ab8c24": 1797878426.91115,
 "8aa3fbc460cb57ad": 1797352231.5000377,
 "8aa5897fac98a15c": 1797231656.547925,
@@ -36177,6 +36210,7 @@
 "a49e3f6caacd624c": 1797032438.706849,
 "a49f68e061e0f591": 1797940228.0831785,
 "a4a0fbb11a0a40dd": 1797442827.3053904,
+"a4a255ffa769c814": 1798207240.7642548,
 "a4a4a1be19fdf71b": 1797522633.901447,
 "a4a7e952325893c7": 1797258033.5668242,
 "a4ae6990ff029ba1": 1797458436.7865338,
@@ -38378,6 +38412,7 @@
 "c03376389e5b9b33": 1797808247.5694308,
 "c0396891fd13839c": 1797808247.5694308,
 "c03c858f1d6ec4cf": 1797517834.6540587,
+"c03e09f8b04e9b1d": 1798207240.7642548,
 "c04022efba11459b": 1797523238.048721,
 "c0476b8d1b29862f": 1797922844.167686,
 "c0497bde81716ab2": 1797577239.231285,
