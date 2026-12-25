@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798211441.400952,
+"ai_last_review": 1798212647.976844,
 "ai_log": [
-{
-"err": "",
-"kept": 3,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 20,
-"ok": true,
-"t": "12-24 11:50"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,36 +531,18 @@
 "n": 2,
 "ok": true,
 "t": "12-25 15:10"
-}
-],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTVEVU1UNGQxMl9yVWV3YTlDWkQxUUZhYUQzWmo3cFg5UFJkR2xKQXZTeVRJTXhoYlh1VE5nWTRqSkdleGhUbUhNdm5jdExaX0d0Z3dCekUyLTZadUZfNzI4dmxJVWVXREtJY19YQnFzUl9Fd3pOdXMyYVBmWl8tNlFSandCdUU?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "VDYG.F &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "VDYG.F - Reuters",
-"ts": 1798191360,
-"unmatched": false
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-"ts": 1798211403,
-"unmatched": true
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 2,
+"ok": true,
+"t": "12-25 15:30"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -661,7 +634,7 @@
 },
 "_last_check": 1798209642.5922005
 },
-"last_run": 1798212037.2985168,
+"last_run": 1798212647.976849,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -17427,6 +17400,7 @@
 "bd957e8a9a47b796": 1797007235.2616415,
 "bd965029eb961435": 1797148854.257163,
 "bd981b69b0924b4f": 1797836441.7791197,
+"bd9cfced200280d0": 1798212636.3465638,
 "bda1771626dca927": 1797937241.8153818,
 "bdb422f751a621c1": 1797318064.3532126,
 "bdba467d6f9a769d": 1797062457.4810948,
@@ -24359,6 +24333,7 @@
 "0eae4c06d7e121c4": 1798033826.115411,
 "0eb485c1e628ffca": 1797358822.434988,
 "0eb4b7035b5d013a": 1797721240.4553869,
+"0eb7a428aa85e8b9": 1798212636.3465638,
 "0eba173705289bf4": 1798098626.5393407,
 "0ebf425d8320b0ad": 1797341430.2345593,
 "0ec174b68250ea51": 1797808247.5694308,
