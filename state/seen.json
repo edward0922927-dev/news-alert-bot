@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798459255.3505974,
+"ai_last_review": 1798460446.611872,
 "ai_log": [
-{
-"err": "",
-"kept": 1,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 3,
-"ok": true,
-"t": "12-25 17:30"
-},
 {
 "err": "",
 "kept": 0,
@@ -540,215 +531,18 @@
 "n": 18,
 "ok": true,
 "t": "12-28 12:00"
+},
+{
+"err": "",
+"kept": 5,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 23,
+"ok": true,
+"t": "12-28 12:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows - Reuters",
-"ts": 1798448083,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/motorola-solutions-surges-51-in-2026-tops-52week-high-93CH-5104425",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Motorola Solutions surges 51% in 2026, tops 52-week high",
-"ts": 1798458437,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/mizuhos-jordan-klein-shares-his-top-tech-stock-picks-and-avoids-for-2027-5104430",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "Mizuho\u2019s Jordan Klein shares his top tech stock picks and avoids for 2027",
-"ts": 1798458844,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
-"tags": [],
-"title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-"ts": 1798458991,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4686816-chinas-biggest-state-banks-to-boost-cybersecurity-spending-in-2027-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "China's biggest state banks to boost cybersecurity spending in 2027: report",
-"ts": 1798459157,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "After missed deadlines and a selloff in Alphabet shares, Google\u2019s Gemini models are back in the AI race \u2014 for now",
-"tags": [
-"GOOGL"
-],
-"title": "Google just pulled off a surprising AI comeback. Here\u2019s how.",
-"ts": 1798459200,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Cointelegraph",
-"summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
-"tags": [],
-"title": "Can crypto self-custody survive the next decade?",
-"ts": 1798459200,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclRXZll2WjRod3pUbHZYRy1wTmphaVpDck5McHZqRmRjR21Wd3ZmSEE5NVQ0QUFGY1dLcFpFamtYS3Bvc2V5LUVoSERPTHNKRFFLT3k5TEtZRGZEbkE1NUpWV1JFeGFaRWlBS05kYzkwQUV3d055M2VlY0JMU0kyWGNraGVJZy0yUC1lMGxKZ1dxV1BXbE5QeFlPMDVseTRFQkNiOG53X3I4MTQtcEpsLUQtZlBNQk1OS3g1b3RYdi0?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "BYD-Land Rover Feud Heralds Fiercely Competitive 2027 For Europe Cars &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "BYD-Land Rover Feud Heralds Fiercely Competitive 2027 For Europe Cars - Bloomberg.com",
-"ts": 1798459201,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelVtWFlvSmItc3ZKTnpjckE1SG5XUWtNZGpEQ0RXODZmUXFwY1FRTHhfNWF0eGE3WnY0WTNqQ1NCYUVNN296R2V1T2VYQzNES3RUdkZkYkNMWTY4MlRNaWpFaGx1ekkzSmlibU40bGdMU0trcGhrWlJhS25zVDAwMjZKYWxDMXhKZ0VKeXRucE5XVll6bHJoc0xVYUV2SEpvamZRcU1Tb1NfczdycXpQSnJXWQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg \u5b8f\u89c0",
-"summary": "AI Agents Complicate the Lives of Human Customer Support Staff &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "AI Agents Complicate the Lives of Human Customer Support Staff - Bloomberg.com",
-"ts": 1798459219,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0NKci1QMFhMUUlRMDMxVk94bGdiYXUyVjQ5bzNBSTl6dWtyZ1E1U3hKTTF2Ry05Q25tcmdkblBfU0l1eWdhVGRfY1dDbzFYTUxENzl1OUZzV1VvY0dkSmFZbjlvejRKNjUxSUlfckFPcUtsaXJTQWwyTl9mTWtRaXdHMVJjX3VHX2JzVVZ3X21KQTRQZlNQaFQxeHhFSElHNTBwdlpHWERaNzZQZXpIdTFqMnEyOVNxTmw0?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"Data Center"
-],
-"title": "AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows - Bloomberg.com",
-"ts": 1798459261,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
-"tags": [
-"USDT",
-"GENIUS Act"
-],
-"title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-"ts": 1798459263,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety &nbsp;&nbsp; Bloomberg.com",
-"tags": [],
-"title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety - Bloomberg.com",
-"ts": 1798459321,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdU1HSFJaZm5wdGkxSHZmTVFJTmcwZHk1WERjc2pOTlVzcVJISHBWTEh3cmlvTlNkUHFWZEg5bzFwd2w5NG1SZXVaVTRYcmlMRWhkRzUwR280bTFBY180TXBFYnJUam9VYUVoSEQtRFJQZ1NidnJkRk5FMGxqYUpiSG9wUVg5anhieFJz?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg",
-"summary": "Stock Movers: NVDA, USAR, MSTR &nbsp;&nbsp; Bloomberg.com",
-"tags": [
-"NVDA",
-"MSTR"
-],
-"title": "Stock Movers: NVDA, USAR, MSTR - Bloomberg.com",
-"ts": 1798459410,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/yeti-stock-expands-john-deere-collab-with-new-drinkware-formats-jefferies-comments-93CH-5104465",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "YETI stock expands John Deere collab with new drinkware formats, Jefferies comments",
-"ts": 1798459477,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4686807-ecarx-gets-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "ECARX gets Nasdaq non-compliance notice",
-"ts": 1798459572,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -758,7 +552,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-28T10:00"
+"last_date": "2026-12-28T11:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -771,7 +565,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-28T10:00"
+"last_date": "2026-12-28T11:00"
 },
 "FNG": {
 "cool": {
@@ -801,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-28T10:00"
+"last_date": "2026-12-28T11:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-28T10:00"
+"last_date": "2026-12-28T11:00"
 },
 "UST10Y": {
 "cool": {
@@ -838,9 +632,9 @@
 },
 "last_date": "2026-12-24"
 },
-"_last_check": 1798456836.9552927
+"_last_check": 1798460440.8693163
 },
-"last_run": 1798459833.061048,
+"last_run": 1798460456.938413,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -4869,6 +4663,7 @@
 "2db605cc4048cd21": 1798095655.51992,
 "2db6446ecc58aebd": 1797441622.0299997,
 "2db6a3ad00130864": 1797525033.3737833,
+"2dbb80e43e1cb2cc": 1798460430.752244,
 "2dbf054b6d4fcf42": 1797782453.1096656,
 "2dc633f59a2f56e5": 1797438021.2730253,
 "2dc6b8dc56667c51": 1798050635.722444,
@@ -5066,6 +4861,7 @@
 "302a693ba7ec7948": 1797840628.4492104,
 "302b212d5ae5590d": 1797885032.8852875,
 "3033d2e696358577": 1797663647.1868145,
+"3036cfd4cc0a7265": 1798460430.752244,
 "303a47a4c8006a72": 1797264632.551232,
 "303c1781e4b9845a": 1797623428.458363,
 "3040ea0037f08146": 1797880227.7884607,
@@ -5858,7 +5654,6 @@
 "38f5df8136e1c5a8": 1797577239.231285,
 "38f7028d29df091d": 1797927647.8061998,
 "38fafd01f82d3d2f": 1797922844.167686,
-"38fcf7b17d7a5308": 1797250829.749429,
 "39006abd11aaf60a": 1798125030.4305105,
 "3900e45f459371cb": 1797628229.090863,
 "3905f868b990dbc8": 1797637826.0747511,
@@ -5932,6 +5727,7 @@
 "39b5d52b3f569f1d": 1797609037.4639475,
 "39bb7c25eb6bacb4": 1798009243.172349,
 "39bc7924d50773bc": 1797880227.7884607,
+"39bdc0074d25f81b": 1798460430.752244,
 "39c49a8bca8c4d6a": 1797523823.804189,
 "39c905bfe730eaa5": 1797372035.4261818,
 "39cda26f13f78601": 1797288041.6059327,
@@ -6392,7 +6188,6 @@
 "3eee4e51d9cf34aa": 1798038629.0586634,
 "3ef189280750dd9c": 1797706839.9904227,
 "3ef26174f3dd8663": 1797880227.7884607,
-"3ef5536461b66e0a": 1797250829.749429,
 "3ef67903bb052192": 1797771638.0635345,
 "3ef840b7903638ff": 1797285663.2683806,
 "3efda78c141a063c": 1797322243.1450238,
@@ -7750,7 +7545,6 @@
 "4e5d0562895ec573": 1797768034.0829592,
 "4e5f47d7ecbdf98a": 1797619826.5318987,
 "4e60d01dde83ab63": 1798412442.546591,
-"4e617018e0716de4": 1797250829.749429,
 "4e6436a1efbad9fb": 1797855628.6543427,
 "4e6555cdf4c99d65": 1797927029.58336,
 "4e687d07d9202aef": 1797579644.5181699,
@@ -8412,7 +8206,6 @@
 "55ffd82039046658": 1797865846.567037,
 "56021ddae9ded813": 1797503435.9788566,
 "560232fad748044c": 1797778838.9736006,
-"560746551f00a3f8": 1797250829.749429,
 "560c9ca624d03386": 1797937241.8153818,
 "561357e740840bb1": 1798412442.546591,
 "5616ea38ed2ab873": 1798129227.8606343,
@@ -11184,6 +10977,7 @@
 "74877ca430dca61f": 1797341430.2345593,
 "748bcdd15453bbde": 1797580227.0501962,
 "748c2b2a1aa03385": 1797717641.8910635,
+"748d004e4a47234d": 1798460430.752244,
 "7491110c0f0b8d02": 1797939032.6907537,
 "749c05087b0128b8": 1797922844.167686,
 "749fccc601932ea5": 1797263431.1479814,
@@ -11289,6 +11083,7 @@
 "75913f8b3c892164": 1797753641.774689,
 "75942217fd602dc1": 1797623428.458363,
 "7594997d39eedb13": 1797663647.1868145,
+"75971e580e6d8c52": 1798460430.752244,
 "75988b219358a007": 1797535228.1213489,
 "759a030d156cfbef": 1797663647.1868145,
 "759a8d8d86b454f1": 1797500435.1838844,
@@ -12376,6 +12171,7 @@
 "81db15eda529c10d": 1797337225.046996,
 "81db30533f712241": 1797490837.9723356,
 "81e1aad11e14f126": 1798096828.5176032,
+"81e4ab043e43c2e9": 1798460430.752244,
 "81e5e5c526ad608f": 1797757240.5014458,
 "81e800337eccfeb9": 1798108829.7733793,
 "81e82e938d2c2779": 1797268231.3404672,
@@ -13307,6 +13103,7 @@
 "8c9ec770b6fc3ffe": 1797278454.8980634,
 "8ca4b71393c8bdfe": 1798009243.172349,
 "8ca79f56bc533817": 1798441244.5926821,
+"8caefb2d6766629c": 1798460430.752244,
 "8cb076cb9fe7bd5a": 1797924024.7983644,
 "8cb197f9a842f220": 1798106443.443279,
 "8cb326c2bee68214": 1797929444.497539,
@@ -13462,6 +13259,7 @@
 "8e81194bd0d0dcf2": 1798268444.2755337,
 "8e827b95d504d32b": 1798268444.2755337,
 "8e860264cba55774": 1797753641.774689,
+"8e866965c06a5c9f": 1798460430.752244,
 "8e86acfda9f89048": 1797948041.977944,
 "8e86b4c7aa7dd39a": 1798444239.3897166,
 "8e8861cb19e022cf": 1797753641.774689,
@@ -18472,7 +18270,6 @@
 "c583cb3ed1877bb1": 1798240232.159005,
 "c5861603ec4a04d8": 1797836441.7791197,
 "c58690f48bf15ea3": 1798059045.287161,
-"c586dfb8b5a0b0a8": 1797250829.749429,
 "c587b5bf01ac0de4": 1797976225.1225307,
 "c58bc3860ce6f17e": 1797439824.591638,
 "c58cc6760e102761": 1797290434.510848,
@@ -19258,7 +19055,6 @@
 "ce95de80d505460a": 1797349821.4333353,
 "ce98884bbb4f31ca": 1797517834.6540587,
 "ce9a7f4900f3b202": 1798137035.4667978,
-"ce9c96603fd84850": 1797250829.749429,
 "ce9ff2d35751dcb6": 1797427830.4769113,
 "cea17c4914c02690": 1797490837.9723356,
 "cea200b15cd2fc79": 1797750043.3847342,
@@ -19397,6 +19193,7 @@
 "d02d6260676aed90": 1798239025.835771,
 "d0327db1ca55a7ca": 1798297826.4159884,
 "d037dcf693e6b453": 1797804646.6420836,
+"d038e0a30875e15f": 1798460430.752244,
 "d039aa63216f88b4": 1797877840.5134876,
 "d04307e44b919c3c": 1797750043.3847342,
 "d046514cbb7b51b9": 1797601229.8290114,
@@ -22157,7 +21954,6 @@
 "ef1d3da2a9c32bf8": 1797775241.3790371,
 "ef20a8bffce47d26": 1797930057.404462,
 "ef239d63ec99cf51": 1797957033.7368064,
-"ef23afdc0d7033bd": 1797250829.749429,
 "ef246ce9de7a8610": 1797840628.4492104,
 "ef24dad8273574f5": 1798021252.4848087,
 "ef26502e04e6e634": 1797594647.674239,
@@ -23268,6 +23064,7 @@
 "fba8a3eee1264821": 1797513023.1929324,
 "fbaa0e57384f40df": 1798009243.172349,
 "fbac6cf8e021664b": 1798029032.0857651,
+"fbb2f9e76c63b789": 1798460430.752244,
 "fbb74fa4004c65f6": 1798068027.6473045,
 "fbb9b5153769bb23": 1797961233.2873905,
 "fbc00da24f3e7684": 1797319230.4648046,
@@ -23889,7 +23686,6 @@
 "02e7a5498afdb42b": 1797836441.7791197,
 "02eedac6a4821652": 1798095655.51992,
 "02f0cfd3f9d20e88": 1798132227.3395672,
-"02f215b20324472f": 1797250829.749429,
 "02f43d63ec9f9f8a": 1797271259.085096,
 "02f5b04ebc78feb8": 1798155627.5092297,
 "02f601064c0f8dba": 1797610227.2678776,
@@ -25231,6 +25027,7 @@
 "1447fcbd6109e22f": 1797888636.0455828,
 "144e712904cfcde6": 1797517834.6540587,
 "1453daffc0e2b995": 1798405241.0104153,
+"146158d05381a0d3": 1798460430.752244,
 "1464a5cd8303c7b1": 1797490837.9723356,
 "14663fe44c06969b": 1798050026.516396,
 "1468e359c4422c96": 1797793239.8849058,
@@ -27072,6 +26869,7 @@
 "2bb0a170ff535ea6": 1798184438.110141,
 "2bb19583ade649f4": 1798103426.534425,
 "2bb35ce6cb9e3653": 1798297826.4159884,
+"2bb3ccceaebc2da4": 1798460430.752244,
 "2bb99f8092150df1": 1798441244.5926821,
 "2bbaa0f14e0e87ab": 1798105227.2446842,
 "2bc112738f8281d5": 1797318064.3532126,
@@ -28635,7 +28433,6 @@
 "3f63f7bfaa4fdf68": 1798441244.5926821,
 "3f64b1b22a98994d": 1798132227.3395672,
 "3f6653d49b4ee094": 1798358462.045726,
-"3f6753ddda743a8a": 1797250829.749429,
 "3f6f5b2fda01df6d": 1797358221.6718276,
 "3f6fbf96adc4cbdb": 1797436226.147982,
 "3f70f0b8140424d4": 1798117847.0221217,
@@ -29199,6 +28996,7 @@
 "470bee27fbb5f00e": 1797663647.1868145,
 "470f719460fc5e2b": 1797544247.1479797,
 "4719f2fbd637b9c5": 1797628229.090863,
+"471d6829d3e47396": 1798460430.752244,
 "471d8f27392b298f": 1797764442.085897,
 "471e8e81f7bead16": 1798412442.546591,
 "4722ba92853119b1": 1798107628.3159895,
@@ -29721,6 +29519,7 @@
 "4da9c6c188481fbf": 1797443426.6204576,
 "4dab16e23b3f5b5d": 1797933638.0465994,
 "4dab62d2291601ea": 1797577830.3808632,
+"4daf388fa5293817": 1798460430.752244,
 "4db04bd20ea510c8": 1798218629.028884,
 "4db609758ff9fe11": 1797858038.662297,
 "4db6fc3e0d664f1b": 1797614424.6911886,
@@ -30521,6 +30320,7 @@
 "5839e486e2b90631": 1797922844.167686,
 "583a14c7c451f7e0": 1798129227.8606343,
 "583b09fbb9f26472": 1798144828.434273,
+"584209ce6c862b8d": 1798460430.752244,
 "584b3a8ab3ab4ae3": 1798450235.6111555,
 "584d48611ec3e915": 1797404439.781835,
 "5851fb049e1a9974": 1798445425.7659822,
@@ -31137,6 +30937,7 @@
 "5f9dc9c3846fb434": 1797516630.8007977,
 "5f9df3b2ee90713a": 1797252638.0411878,
 "5fa30b4d6b4b69c9": 1797717641.8910635,
+"5fa4c5533fbbff48": 1798460430.752244,
 "5fac0a89142d4409": 1798372841.5592363,
 "5fac28b48b643c51": 1797549023.89711,
 "5faff7f627f5f382": 1797490837.9723356,
@@ -34716,6 +34517,7 @@
 "8d310f1ae3f398c3": 1798097435.9378383,
 "8d3420bacef3a4bb": 1798053628.712841,
 "8d37e06db39c00ad": 1798354840.4367065,
+"8d4302b2186b5dd6": 1798460430.752244,
 "8d46d9b62dc3ae96": 1797703251.9272115,
 "8d47d978ad336bdc": 1798059637.444922,
 "8d489e0e12d327b8": 1797372622.1586823,
@@ -35252,7 +35054,6 @@
 "949542699a755164": 1797490837.9723356,
 "9498ceb9c442a813": 1797257429.9901893,
 "949a957d620a565f": 1798124459.3925483,
-"949c68a6d9efb109": 1797250829.749429,
 "949ec3be42414c3b": 1797430222.4112494,
 "94a3f2caee8ccb15": 1797405029.1902199,
 "94a47c0e771d0f7b": 1797520222.3949249,
@@ -37516,7 +37317,6 @@
 "b0dac29068c9d323": 1798183226.141851,
 "b0de93a3cbff4e9e": 1797541821.9772513,
 "b0df7e6149132151": 1798101034.6208613,
-"b0e14a56f60870f7": 1797250829.749429,
 "b0e1761e6c75c0fb": 1797496237.3498225,
 "b0e33264225fc25a": 1797775241.3790371,
 "b0e70bb6e091edd0": 1797336628.889786,
@@ -39554,6 +39354,7 @@
 "cb2b5745736278d7": 1797849035.2282608,
 "cb2fdaf1ab6b5def": 1797528027.103004,
 "cb379ee846235d2b": 1797869430.4415941,
+"cb436d9aaaaeedf6": 1798460430.752244,
 "cb44461b27fa3e0c": 1798137035.4667978,
 "cb45fb9d3716e367": 1797291634.4552245,
 "cb4b7703782caa81": 1797349224.3303127,
@@ -40509,7 +40310,6 @@
 "d7c45bd02fc1e462": 1798182040.220344,
 "d7c630494b0f4ed0": 1797577239.231285,
 "d7c76472978a0a25": 1797963634.538855,
-"d7c98ecb278f91fb": 1797250829.749429,
 "d7cd6c66dbaea752": 1798150225.245675,
 "d7cec255ad856241": 1797887452.0561445,
 "d7cfaa8d1186338a": 1797888025.4003127,
@@ -40650,7 +40450,6 @@
 "d9c00baa12a62c09": 1797778838.9736006,
 "d9c16921fb65fba3": 1797497425.787506,
 "d9c3578e8762225b": 1797869430.4415941,
-"d9c44fe92fa9f048": 1797250829.749429,
 "d9d94385de31b548": 1797490837.9723356,
 "d9d96f4ab0eb74ea": 1797404439.781835,
 "d9e4626858115c65": 1797431433.4137466,
@@ -42956,7 +42755,6 @@
 "f6bf2640b5b6a5be": 1798122027.024943,
 "f6bf78f17ad4206b": 1797964831.0824208,
 "f6c3b38cadbda7f3": 1797531023.455844,
-"f6c3baad7a489843": 1797250829.749429,
 "f6c54c45cf8ad066": 1797945028.0676806,
 "f6c5c106ea3bb110": 1797270635.341951,
 "f6c5c6ade195d27d": 1798234826.850149,
