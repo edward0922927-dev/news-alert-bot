@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798488067.5426276,
+"ai_last_review": 1798489241.7061095,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 7,
-"ok": true,
-"t": "12-26 20:10"
-},
 {
 "err": "",
 "kept": 0,
@@ -540,93 +531,18 @@
 "n": 8,
 "ok": true,
 "t": "12-28 20:01"
+},
+{
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 9,
+"ok": true,
+"t": "12-28 20:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XMzZGTnNkM3Awcm5DaFY2N1Z1bVY2dDMxQXNUUnE4OFA2YjJ4TmtRS0NMT2xpZ3R4V1NYRXBoaGlKZjVtdm94eW5JVm8tYlEzZ2d3NVotWFJYZmJnYm8xSV9GYWpFRE14MDVQTQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "How much debt does BHAV Acquisition Corp have? &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "How much debt does BHAV Acquisition Corp have? - Reuters",
-"ts": 1798478532,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDB5YmxRdF9yeV9Xc1g5YVdsX0VSUjdjN0ZINzlMbV9qWGx6OFZObGliTnF4WEVaZ2VUQzBfdUpnY09oRHJmTGhXQ04xbEJCdENDOFBXVWplZDUyVDlZSkpuRzBRY3d1c1NUclZnYkptd2w2bWZPNGxucGNxN1JPbkNFX0J0Y204bXpaeURDRjVHNk9BRlZVNXpLTmlQMkxUUk5LQndRUThvRUJoOUtMZHVmbXl6SUlMdEk1SkhSMExEOFg3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u878d\u8cc7",
-"summary": "Britain voices concern over US strikes on Cuba, urges respect for international law &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Britain voices concern over US strikes on Cuba, urges respect for international law - Reuters",
-"ts": 1798482999,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/chinas-jd-in-talks-to-buy-minority-stake-in-brazils-magazine-luiza-valor-reports-5105020",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "China\u2019s JD in talks to buy minority stake in Brazil\u2019s Magazine Luiza, Valor reports",
-"ts": 1798487662,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.investing.com/news/stock-market-news/us-strikes-military-targets-in-havana-amid-hemispheric-push-jefferies-comments-93CH-5105021",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Investing.com",
-"summary": "",
-"tags": [],
-"title": "U.S. strikes military targets in Havana amid hemispheric push, Jefferies comments",
-"ts": 1798487949,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "CryptoSlate",
-"summary": "Strategy ended an eight-week Bitcoin buying streak last week, spending about $243 million to repurchase preferred stock instead. Strategy, the world&#039;s largest corporate holder of Bitcoin, reported on Monday that it held 855,000 BTC on Dec. 27, unchanged from a week earlier. Its dollar assets rose to nearly $4.8 billion. The pause followed acquisitions of\u2026 Read the full story on CryptoSlate Un",
-"tags": [
-"BTC"
-],
-"title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
-"ts": 1798488262,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/news/markets/venice-token-hits-37-coinbase-record-as-bitcoin-falls",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "VVV was up 13.2% from Sunday\u2019s UTC close by the end of its record-setting minute, while Bitcoin fell 1.5% over the same stretch.",
-"tags": [
-"BTC",
-"COIN"
-],
-"title": "Venice Token Hits $37 Coinbase Record as Bitcoin Falls",
-"ts": 1798488519,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -636,7 +552,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-28T18:00"
+"last_date": "2026-12-28T19:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -649,7 +565,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-28T18:00"
+"last_date": "2026-12-28T19:00"
 },
 "FNG": {
 "cool": {
@@ -679,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-28T18:00"
+"last_date": "2026-12-28T19:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-28T18:00"
+"last_date": "2026-12-28T19:00"
 },
 "UST10Y": {
 "cool": {
@@ -716,9 +632,9 @@
 },
 "last_date": "2026-12-24"
 },
-"_last_check": 1798485043.644911
+"_last_check": 1798489237.7013433
 },
-"last_run": 1798488636.814318,
+"last_run": 1798489243.815803,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1987,6 +1903,7 @@
 "0dfcbf0bd0274bfd": 1798487442.1730142,
 "0e0ca08165657817": 1798108233.1547406,
 "0e0deae60e0a4b81": 1798482034.7093396,
+"0e0f0d3c5441b354": 1798489226.0777333,
 "0e0fdce0a8cde2be": 1798023650.6624596,
 "0e1263f3dbc26330": 1798297826.4159884,
 "0e1a34836b63c021": 1797925232.7085648,
@@ -2152,6 +2069,7 @@
 "0fec34fcc6271d9c": 1798095655.51992,
 "0fec7107e1650fea": 1798182040.220344,
 "0fecd1e6ca7b8cf1": 1797280245.5474994,
+"0fed79b017df53a2": 1798489226.0777333,
 "0fee07c774ff3c6f": 1797892232.9541721,
 "0ff0972bc2b666dc": 1797860450.2655928,
 "0ff0f6484c902153": 1797856236.870207,
@@ -2372,6 +2290,7 @@
 "1275d5a531b2aade": 1797616228.640284,
 "127a284079cae350": 1797663647.1868145,
 "127ca119118778f4": 1797493826.8178804,
+"127d8885fd74c3cc": 1798489226.0777333,
 "1280098e79647a71": 1797319230.4648046,
 "12832e36d7d610ed": 1797577239.231285,
 "1284850136e441d5": 1798047040.6154501,
@@ -7135,6 +7054,7 @@
 "48788d3b768df8e3": 1798153824.357357,
 "4879451bbb574c3a": 1798358462.045726,
 "487aea979f398cf4": 1798143651.2553205,
+"487b0df419167171": 1798489226.0777333,
 "487c4585145cc032": 1797670840.0786483,
 "487ce5a19b9667c7": 1798111832.540715,
 "487d2a5a94b1cd9b": 1798046264.1108189,
@@ -15764,6 +15684,7 @@
 "a8fe50b964c0db70": 1798354840.4367065,
 "a8fecd5ea76d5279": 1797895854.3570485,
 "a8ffcf90649ef6b2": 1797369023.2096183,
+"a900ea1f96bf3a58": 1798489226.0777333,
 "a9034d99a82b5761": 1798053628.712841,
 "a9040686065e3683": 1797886228.9389899,
 "a90449c1a629b56f": 1798035627.4162388,
@@ -16195,6 +16116,7 @@
 "adb25a1ebaa69931": 1797510641.419377,
 "adb3915bb8390d40": 1797936030.3489642,
 "adb3e1ab9fdc0245": 1798354840.4367065,
+"adb50be13044e65d": 1798489226.0777333,
 "adb92c68860423a5": 1798051828.0028331,
 "adbf34e05a3d1ec4": 1797931834.3570774,
 "adc264af0e2134c7": 1797414023.431481,
@@ -17181,6 +17103,7 @@
 "b86070b720866c6f": 1798383642.9613981,
 "b861090949889b8e": 1797413436.0547647,
 "b866d5a4aee7558f": 1798107628.3159895,
+"b86bf42bda076c2e": 1798489226.0777333,
 "b86ff49bd1c6cd58": 1798240826.490294,
 "b875aaf59ccbc551": 1797843045.7852283,
 "b875daf309c12b52": 1797490837.9723356,
@@ -17641,6 +17564,7 @@
 "bdd30b4b297b013d": 1797424236.050188,
 "bdd4ec82e619a32a": 1797320439.7136102,
 "bdd76e38526b16fc": 1798268444.2755337,
+"bdd7919e47082665": 1798489226.0777333,
 "bdd8bfc307027e67": 1797353424.8229883,
 "bdda272743538a4c": 1798268444.2755337,
 "bddbbde1bc79d3bd": 1797324622.6633804,
@@ -18227,6 +18151,7 @@
 "c40a0d6eac43d8e9": 1797934246.4352252,
 "c40a39a7e82e58fd": 1797433827.9892654,
 "c40c765892511b56": 1797837626.289037,
+"c4110a6d40da3892": 1798489226.0777333,
 "c4169cd05d4b9717": 1797954027.1999846,
 "c4169fd0ca9c541a": 1797577239.231285,
 "c418be9d9c3337c6": 1797612629.4274828,
@@ -18639,6 +18564,7 @@
 "c8607192b750e2ff": 1797454223.8282123,
 "c865f28b9b420d54": 1797971451.7307093,
 "c86706126fb6dd72": 1797875432.7168992,
+"c86cbb688f705f77": 1798489226.0777333,
 "c86db684d7108b68": 1798474827.8676982,
 "c86e69a013e318e1": 1797404439.781835,
 "c86ecad6e9e0a83c": 1798474827.8676982,
@@ -21192,6 +21118,7 @@
 "e56fe0c6a8a34204": 1797879638.6444178,
 "e572abf9e5125759": 1798095655.51992,
 "e5785ff9ec7cbf8d": 1798131034.0161712,
+"e57a0a3e51ba727c": 1798489226.0777333,
 "e583c7f97d7b452a": 1798468825.9233627,
 "e589390e9c0596a6": 1797336628.889786,
 "e58a0c0b69530f99": 1797922844.167686,
@@ -22243,6 +22170,7 @@
 "f176b11f3adf0d24": 1798405241.0104153,
 "f1805ccf3495b422": 1797808247.5694308,
 "f187cefe4110366e": 1797867031.397663,
+"f1888c660804c012": 1798489226.0777333,
 "f1889ebc74ec1ac1": 1797604235.3492827,
 "f18916bce50cf429": 1797588057.2845361,
 "f18c410320726b7d": 1798282842.681294,
@@ -24758,6 +24686,7 @@
 "0fe6e02ed0beb5ab": 1797621648.8602757,
 "0fe720d276b22608": 1797922844.167686,
 "0fe7bffe3894cb61": 1797858038.662297,
+"0fe8cc9fad8c96d3": 1798489226.0777333,
 "0fe9c19e6cca3938": 1797345029.8813186,
 "0fed4d72aa1a5cbf": 1797331223.3114696,
 "0fef95c322ef2a89": 1797404439.781835,
@@ -25382,6 +25311,7 @@
 "17cde2152eab499c": 1797618634.139219,
 "17d81502d1f57470": 1797721240.4553869,
 "17dcf4fd6719a2c4": 1797511223.5227401,
+"17dead17a328d486": 1798489226.0777333,
 "17dfcd4636b9f6e7": 1797424829.0323288,
 "17e4e2873ebb8154": 1798137035.4667978,
 "17ece9c9607955fa": 1798151434.1231802,
@@ -29023,6 +28953,7 @@
 "4644ff6ad93f04fd": 1797371423.3063452,
 "4658bf75c5eaa29e": 1797456628.334187,
 "465ca49fd2dd08c5": 1797877840.5134876,
+"46645c05cfb3ddd7": 1798489226.0777333,
 "466fd46fa1a40a69": 1798387240.4234533,
 "4670ca363cde660b": 1798140027.860247,
 "4670e234fa33bd12": 1798097435.9378383,
@@ -30886,6 +30817,7 @@
 "5dc04846c4d29ab3": 1797517224.9191942,
 "5dc5d26ba382e9a0": 1797964239.5762389,
 "5dc6954c7642458e": 1798035627.4162388,
+"5dccda07f434434f": 1798489226.0777333,
 "5dce2173df6b3921": 1797540623.582529,
 "5dd2cb448839ae73": 1798464638.2699077,
 "5dd385fb01e94e79": 1797886228.9389899,
@@ -33689,6 +33621,7 @@
 "81d34e1ead928320": 1798050026.516396,
 "81daacd1518ba969": 1797412836.6306734,
 "81dc261e6dd1fb8c": 1797367223.8173718,
+"81e2f789ce5d8c91": 1798489226.0777333,
 "81e500762a219be1": 1798051828.0028331,
 "81e55c2bb2bb6991": 1798222825.6375275,
 "81e6a9170b70ef70": 1797404439.781835,
@@ -34216,6 +34149,7 @@
 "881959a601042053": 1797318064.3532126,
 "8820a58dab3c4fca": 1797750043.3847342,
 "88222331497b421d": 1798123228.3869774,
+"882677d0d592514d": 1798489226.0777333,
 "8828214876874b4f": 1798479038.3100414,
 "882e8f57c6e87fc9": 1798107027.2121198,
 "882ff4133689f8be": 1797924024.7983644,
@@ -40642,6 +40576,7 @@
 "db6c9cbf61184257": 1797782453.1096656,
 "db6dcb41fd1735c2": 1798134627.269807,
 "db79db2b5dce2fb1": 1798033826.115411,
+"db7be2cff308858a": 1798489226.0777333,
 "db8571694a43e29a": 1798014632.2159858,
 "db8ce28d72cf720a": 1797288041.6059327,
 "db8facca8c6e363f": 1797538227.2629626,
@@ -42946,6 +42881,7 @@
 "f83408dc8eae561c": 1797349821.4333353,
 "f83577a716922ff4": 1797490837.9723356,
 "f8368562bf0fdb0f": 1797490837.9723356,
+"f839e0a164f79f6e": 1798489226.0777333,
 "f83cff7a803cb5a4": 1797942026.2475915,
 "f8422e40cee603eb": 1797844825.5128353,
 "f8462c76b2b5dc5b": 1797617425.453755,
@@ -43322,6 +43258,7 @@
 "fd6cc8954f047953": 1798050635.722444,
 "fd6eb6cf90e14db5": 1797405029.1902199,
 "fd6f7ff637f670ce": 1797678041.1534865,
+"fd6f8741c5a92237": 1798489226.0777333,
 "fd6f977824d70802": 1797674440.5826724,
 "fd75283705f3adee": 1797836441.7791197,
 "fd79c86498460073": 1797627030.664511,
