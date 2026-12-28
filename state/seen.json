@@ -542,7 +542,86 @@
 "t": "12-28 09:00"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU09DNFZzZnNGY2lkRE1WWmlxNlMwOGZ6YTlEMENLYUVjb1R5Z3VhM0hvUWQ5TzRScjVpb0JyRUk2Sk5kQUNSWGE2dXZyeFZSMkdVcnR2OEI5LUwzbzJtcWp5d3g1NC1GRC01OVNOdUdMN0tBWWl0RWFEcXR5Tmp3aEJLN2wyODlzdzN5MlBSTFByUGZOWjkzaFloWHA0VjJCU0pDRTQ4TWZTcG9IQ3d6YzEwTQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg \u5b8f\u89c0",
+"summary": "EQT Lifts Kakaku Offer Again, Prolonging Battle with Bain, Oasis &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "EQT Lifts Kakaku Offer Again, Prolonging Battle with Bain, Oasis - Bloomberg.com",
+"ts": 1798444903,
+"unmatched": true
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQUZvenV4SjZTZC02SUJHQUd5dlJ2aGxCOVBPNzNxMnlvNENvTmlrVk5sZjhmMHBzSHJFYmNpQUZhWGduVEJTNVFJa0lYODF1UzloWjRnQnJud0NtQmdXRlZvSldkQldDWXhMb3pKVTk5cW9nZ0NxZnZvVldxNWFlVHZkaWJRbHFFRk1LZWFwVEkxZUxfemEtQkJabmdVLWc?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "Samsung Display patent filing proposes replacing cover glass with dual-layer films &nbsp;&nbsp; digitimes",
+"tags": [],
+"title": "Samsung Display patent filing proposes replacing cover glass with dual-layer films - digitimes",
+"ts": 1798446000,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0tMZE8yLXNwYTM5ODVJYmtGcTdfSHZRU3pKaWx4Sy1GUVhMYmlPM0NfWjhCT0VWOTlmX0ZTNmZEYVNnTm1sRDctamxfRllRYW5sTDFxTHM2LTlqMU5xTkowUFgyQldzd2o1VHcyb25Ed2hza0puNS1OVjdEaGtXYmdLUHJzWjZ1bHpPeGItSzVJYzBHNFozSnBB?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport &nbsp;&nbsp; digitimes",
+"tags": [],
+"title": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport - digitimes",
+"ts": 1798446900,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/prysmian-to-buy-tkh-groups-optical-fiber-business-for-225-million-euros-5104288",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "Prysmian to buy TKH Group\u2019s optical fiber business for 225 million euros",
+"ts": 1798447366,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTV8wVUEweGV4UXplOFczQ01ET0NYbjZnY181NnpEbFlFVnE2TTV2aGtnVGw1eTdJYzJTdzR6bnZOU2RvY3pvUVJ6OTFEY01USzlYOFBZM3RkcUJjSVRqRDJGb2RKdEdiMldYdERraVcwVkM4Y1NVdVhBWHJwLVUxU081U2NEblNscGtBbkdfU3R0cmtrNUJlVFljUUg3TFJzSFRSYkxEc2ZWZ0hLc3VMcjN3?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg \u5b8f\u89c0",
+"summary": "Italy\u2019s Antonio Tajani Says He Hopes There Won\u2019t Be a Cuba Escalation &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Italy\u2019s Antonio Tajani Says He Hopes There Won\u2019t Be a Cuba Escalation - Bloomberg.com",
+"ts": 1798447951,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOck9tcm1NT3djd2lOcG5fTDFBMFJSUGYxUGlxWWRLN0xFYXFqaXJsS3BvZHVFTDJBWEpTR3FhbXEyd2I2X0dERGhrdFBXcWFQWmxBdWt4bjFCVUhJOElXUXM4VlZ1NGdwQmxMaGN6OTJQaFFwMFVwdmNXa1I0N25xWUdWMDZHeWZEc3R5bGZGb1BMRjQwUGJfQ1YxTXVJMklpY216d01LaW0?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg \u5b8f\u89c0",
+"summary": "Why We're Still Learning From Perry Mehrling (1959-2026) &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Why We're Still Learning From Perry Mehrling (1959-2026) - Bloomberg.com",
+"ts": 1798448417,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +631,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-28T07:00"
+"last_date": "2026-12-28T08:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +644,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-28T07:00"
+"last_date": "2026-12-28T08:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +674,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-28T07:00"
+"last_date": "2026-12-28T08:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-28T07:00"
+"last_date": "2026-12-28T08:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +711,9 @@
 },
 "last_date": "2026-12-24"
 },
-"_last_check": 1798445435.1261096
+"_last_check": 1798449035.3145268
 },
-"last_run": 1798448459.640478,
+"last_run": 1798449037.096286,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -4230,6 +4309,7 @@
 "2946a02c7d68f8bc": 1798098026.3336303,
 "2947fc1f35d9db8c": 1798053628.712841,
 "2950c56ad2709a9a": 1797955830.9855232,
+"295410eb281cd9f1": 1798449025.7252197,
 "295a90b120ec8286": 1797717641.8910635,
 "29613311f1b61de0": 1798015830.2136445,
 "296756b1a3f31e3c": 1798118446.8204463,
@@ -4287,6 +4367,7 @@
 "29e5624d235cc9d8": 1797889826.6627955,
 "29e6d918c725bcbf": 1797542445.2116714,
 "29e9089be65db952": 1798033226.8218796,
+"29ed7e74d04b2c7e": 1798449025.7252197,
 "29eda4dccddb713e": 1797543035.8375914,
 "29edc496a71928f0": 1797969030.7777638,
 "29ee16646f1078ca": 1798147835.5306528,
@@ -10525,6 +10606,7 @@
 "6fd8247ab215bbb6": 1797490837.9723356,
 "6fda4aec276e4d3b": 1798155031.8921895,
 "6fe6039b23280fac": 1798103426.534425,
+"6fe9f61475e9f31d": 1798449025.7252197,
 "6fec9937500e7591": 1797945028.0676806,
 "6ff18007cef86a7c": 1797931227.6268902,
 "6ff2a021c6a562a5": 1798021252.4848087,
@@ -10852,6 +10934,7 @@
 "7389f2b1255113b1": 1797840036.3285897,
 "7391ad67f19ee35a": 1798044626.1176004,
 "7391bcdefc9edbc3": 1798065627.6048734,
+"7395f295f16d73d9": 1798449025.7252197,
 "739655665c69e316": 1797613830.0540385,
 "739717d2b2f73e3a": 1798095655.51992,
 "7399480bdeb26d98": 1798369243.875707,
@@ -16346,6 +16429,7 @@
 "b0987908d01d6702": 1798060826.4104555,
 "b09bb0e3e30665be": 1798189833.1670184,
 "b0a05aacbc0f5b10": 1797616838.9400475,
+"b0a4a43c3f8db644": 1798449025.7252197,
 "b0a958e72fb4145b": 1798447831.0365696,
 "b0b397fb3b86c6f5": 1798097435.9378383,
 "b0b4f2e91dbcca8b": 1797952225.6993833,
@@ -16455,6 +16539,7 @@
 "b1e00420ddf30375": 1797874846.5829258,
 "b1e219d4db34f566": 1797404439.781835,
 "b1e33d3a983f276f": 1797837626.289037,
+"b1e8b64c77797970": 1798449025.7252197,
 "b1eb1ac2127a233c": 1797510641.419377,
 "b1f28b41d4f0e34c": 1797493826.8178804,
 "b1f436993bbb16d4": 1798441826.7783926,
@@ -20599,6 +20684,7 @@
 "e0e6920b8febccf1": 1798009243.172349,
 "e0ea5ee444b42a48": 1797885032.8852875,
 "e0eac1aececd9f50": 1797699639.8935878,
+"e0ec516854f2ecf3": 1798449025.7252197,
 "e0f59ecc407d5d42": 1797259234.3937664,
 "e0f99070b214aad1": 1798236631.0702841,
 "e0fa8ad0afcad123": 1798192226.6580498,
@@ -23168,6 +23254,7 @@
 "fd7b5fcae7d8c487": 1798354840.4367065,
 "fd7de03a09723dfb": 1797579644.5181699,
 "fd7ebbaa4044f109": 1797925232.7085648,
+"fd819de8ec726fcb": 1798449025.7252197,
 "fd81b0e7a4ff097f": 1798387240.4234533,
 "fd9097d3b431004e": 1797957033.7368064,
 "fd90a968405c09ac": 1797547825.161564,
@@ -26024,6 +26111,7 @@
 "221ef77c8a80ccae": 1797268231.3404672,
 "222293e15922ea20": 1797342023.5619671,
 "2226a0c12cf83fcf": 1798039839.884457,
+"222744871328bdba": 1798449025.7252197,
 "222896bc3f23170b": 1798038045.6922908,
 "222ab3fcaf6be3a9": 1798219834.7067223,
 "222e1d6eb1a8b6f7": 1798099826.4682689,
@@ -33452,6 +33540,7 @@
 "808fad82618aa0f4": 1797867031.397663,
 "8090059efa07262d": 1798279161.5265996,
 "8090de2452411091": 1797441622.0299997,
+"8093f43e97691e16": 1798449025.7252197,
 "8097e89bdb69a96e": 1797983426.2868114,
 "809ca47626e29902": 1797507622.339119,
 "80a6ee3d8268bb82": 1797378622.0652246,
@@ -35284,6 +35373,7 @@
 "985a52aaae09a874": 1798128043.8664536,
 "9860e05133bbc231": 1798046264.1108189,
 "9865f1a416675eef": 1797960029.4394133,
+"98661b7cba63324b": 1798449025.7252197,
 "98671dcf51f7a8fe": 1797282629.7494555,
 "9867d702f7e4b961": 1797430222.4112494,
 "987165cb44b9333d": 1797515426.4762836,
@@ -37279,6 +37369,7 @@
 "b12c62904139e55e": 1797895854.3570485,
 "b12cc85b450a0565": 1797591641.0408208,
 "b12e8559f925f919": 1798030841.8996978,
+"b131e5667d7a76ed": 1798449025.7252197,
 "b133d9bb6f2de978": 1798224626.8161836,
 "b13ad6b133f21482": 1797936638.8800967,
 "b13f15f332f1846f": 1797928235.3544447,
@@ -39211,6 +39302,7 @@
 "ca1d5bed242ad5fe": 1797879638.6444178,
 "ca1deefb983b7b5f": 1798401637.3360083,
 "ca255c1c5240dc7a": 1797346842.2109365,
+"ca26348336e1af64": 1798449025.7252197,
 "ca26f94ef719ddb5": 1797706839.9904227,
 "ca282d5d9b914a76": 1797322834.0359614,
 "ca2cd958d70a2b6f": 1797525033.3737833,
@@ -41613,6 +41705,7 @@
 "e955ace75b74c728": 1797345029.8813186,
 "e958ebfb748c1b84": 1797594647.674239,
 "e9648fcb456860c9": 1798185026.972157,
+"e96ad37879ddbcff": 1798449025.7252197,
 "e96e7440339439a5": 1797596421.0151112,
 "e96fa6113e600692": 1798049426.0992627,
 "e9718b9409345e92": 1798009243.172349,
@@ -42957,6 +43050,7 @@
 "fa4bfc7aca1f0c7e": 1797240041.0451472,
 "fa515abdfbf7ca31": 1797423030.8484488,
 "fa52cf844d1569ec": 1797424236.050188,
+"fa53b51169b664ab": 1798449025.7252197,
 "fa55c02dc0b0b7db": 1797361238.2786562,
 "fa58ceed5b5cf55a": 1797529829.0294137,
 "fa5a287f6800239b": 1798294228.9912055,
