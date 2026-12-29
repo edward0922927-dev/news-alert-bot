@@ -542,7 +542,34 @@
 "t": "12-29 18:40"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczdrUVAzbjF0ZGZ1dkc2SEV4aURWMmdEcUI1ejRoNnlxZW5HYkZIdUlOX3dLRVBGZklPSmpWbU0xa2NyN3AweGtHOVd3aE90aVhwaHpLdjBLd1otM19Bd0MySDd3RVJHWFVJTVk4LXBGeFl4QzM0MVJ2M0E1X1E3MWdubU5wNmhpUHZXUE9xMkMzS18xZll5NVY4UERTQktCcXpBRmMzMGFyY1RPVGc0RERMLXpIYkhqcm9tXy0xbl9IcFU?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "Brazil's CSN seeks to secure loan of around $1 billion tied to sale of cement unit, sources say &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Brazil's CSN seeks to secure loan of around $1 billion tied to sale of cement unit, sources say - Reuters",
+"ts": 1798569463,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "MarketWatch",
+"summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+"tags": [],
+"title": "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
+"ts": 1798569780,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -634,7 +661,7 @@
 },
 "_last_check": 1798567252.7912405
 },
-"last_run": 1798569651.7903125,
+"last_run": 1798570239.2031853,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -4461,6 +4488,7 @@
 "2a581b809d990123": 1798111230.2283807,
 "2a5a4804c1f827dd": 1797599448.2854507,
 "2a5b7e18705979e8": 1798240232.159005,
+"2a624f47312fedb8": 1798570229.8179922,
 "2a657eac327f86ab": 1798033226.8218796,
 "2a65957833b2370f": 1798234826.850149,
 "2a66fdc2d502e01d": 1797448827.5494058,
@@ -5883,6 +5911,7 @@
 "39bb7c25eb6bacb4": 1798009243.172349,
 "39bc7924d50773bc": 1797880227.7884607,
 "39bdc0074d25f81b": 1798460430.752244,
+"39c1f1b7b12df5d6": 1798570229.8179922,
 "39c49a8bca8c4d6a": 1797523823.804189,
 "39c905bfe730eaa5": 1797372035.4261818,
 "39d6150a8d956782": 1798149028.7165933,
@@ -20452,6 +20481,7 @@
 "d84fc22fed46aaef": 1797523823.804189,
 "d8508a87bcc19dbb": 1797951034.2135751,
 "d853391497e19e3a": 1797490837.9723356,
+"d859c8d6625a311f": 1798570229.8179922,
 "d85ae8887cfa40a8": 1797490837.9723356,
 "d85c037cca32bd6b": 1798047040.6154501,
 "d85c3211a767819e": 1798354840.4367065,
@@ -28240,6 +28270,7 @@
 "33c534a70eb9b6d3": 1798028429.093632,
 "33c8fdbdb744b2c5": 1797753641.774689,
 "33cff2b5ef67527e": 1797750043.3847342,
+"33d1349676637205": 1798570229.8179922,
 "33d4577ef7399d4f": 1797636028.3134181,
 "33d461dd3e28d569": 1797778838.9736006,
 "33d9386988d43f7a": 1798009243.172349,
@@ -29966,6 +29997,7 @@
 "49a5a6d9b6a96b46": 1798441244.5926821,
 "49a992a32100e6b8": 1798029032.0857651,
 "49aa479f89d340b4": 1798354840.4367065,
+"49acfae0fe76184e": 1798570229.8179922,
 "49ad565a644cf48f": 1797590428.0037913,
 "49b0ba674554f04f": 1797490837.9723356,
 "49b1d70acf23e100": 1798441244.5926821,
@@ -36244,6 +36276,7 @@
 "987165cb44b9333d": 1797515426.4762836,
 "9875d9532a019b20": 1798062030.3317256,
 "9876ab5f5b515341": 1797378622.0652246,
+"98773c0642497bfc": 1798570229.8179922,
 "987808a5fb919763": 1797696034.8693087,
 "987922c1470c5b8f": 1798218048.5008686,
 "987a488f0cdf101a": 1797577239.231285,
