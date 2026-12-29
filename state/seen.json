@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798586444.200634,
+"ai_last_review": 1798587566.7027915,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 6,
-"ok": true,
-"t": "12-28 20:40"
-},
 {
 "err": "",
 "kept": 0,
@@ -540,125 +531,18 @@
 "n": 5,
 "ok": true,
 "t": "12-29 23:20"
+},
+{
+"err": "",
+"kept": 2,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 10,
+"ok": true,
+"t": "12-29 23:39"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yeDQzX2UwdjJpMGsxekYzT0Izek1feUR1Ukc1b2h4NGNWdXJXX0pjR1NmVVNzTENPVndqbjJxS0xEak1fMTBIeVFVdk13ampGZkNOclY3eTF0dE9vY19oNGxGNVB3U1k2cDJBSjlBYW8?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters \u5b8f\u89c0",
-"summary": "PRMMF.PK Stock Analysis: Prediction, Earnings, Dividend &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "PRMMF.PK Stock Analysis: Prediction, Earnings, Dividend - Reuters",
-"ts": 1798566196,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3pHejhZem9ZdVpIdm9zYjRCcjF2OHUwX3E2Vy1EM1RmZXUxOV9TZDIxYXZueUczNmtKWWt3bEJfbE9vZkJYRkxKa0ZZRG03UlJIUUlfeWxQUGpBVWQyWlIwc2h1U212SGs0ZTZDakpyTjM1Wjh5aXVKWVVzNnJCNVZhazdjdklE?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "26 photos that captured the year in showbiz &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "26 photos that captured the year in showbiz - Reuters",
-"ts": 1798582080,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtNVQyM2NXaTdCb2FRS1BKSTZYMlVqc0tNSDYxMmlYSkxMQXVNWkZSLVoxa2NVeWhyeEZtZ3psdFFNQ2M0Y3QxNG10bWVneHB4YXo2cC1WM05VTUY4YVNXc3pjRFkyTEk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Times Square confetti test brings taste of New Year's Eve &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Times Square confetti test brings taste of New Year's Eve - Reuters",
-"ts": 1798586034,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.thelec.net/news/articleView.html?idxno=16833",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Elec",
-"summary": "Snet Group is streamlining low-profit businesses and concentrating personnel and resources on its artificial intelligence (AI) operations, which have delivered strong results. The group plans to expand its AI business beyond graphics processing unit (GPU) infrastructure deployment into software and",
-"tags": [
-"GPU"
-],
-"title": "Snet Group Restructures to Focus on AI and Security",
-"ts": 1798618849,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.thelec.net/news/articleView.html?idxno=16819",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Elec",
-"summary": "Following the exposure of approximately 1,600 personal information records belonging to Samsung Electronics employees, a ransomware group has claimed to have stolen 1 terabyte (TB) of internal Samsung Group data, raising questions about the validity of its claims.According to ransomware tracking web",
-"tags": [
-"SSNLF"
-],
-"title": "Ransomware Group Hyflock Claims Theft of 1TB of Samsung Data",
-"ts": 1798618849,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.thelec.net/news/articleView.html?idxno=16811",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Elec",
-"summary": "Dongwon F&amp;B said 5,168 customer phone numbers were exposed after hackers breached the servers of MatrixCloud, an outsourced call center service provider.According to Dongwon F&amp;B on Dec. 28, attackers gained access to MatrixCloud's servers at around 11:36 a.m. on Dec. 25 and improperly accessed recor",
-"tags": [
-"Hack"
-],
-"title": "Dongwon F&B Reports Leak of 5,168 Customer Phone Numbers in Call Center Vendor Hack",
-"ts": 1798618849,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.thelec.net/news/articleView.html?idxno=16796",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Elec",
-"summary": "SOOP and Google Play will jointly invest in and operate the AfreecaTV StarCraft Team League (ASTL), a team-based StarCraft competition, beginning in January 2027. The partnership, which builds on Google Play's sponsorship of the existing StarCraft individual league, will also expand to StarCraft II",
-"tags": [
-"GOOGL"
-],
-"title": "SOOP, Google Play to Co-Invest in StarCraft Team League",
-"ts": 1798618872,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.thelec.net/news/articleView.html?idxno=16794",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Elec",
-"summary": "Cryptocurrency exchange Coinbase is suspected of losing more than $86 million worth of digital assets in a cyberattack.Coinbase said a \"small amount\" of funds had been withdrawn, without specifying the amount. The company said customer assets and business operations were unaffected and that it had p",
-"tags": [
-"COIN",
-"Hack"
-],
-"title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
-"ts": 1798618872,
-"unmatched": false
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -750,7 +634,7 @@
 },
 "_last_check": 1798586440.5879953
 },
-"last_run": 1798587042.9075272,
+"last_run": 1798587570.9746153,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -7929,6 +7813,7 @@
 "4f231bccb452a05d": 1797607834.3871174,
 "4f25e3a4e41f72d0": 1798048234.4249005,
 "4f2c289b9ea492d8": 1797757240.5014458,
+"4f2c5b8fe81e1764": 1798587554.277912,
 "4f2c5fd644321dd9": 1798492230.2016215,
 "4f2d34e22cd72511": 1797929444.497539,
 "4f2ed4815bcf0ffe": 1798545027.7308364,
@@ -8811,6 +8696,7 @@
 "58b06ed9c697842a": 1798048840.9465067,
 "58b3577978c09cd6": 1798548627.8257318,
 "58b62705abd1eefc": 1797836441.7791197,
+"58bbfcbacf65391d": 1798587554.277912,
 "58bd1e87145016b6": 1798096828.5176032,
 "58bf769521aacca7": 1797522022.8058028,
 "58c0f1a24d553a5e": 1798137629.842325,
@@ -11866,6 +11752,7 @@
 "79af35c887a11b59": 1798117847.0221217,
 "79b90fb5e3803681": 1797978029.5962763,
 "79b9fc37bfbef67f": 1797599448.2854507,
+"79c16b914c2ddf5d": 1798587554.277912,
 "79c255edc7b9a283": 1797925232.7085648,
 "79c7564dd499a7cb": 1797922844.167686,
 "79ca468d0fc9099b": 1798009243.172349,
@@ -19394,6 +19281,7 @@
 "cb8abb127b5b6d56": 1797703251.9272115,
 "cb8c30b578d9abfb": 1798011629.2142596,
 "cb8e64585e5867cb": 1798147227.3273375,
+"cb953bacb88184e8": 1798587554.277912,
 "cb97df442dfa8078": 1797535834.1895728,
 "cb99a13e5cace909": 1797619826.5318987,
 "cb9a37ffef5960cf": 1798095655.51992,
@@ -20660,6 +20548,7 @@
 "d9f80edf01f5a519": 1798290044.5715063,
 "d9ffe684fd958599": 1797922844.167686,
 "da035a44f415391e": 1798095655.51992,
+"da052bc09853a0e9": 1798587554.277912,
 "da07d18d1bccdf34": 1797836441.7791197,
 "da0b135b5f69ae7d": 1797501643.3653023,
 "da0c4d348243ef62": 1798441244.5926821,
@@ -21159,6 +21048,7 @@
 "df9dbf146e7a3d49": 1797601229.8290114,
 "df9dd38ab7a55d51": 1798527642.2008712,
 "df9f8bf0de1f0428": 1797925232.7085648,
+"dfa07b20670b516e": 1798587554.277912,
 "dfa118c27f3caf4d": 1798233628.404955,
 "dfa34674bdb86655": 1798009243.172349,
 "dfa46921ae618ed3": 1797404439.781835,
@@ -21218,6 +21108,7 @@
 "e0759fc6995ab95d": 1798483829.21008,
 "e077f1897fa98bb5": 1797836441.7791197,
 "e07831f1c153f8e5": 1797439824.591638,
+"e0797cec06e38fe9": 1798587554.277912,
 "e07c8710aa566347": 1798143651.2553205,
 "e08064f82875f904": 1798401637.3360083,
 "e080df1d5c37148e": 1797526221.9920628,
@@ -21518,6 +21409,7 @@
 "e371bccf03672603": 1798182040.220344,
 "e3723bb4c7cd4e90": 1798129227.8606343,
 "e37711cc0af320ee": 1798479038.3100414,
+"e377d0cb38369dcf": 1798587554.277912,
 "e37cbb673f11d3f3": 1797836441.7791197,
 "e37ceabb110c947a": 1797978029.5962763,
 "e388b94b53690898": 1797922844.167686,
@@ -22858,6 +22750,7 @@
 "f230824807aa05f6": 1797405029.1902199,
 "f232b98016c7dfee": 1797885032.8852875,
 "f23d2f5312317d4e": 1798208423.2446752,
+"f2438fb0b210c7c8": 1798587554.277912,
 "f249f0539c9c6920": 1798117241.8981783,
 "f24d7dc09ba8d316": 1797864628.6319125,
 "f24e20da8fa34b79": 1798218048.5008686,
@@ -25623,6 +25516,7 @@
 "12d3bf500235051c": 1797771638.0635345,
 "12d4c2574af51e6d": 1797800439.3300905,
 "12d6fd715475581e": 1798444842.3068132,
+"12da5570cbd44181": 1798587554.277912,
 "12daad09bc7782e1": 1798441244.5926821,
 "12df086d71cd1386": 1798182040.220344,
 "12e47fcffc034ddd": 1797598843.6872163,
@@ -26258,6 +26152,7 @@
 "1a7558f7173a6907": 1798527642.2008712,
 "1a779e5262bb6638": 1797414627.5630596,
 "1a79ff31ea5ef310": 1797511822.1868823,
+"1a7c53afe8d892e2": 1798587554.277912,
 "1a7dc4d938f3ba16": 1797886228.9389899,
 "1a8177ae18705acf": 1798009243.172349,
 "1a827a12ff95d470": 1797877840.5134876,
@@ -27353,6 +27248,7 @@
 "2812d749a8dd8257": 1798062637.8140209,
 "281994e258e5d0ba": 1798191035.3946114,
 "281ab4eac6f78709": 1797595241.1761203,
+"281c190b037711a7": 1798587554.277912,
 "281c3299404848ea": 1797435032.811137,
 "281e766d1dba4f51": 1797696034.8693087,
 "28225b69428c03ab": 1797537644.626023,
@@ -27633,6 +27529,7 @@
 "2b9941d41a284a27": 1797674440.5826724,
 "2b9aef1dbe9f7587": 1797510641.419377,
 "2b9cffae44843e25": 1798068027.6473045,
+"2ba04ab126bc9240": 1798587554.277912,
 "2ba13063fd4434ef": 1798122027.024943,
 "2ba319374e2392be": 1798153242.2282832,
 "2ba578485cd7ffd8": 1798117241.8981783,
@@ -29450,6 +29347,7 @@
 "4249ef8ebc35b1b1": 1798012842.84809,
 "425390587b1077b9": 1797524422.6749778,
 "425a24a0a9e06cc9": 1798035627.4162388,
+"425e65dd30289ffa": 1798587554.277912,
 "4267d77d6651fbf3": 1798155627.5092297,
 "426e1033841ccecb": 1797922844.167686,
 "426f2d2824b18f4a": 1798155627.5092297,
@@ -30208,6 +30106,7 @@
 "4befa8a0a06b4074": 1797928829.1417742,
 "4bf0ee2e1b7de430": 1797511822.1868823,
 "4bf1fbb89a04d1ef": 1797543035.8375914,
+"4bf35fc37570996b": 1798587554.277912,
 "4bf7bfbb86b2a02b": 1797611435.5019033,
 "4bfc6e2fabcc4fa9": 1798126837.9375432,
 "4bff0e13d2223407": 1797897024.582442,
@@ -35440,6 +35339,7 @@
 "8ca5ca0c13f2b6dd": 1797543651.475583,
 "8cab02820cf24d40": 1798069226.1578681,
 "8cac6098bf2710a1": 1798241434.9699862,
+"8cb41853ec11c91d": 1798587554.277912,
 "8cb6118a604b0303": 1797601828.1878097,
 "8cbc19edc00ca312": 1797880227.7884607,
 "8cbe0cbba0f3ae79": 1798441244.5926821,
@@ -36187,6 +36087,7 @@
 "9703b98000b42415": 1798408837.8886535,
 "97061fd396766b21": 1798030841.8996978,
 "9707f91a9c236925": 1797952225.6993833,
+"970b36459700c498": 1798587554.277912,
 "970f6fca6999edaf": 1798225843.6620688,
 "97116e9791694c0c": 1798408837.8886535,
 "9715eb23d70ee2ed": 1797546024.6284711,
@@ -41321,6 +41222,7 @@
 "d7b58938ec9a8ba8": 1798111230.2283807,
 "d7b6ff602b900b0c": 1798447831.0365696,
 "d7b7fbba2024ebba": 1798048840.9465067,
+"d7b889b3c123d4cd": 1798587554.277912,
 "d7c45bd02fc1e462": 1798182040.220344,
 "d7c630494b0f4ed0": 1797577239.231285,
 "d7c76472978a0a25": 1797963634.538855,
