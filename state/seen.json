@@ -542,7 +542,195 @@
 "t": "12-30 17:01"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEVLMzFvLTRLZWdsbThPNVh1eDAwSGZCRnQ5cGZkTEsxeGZnZFVGQjA4S2lTcllIRDN1THBoUGNPcUFWM0J4YVBBOWYwdzh0czUtRWNwZ0pfZXZadnlqdFloVmdwOHE2Tk5SR0h3NFVsV3VweUV5cDZPLWFzU21UdDI3djg1YWdnUkZKb1B1QnFxTUJnUWowTVZyNVUtaFBnd3NERDJONFJLVks1MnhDcHZ1OA?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election - Bloomberg.com",
+"ts": 1798644406,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREFSWTkxNWttYURsbjFia2Z0LWtEdEJWS2czQU9ZWEdYSHhVT0RkcXAzWUwzY1U4VXFJVDkzZngwZXRvQWhPMkRoRVk4S2Eyc0JFU0otWmNTUFdVWkM1ZDh3WXR2cDlyY1FDQkdzbnRESUVDRnpRS1JmMEJsQ1ctWDlFcnl3djg?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
+"summary": "Column: Why Taiwan's new PFAS rules could put chipmaking trade secrets at risk &nbsp;&nbsp; digitimes",
+"tags": [],
+"title": "Column: Why Taiwan's new PFAS rules could put chipmaking trade secrets at risk - digitimes",
+"ts": 1798646700,
+"unmatched": false
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1RaZFllY1RWaEdaVHB2ck1iVE51UzBNYlBCVmpIOTB0YUctRDZpQUo1ODZxWElWVm9TOXM2bEdQV2ptU2wtb1VwWFJfanBOdUdiV3cyZGs5NXRjTDlWTnlMLWxtNmR4cmwtcnAxRnJzdXhNTV91Q3BucnN6Z2RMZVFtSWFPX1BBMjBMVW85OWdOVGx1Vzh4QzRGSWMwWGVyUURUcEtkZzZYc25faWx4NVNLTFRfUQ?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u57fa\u5efa",
+"summary": "Eni JV secures \u20ac385 million in state incentives for Italy battery plant &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Eni JV secures \u20ac385 million in state incentives for Italy battery plant - Reuters",
+"ts": 1798649480,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687591-regencell-bioscience-holdings-rises-over-6-amid-recent-volatility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Regencell Bioscience Holdings rises over 6% amid recent volatility",
+"ts": 1798649957,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687632-agtech-food-innovation-etf-declares-semi-annual-distribution-of-02100?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "AgTech & Food Innovation ETF declares semi-annual distribution of $0.2100",
+"ts": 1798650023,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Reuters",
+"summary": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports - Reuters",
+"ts": 1798650037,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "Mempool.space data shows nine transactions alone used about 68% of the later block\u2019s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"tags": [
+"BTC"
+],
+"title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
+"ts": 1798650050,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Decrypt",
+"summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+"tags": [
+"ETH",
+"SOL"
+],
+"title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+"ts": 1798650062,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687633-brazil-active-etf-declares-semi-annual-distribution-of-05700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Brazil Active ETF declares semi-annual distribution of $0.5700",
+"ts": 1798650082,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/frontier/ai/no-claude-license-could-now-exclude-other-ai-labs",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "The project drew more than 26,000 GitHub stars by Dec. 30. The revised license drops Anthropic\u2019s name and ties permission to how AI labs train models and what they offer the public.",
+"tags": [],
+"title": "'No Claude' License Could Now Exclude Other AI Labs",
+"ts": 1798650106,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687634-clean-water-etf-declares-semi-annual-distribution-of-02500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Clean Water ETF declares semi-annual distribution of $0.2500",
+"ts": 1798650145,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687635-e-commerce-etf-declares-semi-annual-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "E-commerce ETF declares semi-annual distribution of $0.1000",
+"ts": 1798650196,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687636-renewable-energy-producers-etf-declares-semi-annual-distribution-of-02000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "Renewable Energy Producers ETF declares semi-annual distribution of $0.2000",
+"ts": 1798650250,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://seekingalpha.com/news/4687637-climatetech-etf-declares-semi-annual-distribution-of-07400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "SA \u5feb\u8a0a",
+"summary": "",
+"tags": [],
+"title": "ClimateTech ETF declares semi-annual distribution of $0.7400",
+"ts": 1798650316,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -552,7 +740,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-30T15:00"
+"last_date": "2026-12-30T16:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -565,7 +753,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-30T15:00"
+"last_date": "2026-12-30T16:00"
 },
 "FNG": {
 "cool": {
@@ -595,11 +783,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-30T15:00"
+"last_date": "2026-12-30T16:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-30T15:00"
+"last_date": "2026-12-30T16:00"
 },
 "UST10Y": {
 "cool": {
@@ -632,9 +820,9 @@
 },
 "last_date": "2026-12-29"
 },
-"_last_check": 1798646454.0679836
+"_last_check": 1798650653.914521
 },
-"last_run": 1798650068.3444219,
+"last_run": 1798650657.2562056,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1622,6 +1810,7 @@
 "0a5e41b249cd0089": 1797636953.1070356,
 "0a63fde885a3943e": 1798124459.3925483,
 "0a6420bf693308f7": 1798027830.0190418,
+"0a647bf942ccc6be": 1798650646.5050464,
 "0a661fa0e466c476": 1797782453.1096656,
 "0a67f9476b38474a": 1797836441.7791197,
 "0a69533c91fdf13e": 1798101643.6024337,
@@ -1984,6 +2173,7 @@
 "0e861d888040f692": 1798398040.102119,
 "0e866c4813a3460e": 1798024829.3095634,
 "0e8cdc72830d0421": 1798633225.1662211,
+"0e8ef82952aae9dd": 1798650646.5050464,
 "0e9476e49a406374": 1798236631.0702841,
 "0e958b715c369eee": 1797882026.9335864,
 "0ea2405d0d2ba9fc": 1798480206.908051,
@@ -4206,6 +4396,7 @@
 "275693173fbd9f3b": 1798500647.9968524,
 "275d3f90ef14429a": 1798182040.220344,
 "276005189e56bad2": 1798479632.652103,
+"27605bbc2e993d57": 1798650646.5050464,
 "276384634e07524c": 1798149028.7165933,
 "2766145271acbcdb": 1797924633.2191513,
 "276627a447d724b9": 1798143651.2553205,
@@ -5997,6 +6188,7 @@
 "3a9efc0dc14d1c58": 1797495020.8358147,
 "3aa220e4aa8fcb2d": 1798051828.0028331,
 "3aa3e7bc3f5f055d": 1798441244.5926821,
+"3aa5ea3cb58cf1aa": 1798650646.5050464,
 "3aa6840ff4aa3594": 1798009243.172349,
 "3aa973803f32630e": 1798319428.8451736,
 "3aad7f8c55070634": 1798376438.9290679,
@@ -7026,6 +7218,7 @@
 "45e63e0cb7e5a88a": 1798063831.0260031,
 "45e841e66f3e8c11": 1798383642.9613981,
 "45e974dd4ee42425": 1798532438.9251702,
+"45f076d84cd9effa": 1798650646.5050464,
 "45f136b9a0bc29ff": 1797507622.339119,
 "45f76ac3604781d2": 1798575628.5505831,
 "45fa2f93883eaca6": 1797859227.516258,
@@ -7652,6 +7845,7 @@
 "4cff85082c95d883": 1798441244.5926821,
 "4d030cd5a97c3b3c": 1797936638.8800967,
 "4d06a4fb22cf093a": 1798449646.2022688,
+"4d0a2911cf5c1f42": 1798650646.5050464,
 "4d0d9907bd6d7d86": 1797838253.4902098,
 "4d13cfa971be5122": 1797778838.9736006,
 "4d171b08ea5b2abe": 1798568426.4078739,
@@ -13364,6 +13558,7 @@
 "8b560f62f12bca89": 1797442232.5292063,
 "8b58666bfc6e2b8c": 1798472446.8619123,
 "8b5b6ac0318d013f": 1798182040.220344,
+"8b601db536d09eeb": 1798650646.5050464,
 "8b6046cb585044f4": 1798095655.51992,
 "8b6148ce9dd091ae": 1798492230.2016215,
 "8b679ec84e91c398": 1797456628.334187,
@@ -14658,6 +14853,7 @@
 "98f4270d7a491395": 1798532438.9251702,
 "98f7047a12a43338": 1797853229.2090623,
 "98f7b427afd45974": 1798641625.520495,
+"98fca08a625ce797": 1798650646.5050464,
 "990117c4685f2200": 1798369243.875707,
 "99012caf51b8bfd7": 1797551424.668565,
 "9905a60b734e3d99": 1798394443.1357906,
@@ -14930,6 +15126,7 @@
 "9ba8ed2d0191e63d": 1797717641.8910635,
 "9bab5ab63d2ace57": 1797537644.626023,
 "9bb2915a07125cfc": 1797778838.9736006,
+"9bb4c18c95123526": 1798650646.5050464,
 "9bb5b6118c34f304": 1798066230.153035,
 "9bba245c0e205c15": 1798012842.84809,
 "9bc0e45c86cb4f77": 1798635643.7073717,
@@ -15316,6 +15513,7 @@
 "a001e1791b69f265": 1798412442.546591,
 "a0047486ab20a5ae": 1798268444.2755337,
 "a005b2c87fcb9d7b": 1798468825.9233627,
+"a0096da5d0082cf7": 1798650646.5050464,
 "a0099ccbf8dccee2": 1797498626.8388789,
 "a00a0cf4b8537bef": 1797872440.1691208,
 "a00a265941b00337": 1797626425.916448,
@@ -15818,6 +16016,7 @@
 "a5bbc10dfa004aa0": 1797543035.8375914,
 "a5bc93ee8a319e4a": 1798282842.681294,
 "a5c3ada0caa63a8f": 1798354840.4367065,
+"a5c4def289cfef3d": 1798650646.5050464,
 "a5c696458bb42596": 1797627642.5579598,
 "a5c819babe935103": 1797808247.5694308,
 "a5c97bc1e814c664": 1797936030.3489642,
@@ -17321,6 +17520,7 @@
 "b575940fd6dfe73e": 1797670840.0786483,
 "b576bfcd702a4e8e": 1798641625.520495,
 "b577b14acdd76930": 1798195233.857299,
+"b5793cd041a016d9": 1798650646.5050464,
 "b57ab70cef410183": 1797621026.9495656,
 "b57b8e885edcacbb": 1798472446.8619123,
 "b5833b0330b01841": 1797596421.0151112,
@@ -19121,6 +19321,7 @@
 "c927b368ab8ca090": 1798282842.681294,
 "c9310b68cbe48014": 1797950445.2632585,
 "c931deaabe453476": 1798383642.9613981,
+"c933ca9f4786e187": 1798650646.5050464,
 "c9377f37e65d77f7": 1798038045.6922908,
 "c9396810da2025ab": 1798224626.8161836,
 "c94698f18f22a8fb": 1798376438.9290679,
@@ -20248,6 +20449,7 @@
 "d5ca75dd340b51b3": 1798615835.2300396,
 "d5ca8e2bbdddeac6": 1798044033.1845565,
 "d5d054ca6098e75f": 1797516630.8007977,
+"d5d40b727a036d8c": 1798650646.5050464,
 "d5d96009c3762636": 1798462240.8456943,
 "d5dc259c4461405a": 1798009243.172349,
 "d5ddfe2a7e3ca09c": 1798527642.2008712,
@@ -24077,6 +24279,7 @@
 "004a0643e69d01da": 1798068631.1894047,
 "004b5c44454d1193": 1797750043.3847342,
 "0053f670361c2f3e": 1797528631.3600206,
+"00574dc3df7b32a5": 1798650646.5050464,
 "0058c3515234d663": 1797836441.7791197,
 "0059b776a6a63456": 1798441244.5926821,
 "005c65cb49c6c5a8": 1797624631.357486,
@@ -24093,6 +24296,7 @@
 "008895d00ee99e86": 1797513023.1929324,
 "0088e80d5dcf7b5d": 1797931227.6268902,
 "00891cb80010125f": 1798441244.5926821,
+"008a257fcb6551e2": 1798650646.5050464,
 "008e0d3dd33765b8": 1797663647.1868145,
 "0094f7c5420b21d0": 1797634842.267183,
 "00970eb47e95cb1b": 1797771638.0635345,
@@ -24141,6 +24345,7 @@
 "0125f4bc3a754821": 1798534225.9803648,
 "0126cdfb99e6231d": 1797946827.465924,
 "012c4211145f9ef4": 1797922844.167686,
+"01303ddadc5a389f": 1798650646.5050464,
 "0133d0779a538ab4": 1797490837.9723356,
 "01343b7c46ebaf62": 1797949248.225441,
 "0136ab55fa2748be": 1798618228.4207096,
@@ -27044,6 +27249,7 @@
 "255f60cb582d93de": 1798214443.225566,
 "25654b251cf69177": 1798018235.0331948,
 "25694e7f65c7cd9f": 1798068027.6473045,
+"256c665991a29010": 1798650646.5050464,
 "25741410a1ea31e8": 1797607229.2782779,
 "257587cfc9d953c6": 1797685241.8291473,
 "25779f4c42d0b80c": 1798558830.46503,
@@ -30738,6 +30944,7 @@
 "53f8423ea76e58d0": 1797971451.7307093,
 "53fb411539f37d6a": 1798545027.7308364,
 "53fb5455deb8cca6": 1798286435.0635576,
+"540001cd58b53020": 1798650646.5050464,
 "5400a8fa4d1ce800": 1797502826.0752504,
 "5402e2149389adbf": 1798441244.5926821,
 "540594e1a511a77a": 1797843641.490773,
@@ -32015,6 +32222,7 @@
 "63c558ce686da115": 1797532231.523828,
 "63c6e25d71f6f07d": 1798457433.2205806,
 "63cc55709029b6ec": 1798372841.5592363,
+"63cc9c91578b78e7": 1798650646.5050464,
 "63cd25e617c1db21": 1797845436.1669464,
 "63d4d0f137750185": 1798493445.2673485,
 "63d58a5987ade0fc": 1797852025.992061,
@@ -37763,6 +37971,7 @@
 "ab51fa425c9698be": 1797922844.167686,
 "ab598061a4a4bc5b": 1798013427.8222632,
 "ab5bf35b5b3636ad": 1798553434.4467864,
+"ab6379f3f6f0711b": 1798650646.5050464,
 "ab65d115811514d4": 1798441244.5926821,
 "ab69f5075b73a98f": 1798151434.1231802,
 "ab6e6359dadd601b": 1797757240.5014458,
@@ -39029,6 +39238,7 @@
 "bb5b174e5927a4bc": 1797531023.455844,
 "bb6460d6779fe792": 1797922844.167686,
 "bb66cad615e0ad78": 1798540828.0908444,
+"bb6a44711effc274": 1798650646.5050464,
 "bb6a50e2ea707bca": 1798566025.4072149,
 "bb6dcc85ae9fe962": 1798567827.4636507,
 "bb6e424d7e310e8c": 1798568426.4078739,
@@ -39077,6 +39287,7 @@
 "bbd69c68a8914de0": 1797492629.657225,
 "bbd75dfd28ecd9f6": 1798211429.2963507,
 "bbd8f3485960faf8": 1797753641.774689,
+"bbdac7961794d4ef": 1798650646.5050464,
 "bbdac90af115e41b": 1798527642.2008712,
 "bbdb3de8b4893209": 1798143651.2553205,
 "bbde49fab925b1e2": 1797589831.7196145,
@@ -40253,6 +40464,7 @@
 "caea595677e51f7b": 1798120845.319561,
 "caf4ba88236576c6": 1797883833.5226905,
 "caf55ee8396dfbce": 1797892232.9541721,
+"caf62fef092da3ab": 1798650646.5050464,
 "cafbee604531043a": 1797598843.6872163,
 "caff1acc191af081": 1798564825.0907962,
 "caff88ae6df760e7": 1797808247.5694308,
@@ -41371,6 +41583,7 @@
 "d95c11bcd3a422f0": 1798387240.4234533,
 "d95e79c29938dc25": 1798150225.245675,
 "d9744444646a5074": 1797582635.1186264,
+"d9749354a5e7af8e": 1798650646.5050464,
 "d9758c13cd259434": 1798182040.220344,
 "d979b4f72c9ebbec": 1798121427.073998,
 "d97b01eb603c713d": 1798444842.3068132,
@@ -41408,6 +41621,7 @@
 "d9f91c6a15b00723": 1797589228.5297105,
 "d9fac6c336701e33": 1798114227.7140305,
 "d9feddc302cfe022": 1798155031.8921895,
+"da009464ccab2a98": 1798650646.5050464,
 "da03b6a0ec6da3f3": 1798527642.2008712,
 "da05d09e167ea396": 1798401637.3360083,
 "da0644da80ef8ede": 1798009243.172349,
@@ -41564,6 +41778,7 @@
 "dbef1d86a5f9bb9d": 1797626425.916448,
 "dbf439d9fa34a644": 1798022427.5385866,
 "dbf5428539687c58": 1797877840.5134876,
+"dbf6fe6d8bcbdc66": 1798650646.5050464,
 "dbfb8b4e5e92ecae": 1797836441.7791197,
 "dbfc59074ad73b8a": 1798383642.9613981,
 "dbfd7713dacf3a7b": 1798614044.211562,
@@ -41975,6 +42190,7 @@
 "e0ff4f6ca6ff30e8": 1797528631.3600206,
 "e10034eea175c511": 1798197628.979271,
 "e10406dcb21f67be": 1798645828.9146738,
+"e105903dff37679a": 1798650646.5050464,
 "e1082729d0335de5": 1797681640.4626672,
 "e11549e4070954f3": 1798009243.172349,
 "e11baedd24c4cf46": 1798473642.070739,
