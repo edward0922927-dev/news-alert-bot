@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798624858.1112854,
+"ai_last_review": 1798626043.9653263,
 "ai_log": [
-{
-"err": "",
-"kept": 2,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 20,
-"ok": true,
-"t": "12-29 07:20"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,64 +531,18 @@
 "n": 8,
 "ok": true,
 "t": "12-30 10:00"
+},
+{
+"err": "",
+"kept": 2,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 10,
+"ok": true,
+"t": "12-30 10:20"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Reuters",
-"summary": "Sagar Defence Engineering valued at $2.3 billion after India market debut &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Sagar Defence Engineering valued at $2.3 billion after India market debut - Reuters",
-"ts": 1798607500,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmpOaWx5ZG5zRFZyXzJKa0hWcG81bF94WVluRzlLc0xZNDdfNUFZemJZX2s1ZTdfTVNLMURhYnRkSmJEU0xDeDZBTGpEOEh4ZldMSDFWRFZYSl9IMW5fMldQTS02aWp2elNKYWFOMUNYenYySEpPNWF5S3k5NmhaOW40SlJnWFNSVGpkZERfT0RCVW5CR1haX05LM1kxQ3kxZWhib2V5SEw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Breakingviews - COMMENTARY: Wells Fargo will break the big bank deal drought &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Breakingviews - COMMENTARY: Wells Fargo will break the big bank deal drought - Reuters",
-"ts": 1798614153,
-"unmatched": false
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFNrVDNLYzRCY3NxTjk2THhROHg1dFNwSU1kakQtS2NNVDZxQ0FyVm52VVd1ME1KdjJIUVN1VGZNS1RrVGlKeEsyX09Qb2ZjcXlSVkVqZ0hacG5mcGhWeUtWZHVZckM2VHF6M1Q3TmJzcENIbUdLM3poR2tkdFhlS2JmMmo2Ti02U3EzdkgzLVNxejFkRlRaQURjMlRoQk5QVzVWQU5OVXJyTktR?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
-"summary": "SK Hynix moves ahead with second Yongin fab &nbsp;&nbsp; digitimes",
-"tags": [
-"000660"
-],
-"title": "SK Hynix moves ahead with second Yongin fab - digitimes",
-"ts": 1798622265,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "MarketWatch",
-"summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
-"tags": [],
-"title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
-"ts": 1798624980,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -607,7 +552,7 @@
 "pct24+": "2026-12-22T22:00",
 "pct24-": "2026-12-15T06:00"
 },
-"last_date": "2026-12-30T08:00"
+"last_date": "2026-12-30T09:00"
 },
 "CURVE_10Y3M": {
 "cool": {},
@@ -620,7 +565,7 @@
 "pct24+": "2026-12-19T12:00",
 "pct24-": "2026-12-05T19:00"
 },
-"last_date": "2026-12-30T08:00"
+"last_date": "2026-12-30T09:00"
 },
 "FNG": {
 "cool": {
@@ -650,11 +595,11 @@
 },
 "USDC_PEG": {
 "cool": {},
-"last_date": "2026-12-30T08:00"
+"last_date": "2026-12-30T09:00"
 },
 "USDT_PEG": {
 "cool": {},
-"last_date": "2026-12-30T08:00"
+"last_date": "2026-12-30T09:00"
 },
 "UST10Y": {
 "cool": {
@@ -687,9 +632,9 @@
 },
 "last_date": "2026-12-29"
 },
-"_last_check": 1798621842.0242133
+"_last_check": 1798626039.081602
 },
-"last_run": 1798625437.0585346,
+"last_run": 1798626048.5585353,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -3100,6 +3045,7 @@
 "1ac982e488423b95": 1797934246.4352252,
 "1acbf356bbacf85a": 1798123827.7847002,
 "1acee2083e41a531": 1797975642.0572782,
+"1acfc3816c06d267": 1798626030.124097,
 "1ad200bc26e045b0": 1797852633.051348,
 "1ad958f00a11f555": 1798105227.2446842,
 "1ad9e16d81775b13": 1798566025.4072149,
@@ -6498,6 +6444,7 @@
 "3fd76c9e9ae1db43": 1797529228.979369,
 "3fde51ce70f0b57d": 1798155627.5092297,
 "3fe4ed0d1b65ba47": 1797628829.1578903,
+"3fe4f14315047050": 1798626030.124097,
 "3fe7d62fb2dc3583": 1797836441.7791197,
 "3feab8a4166778aa": 1797924024.7983644,
 "3feada2631eaab8c": 1797891030.7212358,
@@ -7922,7 +7869,6 @@
 "4facbf805611b8b8": 1797838253.4902098,
 "4fb82a087acaf7c8": 1798441244.5926821,
 "4fba6826f064c22d": 1797525033.3737833,
-"4fbd1b486702e3e5": 1797416424.9130907,
 "4fbdf6b7a0352007": 1797840036.3285897,
 "4fbfd049f1e841d5": 1798050026.516396,
 "4fc1cd4804c9fc8e": 1797940228.0831785,
@@ -8453,6 +8399,7 @@
 "555835b7dfcf34a8": 1798282842.681294,
 "5558cb4ac0f3d44e": 1797598226.1580956,
 "555c02209179f73d": 1798528230.4896488,
+"555cb247097343ab": 1798626030.124097,
 "5560bb32e3dc9a3f": 1798132227.3395672,
 "55616563567ba1af": 1798620047.0808327,
 "55626a5536112a08": 1798494026.4477465,
@@ -13474,6 +13421,7 @@
 "8c2ab8bd96bcd367": 1798149028.7165933,
 "8c2b4df278ca44b8": 1798095655.51992,
 "8c2ba35f2f1a2ae3": 1797522633.901447,
+"8c2c6b5fa50f754b": 1798626030.124097,
 "8c2ecd2de4b3375c": 1798380041.5242257,
 "8c31e9ed1dfed2f0": 1798380041.5242257,
 "8c35464fb35ca5ed": 1797663647.1868145,
@@ -15208,7 +15156,6 @@
 "9e43ce6f0303908f": 1797425422.135078,
 "9e4423842f5a1f1e": 1798214443.225566,
 "9e49638e6fd0bd5e": 1797808247.5694308,
-"9e4a1dcad5655783": 1797416424.9130907,
 "9e4a9c7744a15c58": 1797721240.4553869,
 "9e4c1d0393f3b3b1": 1797618634.139219,
 "9e4e3e90bc7d11fb": 1797953436.1796985,
@@ -16725,6 +16672,7 @@
 "aed39276de2cf773": 1797757240.5014458,
 "aed3e1355a8feb5e": 1798494628.6307423,
 "aed699317a0a6d7f": 1797535834.1895728,
+"aed7afcaebb5a0f3": 1798626030.124097,
 "aed9a9a27e2ebc67": 1797515426.4762836,
 "aeddbfc31ed54fbe": 1797863433.9603753,
 "aede238c25e7c623": 1797753641.774689,
@@ -20532,7 +20480,6 @@
 "d8cb9ed9a4d19a31": 1797717641.8910635,
 "d8cee3c8044d1a93": 1798048840.9465067,
 "d8cefb648aeff1f0": 1798546226.1056433,
-"d8d03721f636aa92": 1797416424.9130907,
 "d8d34beb3ac7ea74": 1797674440.5826724,
 "d8da56555b68ec51": 1798045241.651009,
 "d8dacff911642ba0": 1797613830.0540385,
@@ -21451,7 +21398,6 @@
 "e33a487a511934af": 1797699639.8935878,
 "e33b78d53496d376": 1798441244.5926821,
 "e33e028a9c481e53": 1797836441.7791197,
-"e33e9d33731a5ae4": 1797416424.9130907,
 "e34137b26580adca": 1798354840.4367065,
 "e3461d2961237107": 1797968433.6743145,
 "e34be9e3a4214662": 1797685241.8291473,
@@ -23829,6 +23775,7 @@
 "fd271fdf715f8fa1": 1797891030.7212358,
 "fd2ae3a960054005": 1798529438.3074017,
 "fd30847e7ae41fb8": 1798444842.3068132,
+"fd3092f587954039": 1798626030.124097,
 "fd4315a0f2a177ce": 1798050026.516396,
 "fd44e95a97068ebc": 1798557035.6940181,
 "fd4919b79c3d7d06": 1797493826.8178804,
@@ -23886,6 +23833,7 @@
 "fdba38a6c5dc70cd": 1798557629.0789437,
 "fdba8334f9ef05a2": 1797757240.5014458,
 "fdbd59316560e6c4": 1798408837.8886535,
+"fdbf70fa08928508": 1798626030.124097,
 "fdc1fa5dd5f8adf1": 1797538227.2629626,
 "fdc6d0d580b5cbe2": 1798150225.245675,
 "fdc717daeb02299d": 1798390838.786772,
@@ -24336,6 +24284,7 @@
 "030b894c61e0f51c": 1798441826.7783926,
 "030cc2e1534d7a04": 1797456628.334187,
 "030e1b752902f00e": 1798017026.6709495,
+"0311fc600a0796e0": 1798626030.124097,
 "031681bf1933d26b": 1797717641.8910635,
 "031fb4f7ded65d60": 1798449646.2022688,
 "032129efeb31c659": 1797932424.693327,
@@ -24715,7 +24664,6 @@
 "07cade33b2f97fd9": 1798480206.908051,
 "07ccd3a2ba84f652": 1798113025.6818914,
 "07d03fdbbd0e1187": 1798455641.9799838,
-"07dabb0a7a4737d5": 1797416424.9130907,
 "07dfed1d4e2088d9": 1798020625.3674557,
 "07e25787c0852dca": 1798372841.5592363,
 "07e3b9755b31532a": 1797681640.4626672,
@@ -28532,6 +28480,7 @@
 "374aaf93c45e4b98": 1798614629.8875473,
 "37532d3c49519b16": 1797753641.774689,
 "3756761fa0aea002": 1798134627.269807,
+"375a6a8c808a6042": 1798626030.124097,
 "3761cce9258c04cb": 1797883833.5226905,
 "3768c16d6a3defee": 1798546826.4224913,
 "376c436ede440e83": 1798111832.540715,
@@ -29384,6 +29333,7 @@
 "425a24a0a9e06cc9": 1798035627.4162388,
 "425e65dd30289ffa": 1798587554.277912,
 "4267d77d6651fbf3": 1798155627.5092297,
+"426c041de69f87d5": 1798626030.124097,
 "426e1033841ccecb": 1797922844.167686,
 "426f2d2824b18f4a": 1798155627.5092297,
 "427db0cdd4ce41ee": 1798527642.2008712,
@@ -31718,6 +31668,7 @@
 "5f9214033a458ab4": 1798013427.8222632,
 "5f952294a8a27221": 1797864628.6319125,
 "5f9735ef3291bf25": 1798143651.2553205,
+"5f9929baec069d60": 1798626030.124097,
 "5f995bb4813390b4": 1798095655.51992,
 "5f9c56ae84e8f1c6": 1798444239.3897166,
 "5f9c7b8b27c0ae76": 1797930057.404462,
@@ -32284,6 +32235,7 @@
 "66aa3930426c8f4a": 1798039839.884457,
 "66ac96d237748d9e": 1798312248.3219893,
 "66aeb897613af4bc": 1797836441.7791197,
+"66b2619b0428fe61": 1798626030.124097,
 "66b298f8653d6f6d": 1798567242.2357953,
 "66b633ec5fb1983c": 1797492027.2086651,
 "66b7f16b50bfe91a": 1798614044.211562,
@@ -33968,7 +33920,6 @@
 "7af147e8535906ac": 1798441244.5926821,
 "7af6074adf8c8d41": 1797579047.6008303,
 "7af9ba3cf2c7176c": 1798492230.2016215,
-"7b05fe6218d7e25f": 1797416424.9130907,
 "7b09bd54724821e9": 1797846626.396128,
 "7b0aa9e7873c1db3": 1798372841.5592363,
 "7b0dd614321f7ce7": 1797430222.4112494,
@@ -34394,6 +34345,7 @@
 "80d6f2e81e2db1e5": 1797692442.920455,
 "80d78ad5d65cd756": 1798536026.9625745,
 "80de6537c6cbe9c9": 1797496237.3498225,
+"80e263d8c18cfcf3": 1798626030.124097,
 "80e74594554d56d8": 1798143651.2553205,
 "80eee5fe4b4f9bae": 1797625835.2081978,
 "80f08a99fcac8114": 1798479038.3100414,
@@ -36933,7 +36885,6 @@
 "a1375aa45bf502e6": 1798412442.546591,
 "a138db51a0c4455e": 1797517834.6540587,
 "a139e1476a42c03a": 1797507622.339119,
-"a13c2bb2a505e30a": 1797416424.9130907,
 "a13cf61c3e7a306f": 1798114829.125335,
 "a1429fa520c7a6b0": 1797871825.3123884,
 "a144a49043b5950b": 1798572027.0132277,
@@ -38792,6 +38743,7 @@
 "b81faff6095989f7": 1797853229.2090623,
 "b82065a5fe473274": 1797888636.0455828,
 "b8246cb1c9e234e1": 1798125030.4305105,
+"b8263bbc656360ce": 1798626030.124097,
 "b82ff020c1587052": 1798441244.5926821,
 "b8328599e576aa43": 1798155627.5092297,
 "b83a139ff24c2ed7": 1797771638.0635345,
@@ -40911,7 +40863,6 @@
 "d3469169551fb205": 1798208423.2446752,
 "d3556fcc606aebcc": 1797577239.231285,
 "d355f1b648ec7afe": 1797609037.4639475,
-"d35962bee7d24801": 1797416424.9130907,
 "d35a00e5e13bf5fa": 1797490837.9723356,
 "d35ed536858d042b": 1798030230.6882465,
 "d35f946cbefe2168": 1798035026.8536286,
