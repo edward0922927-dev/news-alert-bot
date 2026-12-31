@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798726843.9189966,
+"ai_last_review": 1798728038.5501316,
 "ai_log": [
-{
-"err": "",
-"kept": 4,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 20,
-"ok": true,
-"t": "12-30 11:40"
-},
 {
 "err": "",
 "kept": 1,
@@ -540,75 +531,18 @@
 "n": 12,
 "ok": true,
 "t": "12-31 14:20"
+},
+{
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 7,
+"ok": true,
+"t": "12-31 14:40"
 }
 ],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU0tQWdoamg3aDVYcElZNGUzXzVoQjh3S29pei1rTjRJNHpzc2ozdnRTRWR4aXpIdXV0QUtxX3pIY3lmZDA0eUswek11dmFrYVJSVWNwSGthQXF2M0V0VXM1dFowRm1KakxHQXh1RnJSa1dENTFkbUdWN2VMYWRnZkV3QTUxV3lVNlFHYjhCeFI4VU9YT0hGM2JmTUU3RkM4UVZwXzdxaDJYbFk?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg \u5b8f\u89c0",
-"summary": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact &nbsp;&nbsp; Bloomberg",
-"tags": [],
-"title": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact - Bloomberg",
-"ts": 1798709414,
-"unmatched": true
-},
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yd29CVXFKdDBfbjNDNjhoeHZOdVZ5OWtuMWRCUWR2aDUtT1p4cUdqM3JGQkk5elNQY1pNb3o3LVVtZDJ6MU5hOXVGT2Y0a1hseGhWUWVmTWEwcTlzakRYMUl3?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "\u6676\u7247\u4f9b\u61c9\u93c8",
-"summary": "DIGITIMES news archive &nbsp;&nbsp; digitimes",
-"tags": [],
-"title": "DIGITIMES news archive - digitimes",
-"ts": 1798714291,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Bloomberg \u5b8f\u89c0",
-"summary": "Chile Vows to Raise Concerns With US Over Trump\u2019s Copper Tariffs &nbsp;&nbsp; Bloomberg",
-"tags": [],
-"title": "Chile Vows to Raise Concerns With US Over Trump\u2019s Copper Tariffs - Bloomberg",
-"ts": 1798726080,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Industrial stocks see December gains led by building products and robotics companies",
-"ts": 1798726837,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4687833-ch-robinson-touts-effective-risk-management-as-2027-insurance-costs-remain-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "C.H. Robinson touts effective risk management as 2027 insurance costs remain low",
-"ts": 1798727033,
-"unmatched": true
-}
-],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -700,7 +634,7 @@
 },
 "_last_check": 1798724439.3560486
 },
-"last_run": 1798727444.8776023,
+"last_run": 1798728038.5501363,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1812,6 +1746,7 @@
 "0c3c711c6c709403": 1798038629.0586634,
 "0c3e666466a4a931": 1797520832.6720312,
 "0c46543780790a8a": 1798674624.7471619,
+"0c4c8a642812aae3": 1798728028.2138186,
 "0c4c9f068b47314d": 1798621239.1463373,
 "0c52a1dcce15c7ea": 1797519646.3056138,
 "0c52ba1433f999e4": 1797522633.901447,
@@ -2935,6 +2870,7 @@
 "18faf992afaaf411": 1798231826.207778,
 "18fe6da80ab6f479": 1798667425.8209968,
 "190062ed7852ae0b": 1798012228.7062004,
+"1902de60c85f4afa": 1798728028.2138186,
 "19057dfa5e2747be": 1797527428.4461913,
 "1910fef9932dd23a": 1797926441.36838,
 "1911089e4b02bc6e": 1797886228.9389899,
@@ -6321,6 +6257,7 @@
 "3e82c0de3c22b403": 1798155627.5092297,
 "3e838adce5c31fba": 1797891030.7212358,
 "3e8540e8eeadef49": 1798543846.624955,
+"3e8b7cc9ffc8f38d": 1798728028.2138186,
 "3e8e6ce728e6f89d": 1797849035.2282608,
 "3e8fafe996b36489": 1798282842.681294,
 "3e93199b2a31f84c": 1798700447.531846,
@@ -25941,6 +25878,7 @@
 "1aa9ae4616008603": 1797757240.5014458,
 "1aa9d0f499884d7f": 1798063240.856317,
 "1aabb6488b76544f": 1798234826.850149,
+"1ab2c1de44ee6a88": 1798728028.2138186,
 "1ab9c435c3cd0504": 1797962441.844511,
 "1abb1860dd8500f7": 1797753641.774689,
 "1abc4f2587c833fd": 1797617425.453755,
@@ -42117,6 +42055,7 @@
 "e8d73f57935b91c6": 1798527642.2008712,
 "e8d92315fe46d633": 1798056040.105291,
 "e8d996679aa978bc": 1797922844.167686,
+"e8dfb904adcde862": 1798728028.2138186,
 "e8dfc4bd71d3192a": 1798671643.3624716,
 "e8e19adb80ff99e3": 1797577239.231285,
 "e8e21106559d4d81": 1798527642.2008712,
