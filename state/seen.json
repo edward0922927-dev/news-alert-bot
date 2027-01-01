@@ -542,7 +542,34 @@
 "t": "01-01 19:10"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Investing.com",
+"summary": "",
+"tags": [],
+"title": "Manufacturing PMI and Fed\u2019s Barr among economic events due Monday",
+"ts": 1798830049,
+"unmatched": true
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+"sent": "\ud83d\udcc8",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+"tags": [],
+"title": "TON Targets March for Post-Quantum Consensus Upgrade",
+"ts": 1798830896,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -635,7 +662,7 @@
 },
 "_last_check": 1798829451.4339368
 },
-"last_run": 1798830637.371325,
+"last_run": 1798831232.703021,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -10761,6 +10788,7 @@
 "75838b660f201885": 1798235430.5945923,
 "7583aa2fd2b34289": 1798477827.4610484,
 "75844aac7cfe1014": 1797858628.067161,
+"7584fe640fb10b0d": 1798831222.7870193,
 "758c500568fb5cdd": 1798011033.6874113,
 "758e918e94825684": 1798528230.4896488,
 "758fbdf9d3024f85": 1798398040.102119,
@@ -20959,6 +20987,7 @@
 "ebff19bfbbcc79c4": 1798554639.946284,
 "ebffc5ae37c577cf": 1797969642.8353007,
 "ec05ca300ac07495": 1797958247.9954255,
+"ec0f8b1ec6b3ce42": 1798831222.7870193,
 "ec0fa9e6d3823d5e": 1797678041.1534865,
 "ec10148431f74746": 1797836441.7791197,
 "ec133b990e836d74": 1798036235.0330765,
@@ -35684,6 +35713,7 @@
 "ae6d53fde3076191": 1798480206.908051,
 "ae75366f26ac75e0": 1798323030.157797,
 "ae78fc14092043ff": 1797951667.6136353,
+"ae7a7db20314fdd0": 1798831222.7870193,
 "ae7d56b79f42d02a": 1798527642.2008712,
 "ae8121269354e9e1": 1798213826.2566948,
 "ae81a7b27cba5570": 1798635046.8289664,
@@ -38254,6 +38284,7 @@
 "d1cac0842ca77c34": 1798297826.4159884,
 "d1cb6a73caa12dec": 1798024230.4312818,
 "d1ce46f007ad3986": 1798540828.0908444,
+"d1d22b48e3fd2ec8": 1798831222.7870193,
 "d1d26af9dc5aadb3": 1798651243.6665359,
 "d1d3f5e7374d2727": 1797634225.9933183,
 "d1d67740b2c86c10": 1798636829.7101035,
