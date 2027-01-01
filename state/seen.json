@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798796432.5200238,
+"ai_last_review": 1798797652.3115265,
 "ai_log": [
-{
-"err": "",
-"kept": 38,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 139,
-"ok": true,
-"t": "12-31 07:01"
-},
 {
 "err": "",
 "kept": 0,
@@ -540,49 +531,18 @@
 "n": 1,
 "ok": true,
 "t": "01-01 09:40"
-}
-],
-"ai_queue": [
-{
-"ai_required": true,
-"discord_env": null,
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNV9Id2xCdzBhX0RjMlIxRHdUY3VnRlY5WjNBQjRxZ0ZPNFJmQVM4MmlNNW5IMWxTQk1yRVFhRzRzMkt4QjRUVzRIUlFGSmxlbWVMN0ZIWHcxaVN4VmdzR1kzNW5yTWRCSkRmNURVcXZ5ZTNUMlVIYXU1RlVYRVdCdTgzWjdrbk5ab1J3MGlvOFJMZ3JhQl9mRl9QQWpnSDhBUHVkUG52SQ?oc=5",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "AI \u57fa\u5efa",
-"summary": "Directed Trusts in Pennsylvania &nbsp;&nbsp; Reuters",
-"tags": [],
-"title": "Directed Trusts in Pennsylvania - Reuters",
-"ts": 1798793736,
-"unmatched": false
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion",
-"sent": "\ud83d\udcc8",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Semiconductors accounted for about three-quarters of the year-over-year gain. The trade ministry cited AI demand, high contract prices and a concentration of chip shipments at year-end.",
-"tags": [],
-"title": "Chip Surge Lifts South Korean Exports to $141.3 Billion",
-"ts": 1798796471,
-"unmatched": true
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "Team and Enterprise users were among those affected by Claude title sharing on the web and desktop from June 2024 to December 2026.",
-"tags": [],
-"title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
-"ts": 1798796541,
-"unmatched": true
+"err": "",
+"kept": 1,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 6,
+"ok": true,
+"t": "01-01 10:00"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -675,7 +635,7 @@
 },
 "_last_check": 1798794632.8209703
 },
-"last_run": 1798797038.7733784,
+"last_run": 1798797654.425083,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -8354,6 +8314,7 @@
 "56ff8c47038f650f": 1798182040.220344,
 "570340e3cad99905": 1797855628.6543427,
 "57071527293c2257": 1798441244.5926821,
+"570c7d2c29512577": 1798797634.5270357,
 "570d00b43ff88c44": 1797922844.167686,
 "570e1831a1a5e09d": 1798581638.722872,
 "57140585c63f63eb": 1798228845.6796396,
@@ -14316,6 +14277,7 @@
 "99ef090c0b72e999": 1798113025.6818914,
 "99ef22988b9a2c36": 1798132828.8422186,
 "99f8a96f8bfdaaa5": 1797936030.3489642,
+"99f8e5df7ae7a7e1": 1798797634.5270357,
 "99f9e5a6dfa040cf": 1798550429.6480567,
 "99fd09e7e8d224ac": 1798448442.749022,
 "99fda6debe0ec9d8": 1798614044.211562,
@@ -15607,6 +15569,7 @@
 "a8b9aa63fcd0e5d1": 1798282842.681294,
 "a8bab6b5f0c02bd5": 1798319428.8451736,
 "a8bafa05ad40fae9": 1797936030.3489642,
+"a8bafb737a4eb7c0": 1798797634.5270357,
 "a8bd01e851bced24": 1797874233.649963,
 "a8c2f44a9ff55629": 1798014028.0230505,
 "a8c386d24a439858": 1797975034.563965,
@@ -15767,6 +15730,7 @@
 "aa5c9709abe0888e": 1797625835.2081978,
 "aa5d3f1f8373c71e": 1798674026.7080271,
 "aa5e33b2a2ce9c84": 1797856236.870207,
+"aa5f2ca7b697684c": 1798797634.5270357,
 "aa62946c20ebd02f": 1797753641.774689,
 "aa67d3335ea4a98b": 1797940850.784541,
 "aa688b55670d15fb": 1797667245.6447678,
@@ -23000,6 +22964,7 @@
 "fd53dfcb2cd01d65": 1798702235.4060469,
 "fd54d5600e2d22a6": 1797891626.9133697,
 "fd55681a5430f34a": 1797631239.830033,
+"fd602f6e422fbeb1": 1798797634.5270357,
 "fd6277db08086b3e": 1798036235.0330765,
 "fd6360445c883e6f": 1798496429.8640513,
 "fd6405a0c979f822": 1798701046.6773264,
@@ -32025,6 +31990,7 @@
 "71fa44ae1042cb04": 1798706440.9004261,
 "71fd8cd9197d65cd": 1798035026.8536286,
 "71ff6e948c53def5": 1797948041.977944,
+"71ffe99cf7923f65": 1798797634.5270357,
 "7204c067b9320b1a": 1798614044.211562,
 "720839f9e16bd57e": 1797591641.0408208,
 "720f1325565c8c5a": 1798577436.117715,
@@ -37737,6 +37703,7 @@
 "bcb05cbf423996cf": 1798639826.3635018,
 "bcb225794f1e9bcd": 1798009243.172349,
 "bcc407013a4f45e2": 1798470630.1136873,
+"bcd04f103c15e653": 1798797634.5270357,
 "bcd4a28b529109ab": 1797836441.7791197,
 "bcdc2d2deb523555": 1798717830.3016126,
 "bce3fd5a78def507": 1797932424.693327,
@@ -42091,6 +42058,7 @@
 "f6df9294f757105b": 1797860450.2655928,
 "f6e129287234ae64": 1797710434.0065837,
 "f6e3b9ee237013ad": 1798225843.6620688,
+"f6e7c6c316f3693d": 1798797634.5270357,
 "f6e80983c0f5e6a7": 1798700447.531846,
 "f6ea11aa44ac87c9": 1797943231.5549598,
 "f6ecc8927002d711": 1798441244.5926821,
