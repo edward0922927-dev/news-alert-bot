@@ -542,7 +542,21 @@
 "t": "01-01 18:30"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen\u2019s account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+"tags": [],
+"title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+"ts": 1798828209,
+"unmatched": true
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -635,7 +649,7 @@
 },
 "_last_check": 1798825834.2521977
 },
-"last_run": 1798828246.3995366,
+"last_run": 1798828833.9102552,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -5188,6 +5202,7 @@
 "353e6168ff545513": 1798527642.2008712,
 "353f3226518591ea": 1798230636.842279,
 "353fbcebeb096573": 1798636829.7101035,
+"35422fbb27f7796d": 1798828825.0056968,
 "35432841f04c3da2": 1797924633.2191513,
 "354331339ba3c5e5": 1797924633.2191513,
 "354476905002e1f6": 1798701046.6773264,
@@ -12879,6 +12894,7 @@
 "8df70358e13927bb": 1798026626.496379,
 "8df951bceecf9ed9": 1798528230.4896488,
 "8dfdbc4f31724b88": 1797778838.9736006,
+"8dfe0a4ef340b0fa": 1798828825.0056968,
 "8e00f7665751ee39": 1798470044.7743065,
 "8e0343a0bc12bbba": 1798012842.84809,
 "8e03573cfcd2c340": 1798096828.5176032,
@@ -27775,6 +27791,7 @@
 "43a98c68c9adfd8e": 1798567242.2357953,
 "43acad2ca90a1d56": 1798674624.7471619,
 "43aefe49b3b6cd0c": 1798617643.297303,
+"43b498c68b099e03": 1798828825.0056968,
 "43b79aa893a39368": 1798031426.1267385,
 "43b9b83309136f97": 1798035026.8536286,
 "43bebb5d44560914": 1798756233.3679385,
@@ -31536,6 +31553,7 @@
 "75d2c9758aeec038": 1798057834.7198834,
 "75d395328edb8ee7": 1798031426.1267385,
 "75d40b312b3a4767": 1798527642.2008712,
+"75d45413c6fab11a": 1798828825.0056968,
 "75d59ced51c34371": 1797836441.7791197,
 "75da480595dee32a": 1798034441.2381752,
 "75db0e8acb2ca8c2": 1797696034.8693087,
