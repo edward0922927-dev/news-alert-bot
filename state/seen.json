@@ -542,7 +542,38 @@
 "t": "01-01 16:30"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "CryptoSlate",
+"summary": "Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current rate. The company ended the week of Dec. 27 with 855,000 BTC, the same amount\u2026 Read the full story on CryptoSlate Understand the crypto stories that m",
+"tags": [
+"BTC"
+],
+"title": "Strategy pays $243 million to make waiting for Bitcoin\u2019s recovery cheaper",
+"ts": 1798821028,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "Easier mining helps operators earn more bitcoin from the same machines, but expected dollar revenue per unit of mining power was still well below its level a year earlier.",
+"tags": [
+"BTC"
+],
+"title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
+"ts": 1798821175,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -635,7 +666,7 @@
 },
 "_last_check": 1798818035.8158147
 },
-"last_run": 1798821044.1710818,
+"last_run": 1798821632.3948667,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1867,6 +1898,7 @@
 "0e1b2f12e6984641": 1797629433.6751053,
 "0e1bbd18b9f00042": 1797892232.9541721,
 "0e1dd1b223658e3e": 1797696034.8693087,
+"0e1e3c0ad2c792aa": 1798821624.303187,
 "0e21c4eca2ef3954": 1798354840.4367065,
 "0e24a44b1c3b0960": 1798033226.8218796,
 "0e27df87dbd52adb": 1798463423.5409753,
@@ -20550,6 +20582,7 @@
 "e610e8e92f2b46ee": 1798182040.220344,
 "e6157aba43c96703": 1797836441.7791197,
 "e619afc6cbd864c1": 1798441826.7783926,
+"e61b9057e2da2c64": 1798821624.303187,
 "e62047564f53a3d9": 1798441244.5926821,
 "e621106c2e977a70": 1798059045.287161,
 "e6213348e59819bb": 1798441826.7783926,
@@ -24232,6 +24265,7 @@
 "13a2797648f0313b": 1798541427.4831367,
 "13a3cef2a7d73b38": 1798736446.66734,
 "13aa84fa7f6c9e64": 1798739442.139312,
+"13b0af33288dfed0": 1798821624.303187,
 "13b186ab323c6b3e": 1798009243.172349,
 "13b957e30a252bd5": 1798534225.9803648,
 "13bc12593d4f1077": 1798539030.5776515,
@@ -28525,6 +28559,7 @@
 "4cb7255e4cdcc0f5": 1798614044.211562,
 "4cbe92d73515ae9d": 1798720825.8801556,
 "4cbf466c60891915": 1798700447.531846,
+"4cbf989d867b1932": 1798821624.303187,
 "4cc3634c0ca47257": 1798582227.4279091,
 "4cc515f2107b1b2d": 1798290044.5715063,
 "4cc605a730cbd987": 1798369243.875707,
