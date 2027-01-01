@@ -542,7 +542,64 @@
 "t": "01-01 16:10"
 }
 ],
-"ai_queue": [],
+"ai_queue": [
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Bloomberg \u5b8f\u89c0",
+"summary": "Tornado Threat Sweeps Los Angeles With El Ni\u00f1o Storms Raging &nbsp;&nbsp; Bloomberg.com",
+"tags": [],
+"title": "Tornado Threat Sweeps Los Angeles With El Ni\u00f1o Storms Raging - Bloomberg.com",
+"ts": 1798819095,
+"unmatched": true
+},
+{
+"ai_required": true,
+"discord_env": null,
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "AI \u878d\u8cc7",
+"summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure &nbsp;&nbsp; Reuters",
+"tags": [],
+"title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+"ts": 1798819687,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "The Defiant",
+"summary": "The three stocks far outpaced the broader chip sector. Micron said its 2027 supply of high-bandwidth memory was already sold out.",
+"tags": [
+"MU"
+],
+"title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
+"ts": 1798819950,
+"unmatched": false
+},
+{
+"ai_required": false,
+"discord_env": null,
+"link": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"sent": "\u25ab\ufe0f",
+"skip_ai": false,
+"source": "Cointelegraph",
+"summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+"tags": [
+"BTC"
+],
+"title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+"ts": 1798820053,
+"unmatched": false
+}
+],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -635,7 +692,7 @@
 },
 "_last_check": 1798818035.8158147
 },
-"last_run": 1798819832.9264464,
+"last_run": 1798820433.7413976,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -5646,6 +5703,7 @@
 "3a10de89eb5cd794": 1798137629.842325,
 "3a134354fdc6ba19": 1797966628.7457345,
 "3a17198462cd05da": 1798633225.1662211,
+"3a18ea5eba17916c": 1798820425.9103017,
 "3a1b82b8cc1f9a4a": 1798558830.46503,
 "3a1b92b97db7aa6d": 1798527642.2008712,
 "3a1bae7070d1686d": 1798182633.103315,
@@ -9509,6 +9567,7 @@
 "6702f5017789f018": 1798456225.3301349,
 "67097f57a6b9a897": 1798206030.3504276,
 "6712414db6c88465": 1798532438.9251702,
+"6716348df9a0f21c": 1798820425.9103017,
 "671d6936e5cf9f30": 1797973240.1759012,
 "671ec39f4dddbc4e": 1797849035.2282608,
 "671f786ec02148f0": 1797663647.1868145,
@@ -9665,6 +9724,7 @@
 "68ed51e056416719": 1798401637.3360083,
 "68ee511c13e6ca08": 1797975034.563965,
 "68f1d9df4eb72eeb": 1798700447.531846,
+"68f529d9201ee6fd": 1798820425.9103017,
 "68fd3f1365dec2c0": 1798443628.4655461,
 "68fdc3c31f6d57d9": 1798115438.841317,
 "690111a6dc335041": 1798140027.860247,
@@ -12653,6 +12713,7 @@
 "8abd63a27e11c5c2": 1798132227.3395672,
 "8ac1a7a06d9dce75": 1798566624.3647094,
 "8ac2dfb7f2e79ffb": 1798704626.5072377,
+"8ac5feb0a4aa7047": 1798820425.9103017,
 "8ace0cedf34308a9": 1797778838.9736006,
 "8ad78bd372006e78": 1797631827.9955678,
 "8ad8c913fe192eca": 1797880825.9733489,
@@ -14299,6 +14360,7 @@
 "9cf12ce7edd5f589": 1798147835.5306528,
 "9cf2070c1358cba7": 1797703251.9272115,
 "9cfd1115cf7b8fb5": 1798458631.836146,
+"9cfff19b415d0dd3": 1798820425.9103017,
 "9d00a54fb9e9943b": 1798024230.4312818,
 "9d098d8462c97fd1": 1798033826.115411,
 "9d0aa7e72aebfb82": 1798412442.546591,
@@ -14901,6 +14963,7 @@
 "a4600a854d4bf0ca": 1798038045.6922908,
 "a4600e655a860276": 1798131034.0161712,
 "a463d63bf6928279": 1798279161.5265996,
+"a4677a3ae52238f0": 1798820425.9103017,
 "a46d5b20a45c884b": 1798714235.3302794,
 "a46d6c9ba0088eb9": 1798457433.2205806,
 "a46e280147f231d6": 1798408837.8886535,
@@ -34541,6 +34604,7 @@
 "9c73a80bc2821dbb": 1797674440.5826724,
 "9c7992355dbc5c47": 1797888025.4003127,
 "9c7b358b68ef4d61": 1798528827.8608363,
+"9c86b0d14ec2788a": 1798820425.9103017,
 "9c87961914bc74af": 1798010428.2761648,
 "9c8aebbdc5fa29ce": 1798794624.2814956,
 "9c8d06500384907a": 1798376438.9290679,
@@ -35696,6 +35760,7 @@
 "abf04dc36c2fd4b0": 1798218048.5008686,
 "abf9d48ebd679be1": 1797953436.1796985,
 "ac0129bc22cd08e9": 1798443032.1137993,
+"ac048948c6677594": 1798820425.9103017,
 "ac0592de2eadfeb1": 1798728628.6787062,
 "ac0868e930e68811": 1798124459.3925483,
 "ac0ac2b052045739": 1797757240.5014458,
@@ -40095,11 +40160,13 @@
 "e822b17e8a9a0c35": 1797922844.167686,
 "e8237f830b49ddb8": 1798624227.1473157,
 "e82566b583a76422": 1798383642.9613981,
+"e82991f5783066dc": 1798820425.9103017,
 "e82eaa76ae957214": 1798527642.2008712,
 "e82f981ceff4b440": 1798095655.51992,
 "e82fe091e5ff6769": 1797778838.9736006,
 "e830699567b29dc6": 1798009243.172349,
 "e83249bd3ba79932": 1798579233.595042,
+"e834c76604666588": 1798820425.9103017,
 "e837492980b76478": 1798583433.9082656,
 "e8380fb14019cae9": 1797979826.0878177,
 "e838316d0a827cb5": 1798147227.3273375,
@@ -41582,6 +41649,7 @@
 "fc2f04df7423c632": 1798275640.486912,
 "fc34925adbf130f0": 1798448442.749022,
 "fc37281a2fbfb5ff": 1798365643.260924,
+"fc39ea5025368802": 1798820425.9103017,
 "fc3bde9885fe78cd": 1798527642.2008712,
 "fc41e0e14d237c43": 1798707637.8167958,
 "fc49dcc14aa3b001": 1798538441.0934777,
