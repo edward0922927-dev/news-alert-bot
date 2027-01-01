@@ -1,15 +1,6 @@
 {
-"ai_last_review": 1798812052.419234,
+"ai_last_review": 1798813240.247994,
 "ai_log": [
-{
-"err": "",
-"kept": 0,
-"missing": 0,
-"model": "gemini-3.5-flash-lite",
-"n": 7,
-"ok": true,
-"t": "12-31 11:20"
-},
 {
 "err": "",
 "kept": 3,
@@ -540,51 +531,18 @@
 "n": 5,
 "ok": true,
 "t": "01-01 14:00"
-}
-],
-"ai_queue": [
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "SA \u5feb\u8a0a",
-"summary": "",
-"tags": [],
-"title": "Stocks are a cushion, not a spending spree, Fed economist finds",
-"ts": 1798812043,
-"unmatched": true
 },
 {
-"ai_required": false,
-"discord_env": null,
-"link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "Decrypt",
-"summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
-"tags": [
-"BTC"
-],
-"title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-"ts": 1798812063,
-"unmatched": false
-},
-{
-"ai_required": false,
-"discord_env": null,
-"link": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
-"sent": "\u25ab\ufe0f",
-"skip_ai": false,
-"source": "The Defiant",
-"summary": "The law restricts employers\u2019 use of AI-enabled workplace surveillance tools to infer employees\u2019 emotions or collect neural data. The scope of its safety exception is unsettled.",
-"tags": [],
-"title": "California\u2019s AI Workplace Surveillance Limits Take Effect",
-"ts": 1798812097,
-"unmatched": true
+"err": "",
+"kept": 0,
+"missing": 0,
+"model": "gemini-3.5-flash-lite",
+"n": 5,
+"ok": true,
+"t": "01-01 14:20"
 }
 ],
+"ai_queue": [],
 "data": {
 "BTC_PX": {
 "cool": {
@@ -677,7 +635,7 @@
 },
 "_last_check": 1798810238.8349986
 },
-"last_run": 1798812634.6535892,
+"last_run": 1798813240.247999,
 "llm_exhausted": {},
 "seeded_feeds": [
 "AI \u57fa\u5efa",
@@ -1651,6 +1609,7 @@
 "0ad1206f6b55dd64": 1798121427.073998,
 "0ad6cf8602f8bb6a": 1798027245.035767,
 "0ad7c0cb4cbcbde9": 1798614044.211562,
+"0add2190b95d96e5": 1798813226.6013153,
 "0adefff0157eb682": 1798702843.0498552,
 "0adf0b1e413b43e3": 1798376438.9290679,
 "0aea9ae72fdb569b": 1798635643.7073717,
@@ -7663,6 +7622,7 @@
 "50816c2cfc82866f": 1797893430.630139,
 "5082618f20f0014e": 1798480206.908051,
 "50829a4a6f20e6d4": 1798009243.172349,
+"5086e49aae89d926": 1798813226.6013153,
 "50881b2e73476243": 1797975034.563965,
 "5089fa8b3574bf5c": 1797894038.359571,
 "508ad6655c2b1a58": 1798224626.8161836,
@@ -15147,6 +15107,7 @@
 "a5dc186e2cd9a16d": 1798095655.51992,
 "a5dd87b56913415f": 1797663647.1868145,
 "a5e3406ef91d840a": 1798043446.2345872,
+"a5e87f6fbf3ba39b": 1798813226.6013153,
 "a5e97a1681e010d2": 1797615033.2179987,
 "a5eb3d3db9c6d441": 1798197628.979271,
 "a5ec75763476a4d9": 1797877248.356561,
@@ -16654,6 +16615,7 @@
 "b66420390f9cf4ce": 1798009243.172349,
 "b666482303931e01": 1797804646.6420836,
 "b6674af638c7cc42": 1797753641.774689,
+"b66986043744b5c2": 1798813226.6013153,
 "b66a8ed5be41e4ed": 1798268444.2755337,
 "b66bf14f44a8df48": 1798705833.2280908,
 "b66c632926e20fa4": 1797630624.829034,
@@ -27564,6 +27526,7 @@
 "3cf61f7d39b013d4": 1798558250.9658198,
 "3cf763f9d3d5fce7": 1798558250.9658198,
 "3cf86657534efa59": 1798651853.5082576,
+"3cfc4ee63bfd6ded": 1798813226.6013153,
 "3d0623362f4c251f": 1797613241.4924636,
 "3d0ac3fe2994ac7a": 1798717225.6862612,
 "3d0b9892e95300dc": 1798014028.0230505,
@@ -29291,6 +29254,7 @@
 "5419898f5ad03712": 1798614044.211562,
 "5419f381947166fb": 1797957033.7368064,
 "54210bdee112a120": 1797880227.7884607,
+"5421b39ab65947ae": 1798813226.6013153,
 "5433bd7391574c88": 1798646445.1082854,
 "543a3de36d8f8a4d": 1798586428.3377144,
 "543b1cdac15b3278": 1798536026.9625745,
@@ -42005,6 +41969,7 @@
 "fe1cf5d10fe4f4b9": 1798222825.6375275,
 "fe1f0e4f1e9bf005": 1798225843.6620688,
 "fe206c049740ac49": 1798557629.0789437,
+"fe21322f449b7c36": 1798813226.6013153,
 "fe2c989cf6cf294d": 1798138847.0971193,
 "fe3719de7e5430cc": 1797753641.774689,
 "fe3c1161ecad039d": 1798143651.2553205,
